@@ -1,0 +1,18 @@
+{
+  "cpu_formula_evidence_ids": [
+    "B08",
+    "B09",
+    "B10",
+    "B11",
+    "B13",
+    "B14",
+    "B15",
+    "B16"
+  ],
+  "K1_K2_K3_M6_FP32_vs_independent_FP64_errors": {
+    "K1_abs_error": 1.0464692409561938e-06,
+    "K2_abs_error": 5.463205484668165e-07,
+    "K3_abs_error": 5.88045460325759e-07,
+    "M6_abs_error": 3.9975670396152907e-07
+  }
+}

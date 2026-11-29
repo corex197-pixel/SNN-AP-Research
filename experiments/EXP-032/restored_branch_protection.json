@@ -1,0 +1,22 @@
+{
+  "K0": {
+    "untouched_before_restored_update": true,
+    "model_and_momentum_storage_disjoint": true
+  },
+  "K1": {
+    "untouched_before_restored_update": true,
+    "model_and_momentum_storage_disjoint": true
+  },
+  "K2": {
+    "untouched_before_restored_update": true,
+    "model_and_momentum_storage_disjoint": true
+  },
+  "K3": {
+    "untouched_before_restored_update": true,
+    "model_and_momentum_storage_disjoint": true
+  },
+  "M6": {
+    "untouched_before_restored_update": true,
+    "model_and_momentum_storage_disjoint": true
+  }
+}

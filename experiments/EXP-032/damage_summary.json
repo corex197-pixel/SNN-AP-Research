@@ -1,0 +1,9 @@
+{
+  "samples": 512,
+  "nonuniform_fraction": 1.0,
+  "shift_different_elements": 2037,
+  "positive_damage_timesteps": 1875,
+  "min_weight": 0.5,
+  "max_weight": 2.5,
+  "mean_error": 1.1920928955078125e-07
+}

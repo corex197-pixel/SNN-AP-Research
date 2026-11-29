@@ -1,0 +1,23 @@
+{
+  "contract_id": "F07",
+  "target_groups": [
+    "ALL"
+  ],
+  "actual_sample_count": 0,
+  "actual_input_ids_sha256": null,
+  "tensor_shapes": {},
+  "metrics": {
+    "rejected": true,
+    "scenario": "missing_reload",
+    "training_calls": 0,
+    "optimizer_formal_updates": 0,
+    "validation_loader_calls": 0,
+    "evaluation_calls": 0
+  },
+  "source_manifest_sha256": "fda79e44e4bf2ce1b3ecb26d305af003045037240660d6146c811976e99ed8dd",
+  "actual_exit_code": 0,
+  "details": {
+    "rejection_reason": "DENIED:endpoint_reload:M6",
+    "fixture_only": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "contract_id": "A01",
+  "target_groups": [
+    "B0",
+    "P0"
+  ],
+  "actual_sample_count": 0,
+  "actual_input_ids_sha256": null,
+  "tensor_shapes": {},
+  "metrics": {
+    "teacher_sha256": "cd6e151efe68ee77ef57ce474d0e83737321f271d4bace1ef8809013a66ae60d",
+    "P0_sha256": "95073e1c9b3731a792fc72d596b3fa1c96b86989b328241b00bb663020c80958"
+  },
+  "source_manifest_sha256": "fda79e44e4bf2ce1b3ecb26d305af003045037240660d6146c811976e99ed8dd",
+  "actual_exit_code": 0,
+  "details": {}
+}

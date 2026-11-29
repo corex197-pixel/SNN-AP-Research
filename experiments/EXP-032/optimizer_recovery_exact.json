@@ -1,0 +1,57 @@
+{
+  "K0": {
+    "model_exact": true,
+    "optimizer_param_groups_exact": true,
+    "optimizer_all_state_exact": true,
+    "momentum_count": 2,
+    "momentum_max_difference": 0.0,
+    "scheduler_exact": true,
+    "scaler_exact": true,
+    "continuous_restored_exact": true,
+    "continuous_parameter_max_difference": 0.0
+  },
+  "K1": {
+    "model_exact": true,
+    "optimizer_param_groups_exact": true,
+    "optimizer_all_state_exact": true,
+    "momentum_count": 2,
+    "momentum_max_difference": 0.0,
+    "scheduler_exact": true,
+    "scaler_exact": true,
+    "continuous_restored_exact": true,
+    "continuous_parameter_max_difference": 0.0
+  },
+  "K2": {
+    "model_exact": true,
+    "optimizer_param_groups_exact": true,
+    "optimizer_all_state_exact": true,
+    "momentum_count": 2,
+    "momentum_max_difference": 0.0,
+    "scheduler_exact": true,
+    "scaler_exact": true,
+    "continuous_restored_exact": true,
+    "continuous_parameter_max_difference": 0.0
+  },
+  "K3": {
+    "model_exact": true,
+    "optimizer_param_groups_exact": true,
+    "optimizer_all_state_exact": true,
+    "momentum_count": 2,
+    "momentum_max_difference": 0.0,
+    "scheduler_exact": true,
+    "scaler_exact": true,
+    "continuous_restored_exact": true,
+    "continuous_parameter_max_difference": 0.0
+  },
+  "M6": {
+    "model_exact": true,
+    "optimizer_param_groups_exact": true,
+    "optimizer_all_state_exact": true,
+    "momentum_count": 2,
+    "momentum_max_difference": 0.0,
+    "scheduler_exact": true,
+    "scaler_exact": true,
+    "continuous_restored_exact": true,
+    "continuous_parameter_max_difference": 0.0
+  }
+}

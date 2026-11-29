@@ -1,0 +1,9 @@
+{
+  "stage": "cpu",
+  "exit_code": 0,
+  "timed_out": false,
+  "wall_seconds": 5.329749125055969,
+  "child_cpu_seconds": 38.358849,
+  "gpu_uuid": null,
+  "process_tree_accounting": "waited child and reaped descendants; work preceding this supervisor not included"
+}

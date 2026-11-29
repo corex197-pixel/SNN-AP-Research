@@ -1,0 +1,22 @@
+{
+  "K0": {
+    "exact": true,
+    "max_parameter_difference": 0.0
+  },
+  "K1": {
+    "exact": true,
+    "max_parameter_difference": 0.0
+  },
+  "K2": {
+    "exact": true,
+    "max_parameter_difference": 0.0
+  },
+  "K3": {
+    "exact": true,
+    "max_parameter_difference": 0.0
+  },
+  "M6": {
+    "exact": true,
+    "max_parameter_difference": 0.0
+  }
+}

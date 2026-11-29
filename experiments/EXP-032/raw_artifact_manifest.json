@@ -1,0 +1,106 @@
+{
+  "experiments/EXP-032/models/evidence/temporal.npz": {
+    "sha256": "eaa928c0816a496cc8ad84609aad041ff2b14e60d2b08672d13d919b2ba1591a",
+    "bytes": 1387820
+  },
+  "experiments/EXP-032/models/evidence/K0/original.pth": {
+    "sha256": "e6cceab1758d373635a7acad23c2a64931062f4356eb1f0e72e57ecb07db3aa9",
+    "bytes": 46058042
+  },
+  "experiments/EXP-032/models/evidence/K0/restored.pth": {
+    "sha256": "90e5b41491c4b50b2f2108622ee09bc3447cb12a9a887736540e6e83e72d50fa",
+    "bytes": 45852150
+  },
+  "experiments/EXP-032/models/evidence/K0/next_gradients.pth": {
+    "sha256": "35a54768cbdf0f4dc01c5a2793eb2d02923b34c47ff07546b4331c0a2827fb4e",
+    "bytes": 412520
+  },
+  "experiments/EXP-032/models/evidence/K0/continuous.pth": {
+    "sha256": "f272425329d10f67fc359a3ffc29a6b2bbceaea2b2af0a5bf9f8addac61a665f",
+    "bytes": 45852298
+  },
+  "experiments/EXP-032/models/evidence/K0/resumed.pth": {
+    "sha256": "0dff12cfba8f91fa3b675b3bc2b20783535a84d8a754057f04221bf5f12cb056",
+    "bytes": 45852076
+  },
+  "experiments/EXP-032/models/evidence/K1/original.pth": {
+    "sha256": "9aee1ae082fb35416145db3a98b9cd10ef96206161206304e29d47e74dc0b0d1",
+    "bytes": 46058042
+  },
+  "experiments/EXP-032/models/evidence/K1/restored.pth": {
+    "sha256": "b6c35997a94f0fbedd3f5e0c4932b1623ca56abc7d8e74a6cdbc364f27725379",
+    "bytes": 45852150
+  },
+  "experiments/EXP-032/models/evidence/K1/next_gradients.pth": {
+    "sha256": "fe95fa3a425b6961ea52da96138d980c81c8184a2af9717953ab55b9b7047050",
+    "bytes": 412520
+  },
+  "experiments/EXP-032/models/evidence/K1/continuous.pth": {
+    "sha256": "5b03cf05f4c807d521722e3947799e7b11ea9c7618785d89ceeb92bff6ea7765",
+    "bytes": 45852298
+  },
+  "experiments/EXP-032/models/evidence/K1/resumed.pth": {
+    "sha256": "ed3cf4beb931d24a8579754158a1ee09c2c5362f2497258b4ec3f8702b424939",
+    "bytes": 45852076
+  },
+  "experiments/EXP-032/models/evidence/K2/original.pth": {
+    "sha256": "46eaef657cea5ad080b80547503de060876082b7f1775d7feedc49d1e8ed2eeb",
+    "bytes": 46058042
+  },
+  "experiments/EXP-032/models/evidence/K2/restored.pth": {
+    "sha256": "9e258cb4501180d158aa272c43972b6076b490fb55a1b8d1e893696291840580",
+    "bytes": 45852150
+  },
+  "experiments/EXP-032/models/evidence/K2/next_gradients.pth": {
+    "sha256": "f26821c91e9dc535ff3216820a7d790fa50d3dcf937cb05d464d9941e6f9782c",
+    "bytes": 412520
+  },
+  "experiments/EXP-032/models/evidence/K2/continuous.pth": {
+    "sha256": "f4d6433a9124920a680699a86e3abcecdd6d01514ed6fa6111bd4d54440b4669",
+    "bytes": 45852298
+  },
+  "experiments/EXP-032/models/evidence/K2/resumed.pth": {
+    "sha256": "805945798de01bfead8201d853eea9e5ff4c9faded699f7f93a06041ff6126d5",
+    "bytes": 45852076
+  },
+  "experiments/EXP-032/models/evidence/K3/original.pth": {
+    "sha256": "3b85ae040668f90201c0942c8befc8b01afad26610b57f95e57e60f8f2460f7f",
+    "bytes": 46058042
+  },
+  "experiments/EXP-032/models/evidence/K3/restored.pth": {
+    "sha256": "7ab7b39a984d849a2395df81ed51c8eae74b6d3536b7567b7976d07c14b63d0e",
+    "bytes": 45852150
+  },
+  "experiments/EXP-032/models/evidence/K3/next_gradients.pth": {
+    "sha256": "5c1ce5100e450cc704513db7aaa84837c4362a59cd1fd4663bf9262eade42975",
+    "bytes": 412520
+  },
+  "experiments/EXP-032/models/evidence/K3/continuous.pth": {
+    "sha256": "0e428f559fea77a8d95975d7edcedc6c9c8d0c00e07de34bc0064df72788950e",
+    "bytes": 45852298
+  },
+  "experiments/EXP-032/models/evidence/K3/resumed.pth": {
+    "sha256": "6c94fec294002b09280661bbbe6b85421f4b629c9541a4b0ee2c658cec7ce225",
+    "bytes": 45852076
+  },
+  "experiments/EXP-032/models/evidence/M6/original.pth": {
+    "sha256": "8ba2e9786a422ae23331ed313706cb83649f1b8ccd2889f60963ef47ceb55dbe",
+    "bytes": 46058042
+  },
+  "experiments/EXP-032/models/evidence/M6/restored.pth": {
+    "sha256": "462021f740881c89391078ac3ae9cc45bbbb074a813db2849b0ec71b7a674da2",
+    "bytes": 45852150
+  },
+  "experiments/EXP-032/models/evidence/M6/next_gradients.pth": {
+    "sha256": "88692ac65d275bbb3597dc73334202b171910a0df937af2b67842d416cb45e9e",
+    "bytes": 412520
+  },
+  "experiments/EXP-032/models/evidence/M6/continuous.pth": {
+    "sha256": "c85ee3d195db4070a639dd157fc679406f9551e98e3528141569d0737d1697b0",
+    "bytes": 45852298
+  },
+  "experiments/EXP-032/models/evidence/M6/resumed.pth": {
+    "sha256": "c6140bc6b3ef09d1c53d96e77aff424c8b2fe59eec0dd2f15653c715796231ea",
+    "bytes": 45852076
+  }
+}

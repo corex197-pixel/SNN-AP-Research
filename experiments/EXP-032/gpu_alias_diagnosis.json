@@ -1,0 +1,30 @@
+{
+  "device": "cuda:0",
+  "original_data_ptr": 139411119611904,
+  "restored_data_ptr": 139411119611904,
+  "storage_offsets": [
+    0,
+    0
+  ],
+  "shape": [
+    100,
+    512,
+    1,
+    1
+  ],
+  "dtype": "torch.float32",
+  "before_sha256": "32c615e8aac80aa6d4ab244c4cd1b8d11ad6e211bc321cef91dcddc7e31b0632",
+  "after_original_update_before_restored_sha256": "d7eb049fca4402a70ccbf624aab4971155566bd06fe7aa9fd435b9442d737890",
+  "shared_storage": true,
+  "restored_momentum_changed": true,
+  "original_next_gradient_sha256": {
+    "fc2.weight": "84e379c354a2542dfb685900805f07762f50386314c34e13115c393be5513f8c",
+    "fc2.bias": "13c7db77551b771a7981216d6fc7df99451cdcb1d82b6d4fd9b07b5d14ef9b21"
+  },
+  "restored_next_gradient_sha256": {
+    "fc2.weight": "84e379c354a2542dfb685900805f07762f50386314c34e13115c393be5513f8c",
+    "fc2.bias": "13c7db77551b771a7981216d6fc7df99451cdcb1d82b6d4fd9b07b5d14ef9b21"
+  },
+  "final_parameter_max_difference": 2.568960189819336e-05,
+  "scope": "new independent K0 diagnostic; historical GPU pointers remain unknown"
+}

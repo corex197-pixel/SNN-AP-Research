@@ -1,0 +1,76 @@
+{
+  "status": "PASSED",
+  "errors": [],
+  "contract_sha256": "ece2e18d7a553a35d7bf60576e8954bed3e0c2897b5c245ceb7042b3f0bd0290",
+  "contract_commit": "e2286575b29d851330c6b64642ddc7278166be85",
+  "source_manifest_sha256": "fda79e44e4bf2ce1b3ecb26d305af003045037240660d6146c811976e99ed8dd",
+  "source_manifest_commit": "be607a016ab1d6207bc8bbb65ee2e559f0e7772b",
+  "required_count": 95,
+  "records_count": 95,
+  "independently_recomputed_temporal": {
+    "B04": 2.403191122979792e-07,
+    "B05": 3.7262415076053143e-07,
+    "B06": 5.515470175522595e-07,
+    "B07": 0,
+    "B12_min": 0.5,
+    "B12_max": 2.5,
+    "B12_mean_error": 1.1102230246251565e-16,
+    "B18_nonuniform": 1.0,
+    "B18_shift_different": 2037,
+    "weights_vs_saved_max": 2.0436927972156127e-07
+  },
+  "independently_checked_candidates": {
+    "K0": {
+      "frozen_tensor_differences": [],
+      "gradient_tensors": [
+        "fc2.weight",
+        "fc2.bias"
+      ],
+      "optimizer_exact": true,
+      "continuous_resumed_exact": true,
+      "passed": true
+    },
+    "K1": {
+      "frozen_tensor_differences": [],
+      "gradient_tensors": [
+        "fc2.weight",
+        "fc2.bias"
+      ],
+      "optimizer_exact": true,
+      "continuous_resumed_exact": true,
+      "passed": true
+    },
+    "K2": {
+      "frozen_tensor_differences": [],
+      "gradient_tensors": [
+        "fc2.weight",
+        "fc2.bias"
+      ],
+      "optimizer_exact": true,
+      "continuous_resumed_exact": true,
+      "passed": true
+    },
+    "K3": {
+      "frozen_tensor_differences": [],
+      "gradient_tensors": [
+        "fc2.weight",
+        "fc2.bias"
+      ],
+      "optimizer_exact": true,
+      "continuous_resumed_exact": true,
+      "passed": true
+    },
+    "M6": {
+      "frozen_tensor_differences": [],
+      "gradient_tensors": [
+        "fc2.weight",
+        "fc2.bias"
+      ],
+      "optimizer_exact": true,
+      "continuous_resumed_exact": true,
+      "passed": true
+    }
+  },
+  "formal_training_authorized": false,
+  "formal_evaluation_authorized": false
+}

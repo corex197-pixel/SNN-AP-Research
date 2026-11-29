@@ -1,0 +1,20 @@
+{
+  "contract_id": "A03",
+  "target_groups": [
+    "ALL"
+  ],
+  "actual_sample_count": 512,
+  "actual_input_ids_sha256": "93c4c834c3fd3c8b92a64caa88da8a671e27be23dc2df11999c8e5f3dfbe47d8",
+  "tensor_shapes": {},
+  "metrics": {
+    "split_sha256": "69dccfe992236766aea575a0a66495802ca889ca329d61f51e8de3c1ab7f3165",
+    "train_count": 45000,
+    "validation_count": 4500,
+    "disjoint": true
+  },
+  "source_manifest_sha256": "fda79e44e4bf2ce1b3ecb26d305af003045037240660d6146c811976e99ed8dd",
+  "actual_exit_code": 0,
+  "details": {
+    "D_grad_actual_sha256": "93c4c834c3fd3c8b92a64caa88da8a671e27be23dc2df11999c8e5f3dfbe47d8"
+  }
+}

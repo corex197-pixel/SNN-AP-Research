@@ -1,0 +1,57 @@
+{
+  "contract_id": "E01",
+  "target_groups": [
+    "K0",
+    "K1",
+    "K2",
+    "K3",
+    "M6"
+  ],
+  "actual_sample_count": 256,
+  "actual_input_ids_sha256": "d6a2a69cb6b00d60f5f449c0c8a9ffdd3dbdaff0073d0e6e0deca9ddc6d61213",
+  "tensor_shapes": {},
+  "metrics": {
+    "steady_batches_per_group": 3,
+    "all_group_timings_finite": true,
+    "estimated_formal_wall_seconds": 882.1220586716663
+  },
+  "source_manifest_sha256": "fda79e44e4bf2ce1b3ecb26d305af003045037240660d6146c811976e99ed8dd",
+  "actual_exit_code": 0,
+  "details": {
+    "cold_first_batch_seconds": {
+      "K0": 4.131999745965004,
+      "K1": 0.21510302391834557,
+      "K2": 0.21484127803705633,
+      "K3": 0.21946037211455405,
+      "M6": 0.21454922622069716
+    },
+    "steady_batch_seconds": {
+      "K0": [
+        0.07125651021488011,
+        0.07041550287976861,
+        0.07041682698763907
+      ],
+      "K1": [
+        0.1420279978774488,
+        0.14176133600994945,
+        0.14192240382544696
+      ],
+      "K2": [
+        0.14222468389198184,
+        0.1422567800618708,
+        0.1419650639872998
+      ],
+      "K3": [
+        0.21134893596172333,
+        0.2111566609237343,
+        0.21114807482808828
+      ],
+      "M6": [
+        0.21267784293740988,
+        0.21137268096208572,
+        0.21130321803502738
+      ]
+    },
+    "estimate": "sum of per-group three-batch maxima * 875 + 200 seconds"
+  }
+}

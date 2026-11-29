@@ -1,0 +1,4 @@
+stage,wall_seconds,measured_child_cpu_seconds,gpu_wall_upper_bound_seconds,exit_code
+cpu,5.329749125055969,38.358849,0,0
+gpu,37.42643138021231,57.295816,37.42643138021231,0
+verify,7.181912428000942,52.623405000000005,0,0

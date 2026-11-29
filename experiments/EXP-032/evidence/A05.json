@@ -1,0 +1,38 @@
+{
+  "contract_id": "A05",
+  "target_groups": [
+    "K0",
+    "K1",
+    "K2",
+    "K3",
+    "M6"
+  ],
+  "actual_sample_count": 0,
+  "actual_input_ids_sha256": null,
+  "tensor_shapes": {},
+  "metrics": {
+    "K0_scope": [
+      "fc2.bias",
+      "fc2.weight"
+    ],
+    "K1_scope": [
+      "fc2.bias",
+      "fc2.weight"
+    ],
+    "K2_scope": [
+      "fc2.bias",
+      "fc2.weight"
+    ],
+    "K3_scope": [
+      "fc2.bias",
+      "fc2.weight"
+    ],
+    "M6_scope": [
+      "fc2.bias",
+      "fc2.weight"
+    ]
+  },
+  "source_manifest_sha256": "fda79e44e4bf2ce1b3ecb26d305af003045037240660d6146c811976e99ed8dd",
+  "actual_exit_code": 0,
+  "details": {}
+}

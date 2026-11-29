@@ -1,0 +1,162 @@
+{
+  "K0": {
+    "exact": true,
+    "gradients": {
+      "fc2.weight": {
+        "shape": [
+          100,
+          512,
+          1,
+          1
+        ],
+        "dtype": "torch.float32",
+        "original_sha256": "84e379c354a2542dfb685900805f07762f50386314c34e13115c393be5513f8c",
+        "restored_sha256": "84e379c354a2542dfb685900805f07762f50386314c34e13115c393be5513f8c"
+      },
+      "fc2.bias": {
+        "shape": [
+          100
+        ],
+        "dtype": "torch.float32",
+        "original_sha256": "13c7db77551b771a7981216d6fc7df99451cdcb1d82b6d4fd9b07b5d14ef9b21",
+        "restored_sha256": "13c7db77551b771a7981216d6fc7df99451cdcb1d82b6d4fd9b07b5d14ef9b21"
+      }
+    },
+    "amp_A": [
+      65536.0,
+      65536.0
+    ],
+    "amp_B": [
+      65536.0,
+      65536.0
+    ]
+  },
+  "K1": {
+    "exact": true,
+    "gradients": {
+      "fc2.weight": {
+        "shape": [
+          100,
+          512,
+          1,
+          1
+        ],
+        "dtype": "torch.float32",
+        "original_sha256": "04351ceaed11f446566f774eb3fcd968e84d04cf9f62a86632e323e8ee330856",
+        "restored_sha256": "04351ceaed11f446566f774eb3fcd968e84d04cf9f62a86632e323e8ee330856"
+      },
+      "fc2.bias": {
+        "shape": [
+          100
+        ],
+        "dtype": "torch.float32",
+        "original_sha256": "50e72bab1238246f7689875629f08e0117fc5f4a46ab9958bb872fca3a142e2e",
+        "restored_sha256": "50e72bab1238246f7689875629f08e0117fc5f4a46ab9958bb872fca3a142e2e"
+      }
+    },
+    "amp_A": [
+      65536.0,
+      65536.0
+    ],
+    "amp_B": [
+      65536.0,
+      65536.0
+    ]
+  },
+  "K2": {
+    "exact": true,
+    "gradients": {
+      "fc2.weight": {
+        "shape": [
+          100,
+          512,
+          1,
+          1
+        ],
+        "dtype": "torch.float32",
+        "original_sha256": "1cd16fc51f6893719034c143b59325cc8c08b930380d1e1ac72d976882b90327",
+        "restored_sha256": "1cd16fc51f6893719034c143b59325cc8c08b930380d1e1ac72d976882b90327"
+      },
+      "fc2.bias": {
+        "shape": [
+          100
+        ],
+        "dtype": "torch.float32",
+        "original_sha256": "50683b0c3f5e99a6266159d42852ffe8926f44c7d7d15b1613cd6a623b320f58",
+        "restored_sha256": "50683b0c3f5e99a6266159d42852ffe8926f44c7d7d15b1613cd6a623b320f58"
+      }
+    },
+    "amp_A": [
+      65536.0,
+      65536.0
+    ],
+    "amp_B": [
+      65536.0,
+      65536.0
+    ]
+  },
+  "K3": {
+    "exact": true,
+    "gradients": {
+      "fc2.weight": {
+        "shape": [
+          100,
+          512,
+          1,
+          1
+        ],
+        "dtype": "torch.float32",
+        "original_sha256": "82c476cb6cd5779d9c7499b67643c39346099d660a636e75dff07b6fa491a199",
+        "restored_sha256": "82c476cb6cd5779d9c7499b67643c39346099d660a636e75dff07b6fa491a199"
+      },
+      "fc2.bias": {
+        "shape": [
+          100
+        ],
+        "dtype": "torch.float32",
+        "original_sha256": "32bd9822ef6de6c63f8b260d16e0e4a8ad0f975dbf97a43ed36ffb4e5d1dfba9",
+        "restored_sha256": "32bd9822ef6de6c63f8b260d16e0e4a8ad0f975dbf97a43ed36ffb4e5d1dfba9"
+      }
+    },
+    "amp_A": [
+      65536.0,
+      65536.0
+    ],
+    "amp_B": [
+      65536.0,
+      65536.0
+    ]
+  },
+  "M6": {
+    "exact": true,
+    "gradients": {
+      "fc2.weight": {
+        "shape": [
+          100,
+          512,
+          1,
+          1
+        ],
+        "dtype": "torch.float32",
+        "original_sha256": "071e4301f56b62411b081c22c546fc3d4c32c8955a4c6b07b9eab316c69d3cfc",
+        "restored_sha256": "071e4301f56b62411b081c22c546fc3d4c32c8955a4c6b07b9eab316c69d3cfc"
+      },
+      "fc2.bias": {
+        "shape": [
+          100
+        ],
+        "dtype": "torch.float32",
+        "original_sha256": "be0ad6c94898a08731513e9c0f3bbdbfe7b958d6112d4790e7bb72e4d7029857",
+        "restored_sha256": "be0ad6c94898a08731513e9c0f3bbdbfe7b958d6112d4790e7bb72e4d7029857"
+      }
+    },
+    "amp_A": [
+      65536.0,
+      65536.0
+    ],
+    "amp_B": [
+      65536.0,
+      65536.0
+    ]
+  }
+}

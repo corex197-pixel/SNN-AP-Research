@@ -1,0 +1,35 @@
+{
+  "contract_id": "A06",
+  "target_groups": [
+    "K0",
+    "K1",
+    "K2",
+    "K3",
+    "M6"
+  ],
+  "actual_sample_count": 0,
+  "actual_input_ids_sha256": null,
+  "tensor_shapes": {},
+  "metrics": {
+    "seed": 12450,
+    "batch": 256,
+    "epochs": 5,
+    "momentum": 0.9,
+    "weight_decay": 0,
+    "rho": 0.5,
+    "beta": 0.5,
+    "tau": 4,
+    "lr_sequence": [
+      0.01,
+      0.009045084971874737,
+      0.006545084971874737,
+      0.003454915028125263,
+      0.0009549150281252633
+    ]
+  },
+  "source_manifest_sha256": "fda79e44e4bf2ce1b3ecb26d305af003045037240660d6146c811976e99ed8dd",
+  "actual_exit_code": 0,
+  "details": {
+    "formula": "0.01*(1+cos(pi*i/5))/2; i=0..4"
+  }
+}

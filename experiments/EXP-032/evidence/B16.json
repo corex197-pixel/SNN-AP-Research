@@ -1,0 +1,35 @@
+{
+  "contract_id": "B16",
+  "target_groups": [
+    "K1",
+    "K2",
+    "K3",
+    "M6"
+  ],
+  "actual_sample_count": 0,
+  "actual_input_ids_sha256": null,
+  "tensor_shapes": {},
+  "metrics": {
+    "K1_abs_error": 1.0464692409561938e-06,
+    "K2_abs_error": 5.463205484668165e-07,
+    "K3_abs_error": 5.88045460325759e-07,
+    "M6_abs_error": 3.9975670396152907e-07
+  },
+  "source_manifest_sha256": "fda79e44e4bf2ce1b3ecb26d305af003045037240660d6146c811976e99ed8dd",
+  "actual_exit_code": 0,
+  "details": {
+    "independent_numpy_FP64_reference": {
+      "K1": 0.21655407886746483,
+      "K2": 0.9819734195314554,
+      "K3": 0.9820929089644972,
+      "M6": 1.0063542548897606
+    },
+    "actual_FP32": {
+      "K1": 0.21655303239822388,
+      "K2": 0.981972873210907,
+      "K3": 0.9820923209190369,
+      "M6": 1.0063538551330566
+    },
+    "random_seed": 7
+  }
+}

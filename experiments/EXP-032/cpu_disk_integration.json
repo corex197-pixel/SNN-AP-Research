@@ -1,0 +1,9 @@
+{
+  "checkpoint_sha256": "a09ae943646683d1bb2b24ad783ea3c3860fd3cfd65f01c0f661327da9b77198",
+  "same_actual_gradients": true,
+  "restored_optimizer_unmodified": true,
+  "model_optimizer_exact": true,
+  "cpu_self_seconds_after_import": 0.7981930000000002,
+  "wall_seconds_after_import": 0.798587353900075,
+  "scope": "CPU synthetic, actual imported ROUND-029 helper; no GPU"
+}

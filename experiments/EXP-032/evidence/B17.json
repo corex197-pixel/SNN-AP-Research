@@ -1,0 +1,27 @@
+{
+  "contract_id": "B17",
+  "target_groups": [
+    "B0"
+  ],
+  "actual_sample_count": 3,
+  "actual_input_ids_sha256": "14cee780dd97cb7ad27477c904c63a8d3e83eb2393787408c9c56497ea4575f7",
+  "tensor_shapes": {
+    "batch_sizes": [
+      2,
+      1
+    ],
+    "reference": [
+      3
+    ]
+  },
+  "metrics": {
+    "actual_batch_sizes": [
+      2,
+      1
+    ],
+    "normalized_error": 0.0
+  },
+  "source_manifest_sha256": "fda79e44e4bf2ce1b3ecb26d305af003045037240660d6146c811976e99ed8dd",
+  "actual_exit_code": 0,
+  "details": {}
+}

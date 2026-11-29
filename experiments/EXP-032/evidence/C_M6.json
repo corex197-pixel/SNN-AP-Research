@@ -1,0 +1,59 @@
+{
+  "contract_id": "C_M6",
+  "target_groups": [
+    "M6"
+  ],
+  "actual_sample_count": 256,
+  "actual_input_ids_sha256": "d6a2a69cb6b00d60f5f449c0c8a9ffdd3dbdaff0073d0e6e0deca9ddc6d61213",
+  "tensor_shapes": {
+    "input": [
+      256,
+      3,
+      32,
+      32
+    ],
+    "logits": [
+      4,
+      256,
+      10
+    ]
+  },
+  "metrics": {
+    "input_shared": true,
+    "amp_enabled": true,
+    "finite_loss": true,
+    "finite_gradient": true,
+    "nonzero_gradient": true,
+    "optimizer_step_success": true,
+    "readout_updated": true,
+    "frozen_changed_count": 0,
+    "threshold_changed_count": 0,
+    "teacher_grad_count": 0,
+    "P0_grad_count": 0,
+    "teacher_state_equal": true,
+    "P0_state_equal": true,
+    "manual_penalty_calls": 0,
+    "spike_mismatch_count": 0,
+    "parameters": 11399524,
+    "amp_CE_repeat_error": 0.0
+  },
+  "source_manifest_sha256": "fda79e44e4bf2ce1b3ecb26d305af003045037240660d6146c811976e99ed8dd",
+  "actual_exit_code": 0,
+  "details": {
+    "input_tensor_sha256": "6a2bc2dc31944fb4cfccab331a5f28e6dff46d7b3a6973233f5f3acde4365885",
+    "loss": 3.3892765045166016,
+    "CE": 0.46462953090667725,
+    "KD": 5.849294185638428,
+    "gradient_sha256": {
+      "fc2.weight": "1a8c7da81651c912be1cd388d393dc5c74bbc95df62a9df9ce351a17186e86a4",
+      "fc2.bias": "5343eb1c923ecd0f2f64601e41aa7a433dfa469322a57494640939b61199e15f"
+    },
+    "frozen_differences": [],
+    "threshold_differences": [],
+    "teacher_state_sha256_before": "bfc64b43eed7bf420f1c4dfcdab448187ffba61910b2bd96bddc6004062e66b2",
+    "teacher_state_sha256_after": "bfc64b43eed7bf420f1c4dfcdab448187ffba61910b2bd96bddc6004062e66b2",
+    "P0_state_sha256_before": "f60ee583e92e92277b0faf6a610ff72cfb147f7ef65caff6e48dafb022d01607",
+    "P0_state_sha256_after": "f60ee583e92e92277b0faf6a610ff72cfb147f7ef65caff6e48dafb022d01607",
+    "original_checkpoint": "experiments/EXP-032/models/evidence/M6/original.pth"
+  }
+}

@@ -86,3 +86,6 @@ Fixed B0/P0, actual temporal damage on 512 D_grad; proceed only if >=10% nonunif
 
 ## ROUND-028 EXP-030 stage A
 Precommit independent acceptance contract, then CPU and single GPU temporary-model tests only; independently recheck evidence and source identities. PENDING_INDEPENDENT_REVIEW on pass; no formal training, validation or later-stage authorization. GPU≤300s CPU≤1800s.
+
+## ROUND-030 EXP-032
+DEC-030 fixed 95-check contract migration and one GPU engineering preflight; no formal training or validation. Candidate lock awaits human independent review and additional authorization. See ROUND-030-TASK.md.

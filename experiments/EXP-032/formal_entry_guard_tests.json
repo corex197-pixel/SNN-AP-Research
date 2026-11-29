@@ -1,0 +1,44 @@
+{
+  "tests": [
+    {
+      "name": "reject_../EXP-029/out",
+      "passed": true
+    },
+    {
+      "name": "reject_../EXP-030/out",
+      "passed": true
+    },
+    {
+      "name": "reject_../EXP-031/out",
+      "passed": true
+    },
+    {
+      "name": "reject_historical_symlink",
+      "passed": true
+    },
+    {
+      "name": "legitimate_output",
+      "passed": true
+    },
+    {
+      "name": "real_cli_refuses_training",
+      "passed": true
+    },
+    {
+      "name": "real_cli_refuses_evaluation",
+      "passed": true
+    },
+    {
+      "name": "actual_remote_identity",
+      "passed": true
+    },
+    {
+      "name": "missing_lock_denies",
+      "passed": true
+    }
+  ],
+  "actual_remote_query": true,
+  "default_authorization": "DENY",
+  "cpu_self_seconds_after_import": 0.013759000000000049,
+  "wall_seconds": 12.76173471310176
+}

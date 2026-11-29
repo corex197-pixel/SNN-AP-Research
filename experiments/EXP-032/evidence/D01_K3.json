@@ -1,0 +1,63 @@
+{
+  "contract_id": "D01_K3",
+  "target_groups": [
+    "K3"
+  ],
+  "actual_sample_count": 256,
+  "actual_input_ids_sha256": "d6a2a69cb6b00d60f5f449c0c8a9ffdd3dbdaff0073d0e6e0deca9ddc6d61213",
+  "tensor_shapes": {
+    "input": [
+      256,
+      3,
+      32,
+      32
+    ]
+  },
+  "metrics": {
+    "checkpoint_written": true
+  },
+  "source_manifest_sha256": "fda79e44e4bf2ce1b3ecb26d305af003045037240660d6146c811976e99ed8dd",
+  "actual_exit_code": 0,
+  "details": {
+    "original": "experiments/EXP-032/models/evidence/K3/original.pth",
+    "restored": "experiments/EXP-032/models/evidence/K3/restored.pth",
+    "continuous": "experiments/EXP-032/models/evidence/K3/continuous.pth",
+    "resumed": "experiments/EXP-032/models/evidence/K3/resumed.pth",
+    "momentum_rows": [
+      {
+        "group": "K3",
+        "parameter": "fc2.weight",
+        "shape": "[100, 512, 1, 1]",
+        "dtype": "torch.float32",
+        "restored_shape": "[100, 512, 1, 1]",
+        "restored_dtype": "torch.float32",
+        "max_abs_difference": 0.0,
+        "original_sha256": "d6d7eed83e9edbc7011f531619a57bbb56f0d0b8631e2347fad7d300bdd6e17c",
+        "restored_sha256": "d6d7eed83e9edbc7011f531619a57bbb56f0d0b8631e2347fad7d300bdd6e17c",
+        "device": "cuda:0",
+        "original_data_ptr": 139411121504256,
+        "restored_data_ptr": 139411121274880,
+        "original_offset": 0,
+        "restored_offset": 0,
+        "shared_storage": false
+      },
+      {
+        "group": "K3",
+        "parameter": "fc2.bias",
+        "shape": "[100]",
+        "dtype": "torch.float32",
+        "restored_shape": "[100]",
+        "restored_dtype": "torch.float32",
+        "max_abs_difference": 0.0,
+        "original_sha256": "71d6ee548ff42527cf50739e0a8df734efd5bd6e3ac1125b5e30425af982586e",
+        "restored_sha256": "71d6ee548ff42527cf50739e0a8df734efd5bd6e3ac1125b5e30425af982586e",
+        "device": "cuda:0",
+        "original_data_ptr": 139413411301888,
+        "restored_data_ptr": 139410953444864,
+        "original_offset": 0,
+        "restored_offset": 0,
+        "shared_storage": false
+      }
+    ]
+  }
+}

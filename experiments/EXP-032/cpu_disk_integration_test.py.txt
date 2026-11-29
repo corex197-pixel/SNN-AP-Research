@@ -1,0 +1,15 @@
+import os,sys,copy,tempfile,json,resource,time,hashlib
+from pathlib import Path
+os.environ['CUDA_VISIBLE_DEVICES']='';root=Path.cwd();sys.path.insert(0,str(root/'experiments/ROUND-029'));import torch,optimizer_recovery as r
+torch.set_num_threads(1);a=resource.getrusage(resource.RUSAGE_SELF);s=time.monotonic()
+def setup():
+ m=torch.nn.Linear(2,1,dtype=torch.float64);o=torch.optim.SGD(m.parameters(),lr=.01,momentum=.9);sch=torch.optim.lr_scheduler.CosineAnnealingLR(o,5);sc=torch.amp.GradScaler('cpu');return m,o,sch,sc
+def exact(a,b):
+ if isinstance(a,torch.Tensor):return isinstance(b,torch.Tensor) and torch.equal(a,b)
+ if isinstance(a,dict):return isinstance(b,dict) and a.keys()==b.keys() and all(exact(a[k],b[k]) for k in a)
+ if isinstance(a,list):return isinstance(b,list) and len(a)==len(b) and all(exact(x,y) for x,y in zip(a,b))
+ return type(a)==type(b) and a==b
+torch.manual_seed(2);m,o,s1,sc=setup();x=torch.tensor([[1.,2.]],dtype=torch.float64);m(x).sum().backward();o.step();mm,oo,ss,cc=setup()
+with tempfile.TemporaryDirectory(prefix='exp032-') as d:
+ p=Path(d)/'local.pth';torch.save({'model':m.state_dict(),'optimizer':o.state_dict(),'scheduler':s1.state_dict(),'scaler':sc.state_dict()},p);digest=hashlib.sha256(p.read_bytes()).hexdigest();r.restore_from_trusted_disk(p,mm,oo,ss,cc,m,o);o.zero_grad();oo.zero_grad();m(x).sum().backward();mm(x).sum().backward();grads=all(torch.equal(a.grad,b.grad) for a,b in zip(m.parameters(),mm.parameters()));z=copy.deepcopy(oo.state_dict());o.step();protection=exact(z,oo.state_dict());oo.step();same=exact(m.state_dict(),mm.state_dict()) and exact(o.state_dict(),oo.state_dict());assert grads and protection and same
+b=resource.getrusage(resource.RUSAGE_SELF);out={'checkpoint_sha256':digest,'same_actual_gradients':grads,'restored_optimizer_unmodified':protection,'model_optimizer_exact':same,'cpu_self_seconds_after_import':b.ru_utime-a.ru_utime+b.ru_stime-a.ru_stime,'wall_seconds_after_import':time.monotonic()-s,'scope':'CPU synthetic, actual imported ROUND-029 helper; no GPU'};Path('experiments/EXP-032/cpu_disk_integration.json').write_text(json.dumps(out,indent=2)+'\n');print(json.dumps(out))

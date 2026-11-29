@@ -1,0 +1,28 @@
+{
+  "contract_id": "A04",
+  "target_groups": [
+    "K0",
+    "K1",
+    "K2",
+    "K3",
+    "M6"
+  ],
+  "actual_sample_count": 0,
+  "actual_input_ids_sha256": null,
+  "tensor_shapes": {},
+  "metrics": {
+    "all_initial_state_equal": true,
+    "independent_loads": 5
+  },
+  "source_manifest_sha256": "fda79e44e4bf2ce1b3ecb26d305af003045037240660d6146c811976e99ed8dd",
+  "actual_exit_code": 0,
+  "details": {
+    "initial_state_hashes": {
+      "K0": "f60ee583e92e92277b0faf6a610ff72cfb147f7ef65caff6e48dafb022d01607",
+      "K1": "f60ee583e92e92277b0faf6a610ff72cfb147f7ef65caff6e48dafb022d01607",
+      "K2": "f60ee583e92e92277b0faf6a610ff72cfb147f7ef65caff6e48dafb022d01607",
+      "K3": "f60ee583e92e92277b0faf6a610ff72cfb147f7ef65caff6e48dafb022d01607",
+      "M6": "f60ee583e92e92277b0faf6a610ff72cfb147f7ef65caff6e48dafb022d01607"
+    }
+  }
+}

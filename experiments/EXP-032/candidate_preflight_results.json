@@ -1,0 +1,192 @@
+{
+  "K0": {
+    "metrics": {
+      "input_shared": true,
+      "amp_enabled": true,
+      "finite_loss": true,
+      "finite_gradient": true,
+      "nonzero_gradient": true,
+      "optimizer_step_success": true,
+      "readout_updated": true,
+      "frozen_changed_count": 0,
+      "threshold_changed_count": 0,
+      "teacher_grad_count": 0,
+      "P0_grad_count": 0,
+      "teacher_state_equal": true,
+      "P0_state_equal": true,
+      "manual_penalty_calls": 0,
+      "spike_mismatch_count": 0,
+      "parameters": 11399524,
+      "amp_CE_repeat_error": 0.0
+    },
+    "details": {
+      "input_tensor_sha256": "6a2bc2dc31944fb4cfccab331a5f28e6dff46d7b3a6973233f5f3acde4365885",
+      "loss": 0.46462953090667725,
+      "CE": 0.46462953090667725,
+      "KD": 0.0,
+      "gradient_sha256": {
+        "fc2.weight": "32c615e8aac80aa6d4ab244c4cd1b8d11ad6e211bc321cef91dcddc7e31b0632",
+        "fc2.bias": "50c8a98c577b45c5a05762729ae0d60c693e1fb5e20393c35be43bf1bc7b9637"
+      },
+      "frozen_differences": [],
+      "threshold_differences": [],
+      "teacher_state_sha256_before": "bfc64b43eed7bf420f1c4dfcdab448187ffba61910b2bd96bddc6004062e66b2",
+      "teacher_state_sha256_after": "bfc64b43eed7bf420f1c4dfcdab448187ffba61910b2bd96bddc6004062e66b2",
+      "P0_state_sha256_before": "f60ee583e92e92277b0faf6a610ff72cfb147f7ef65caff6e48dafb022d01607",
+      "P0_state_sha256_after": "f60ee583e92e92277b0faf6a610ff72cfb147f7ef65caff6e48dafb022d01607",
+      "original_checkpoint": "experiments/EXP-032/models/evidence/K0/original.pth"
+    }
+  },
+  "K1": {
+    "metrics": {
+      "input_shared": true,
+      "amp_enabled": true,
+      "finite_loss": true,
+      "finite_gradient": true,
+      "nonzero_gradient": true,
+      "optimizer_step_success": true,
+      "readout_updated": true,
+      "frozen_changed_count": 0,
+      "threshold_changed_count": 0,
+      "teacher_grad_count": 0,
+      "P0_grad_count": 0,
+      "teacher_state_equal": true,
+      "P0_state_equal": true,
+      "manual_penalty_calls": 0,
+      "spike_mismatch_count": 0,
+      "parameters": 11399524,
+      "amp_CE_repeat_error": 0.0
+    },
+    "details": {
+      "input_tensor_sha256": "6a2bc2dc31944fb4cfccab331a5f28e6dff46d7b3a6973233f5f3acde4365885",
+      "loss": 3.1370768547058105,
+      "CE": 0.46462953090667725,
+      "KD": 5.344894886016846,
+      "gradient_sha256": {
+        "fc2.weight": "e0a004bec6dfecd0c76930777b862c4e41aecc486c501aea159bc799c9d99df0",
+        "fc2.bias": "38dfc80a950d8aabfe349f6fa632e2ae91a42846c4e8fc94fe4d0e10fdb9e2e2"
+      },
+      "frozen_differences": [],
+      "threshold_differences": [],
+      "teacher_state_sha256_before": "bfc64b43eed7bf420f1c4dfcdab448187ffba61910b2bd96bddc6004062e66b2",
+      "teacher_state_sha256_after": "bfc64b43eed7bf420f1c4dfcdab448187ffba61910b2bd96bddc6004062e66b2",
+      "P0_state_sha256_before": "f60ee583e92e92277b0faf6a610ff72cfb147f7ef65caff6e48dafb022d01607",
+      "P0_state_sha256_after": "f60ee583e92e92277b0faf6a610ff72cfb147f7ef65caff6e48dafb022d01607",
+      "original_checkpoint": "experiments/EXP-032/models/evidence/K1/original.pth"
+    }
+  },
+  "K2": {
+    "metrics": {
+      "input_shared": true,
+      "amp_enabled": true,
+      "finite_loss": true,
+      "finite_gradient": true,
+      "nonzero_gradient": true,
+      "optimizer_step_success": true,
+      "readout_updated": true,
+      "frozen_changed_count": 0,
+      "threshold_changed_count": 0,
+      "teacher_grad_count": 0,
+      "P0_grad_count": 0,
+      "teacher_state_equal": true,
+      "P0_state_equal": true,
+      "manual_penalty_calls": 0,
+      "spike_mismatch_count": 0,
+      "parameters": 11399524,
+      "amp_CE_repeat_error": 0.0
+    },
+    "details": {
+      "input_tensor_sha256": "6a2bc2dc31944fb4cfccab331a5f28e6dff46d7b3a6973233f5f3acde4365885",
+      "loss": 3.0040817260742188,
+      "CE": 0.46462953090667725,
+      "KD": 5.078904151916504,
+      "gradient_sha256": {
+        "fc2.weight": "a05ab0a0840e08878a47a7dfdbb51d1253939ee6f80bd677c167e8980407f257",
+        "fc2.bias": "184ce17aed76258fc53eba21878f804ca706ef920fdd3e6d26d246c9849157f9"
+      },
+      "frozen_differences": [],
+      "threshold_differences": [],
+      "teacher_state_sha256_before": "bfc64b43eed7bf420f1c4dfcdab448187ffba61910b2bd96bddc6004062e66b2",
+      "teacher_state_sha256_after": "bfc64b43eed7bf420f1c4dfcdab448187ffba61910b2bd96bddc6004062e66b2",
+      "P0_state_sha256_before": "f60ee583e92e92277b0faf6a610ff72cfb147f7ef65caff6e48dafb022d01607",
+      "P0_state_sha256_after": "f60ee583e92e92277b0faf6a610ff72cfb147f7ef65caff6e48dafb022d01607",
+      "original_checkpoint": "experiments/EXP-032/models/evidence/K2/original.pth"
+    }
+  },
+  "K3": {
+    "metrics": {
+      "input_shared": true,
+      "amp_enabled": true,
+      "finite_loss": true,
+      "finite_gradient": true,
+      "nonzero_gradient": true,
+      "optimizer_step_success": true,
+      "readout_updated": true,
+      "frozen_changed_count": 0,
+      "threshold_changed_count": 0,
+      "teacher_grad_count": 0,
+      "P0_grad_count": 0,
+      "teacher_state_equal": true,
+      "P0_state_equal": true,
+      "manual_penalty_calls": 0,
+      "spike_mismatch_count": 0,
+      "parameters": 11399524,
+      "amp_CE_repeat_error": 0.0
+    },
+    "details": {
+      "input_tensor_sha256": "6a2bc2dc31944fb4cfccab331a5f28e6dff46d7b3a6973233f5f3acde4365885",
+      "loss": 2.8189921379089355,
+      "CE": 0.46462953090667725,
+      "KD": 4.7087249755859375,
+      "gradient_sha256": {
+        "fc2.weight": "d6d7eed83e9edbc7011f531619a57bbb56f0d0b8631e2347fad7d300bdd6e17c",
+        "fc2.bias": "71d6ee548ff42527cf50739e0a8df734efd5bd6e3ac1125b5e30425af982586e"
+      },
+      "frozen_differences": [],
+      "threshold_differences": [],
+      "teacher_state_sha256_before": "bfc64b43eed7bf420f1c4dfcdab448187ffba61910b2bd96bddc6004062e66b2",
+      "teacher_state_sha256_after": "bfc64b43eed7bf420f1c4dfcdab448187ffba61910b2bd96bddc6004062e66b2",
+      "P0_state_sha256_before": "f60ee583e92e92277b0faf6a610ff72cfb147f7ef65caff6e48dafb022d01607",
+      "P0_state_sha256_after": "f60ee583e92e92277b0faf6a610ff72cfb147f7ef65caff6e48dafb022d01607",
+      "original_checkpoint": "experiments/EXP-032/models/evidence/K3/original.pth"
+    }
+  },
+  "M6": {
+    "metrics": {
+      "input_shared": true,
+      "amp_enabled": true,
+      "finite_loss": true,
+      "finite_gradient": true,
+      "nonzero_gradient": true,
+      "optimizer_step_success": true,
+      "readout_updated": true,
+      "frozen_changed_count": 0,
+      "threshold_changed_count": 0,
+      "teacher_grad_count": 0,
+      "P0_grad_count": 0,
+      "teacher_state_equal": true,
+      "P0_state_equal": true,
+      "manual_penalty_calls": 0,
+      "spike_mismatch_count": 0,
+      "parameters": 11399524,
+      "amp_CE_repeat_error": 0.0
+    },
+    "details": {
+      "input_tensor_sha256": "6a2bc2dc31944fb4cfccab331a5f28e6dff46d7b3a6973233f5f3acde4365885",
+      "loss": 3.3892765045166016,
+      "CE": 0.46462953090667725,
+      "KD": 5.849294185638428,
+      "gradient_sha256": {
+        "fc2.weight": "1a8c7da81651c912be1cd388d393dc5c74bbc95df62a9df9ce351a17186e86a4",
+        "fc2.bias": "5343eb1c923ecd0f2f64601e41aa7a433dfa469322a57494640939b61199e15f"
+      },
+      "frozen_differences": [],
+      "threshold_differences": [],
+      "teacher_state_sha256_before": "bfc64b43eed7bf420f1c4dfcdab448187ffba61910b2bd96bddc6004062e66b2",
+      "teacher_state_sha256_after": "bfc64b43eed7bf420f1c4dfcdab448187ffba61910b2bd96bddc6004062e66b2",
+      "P0_state_sha256_before": "f60ee583e92e92277b0faf6a610ff72cfb147f7ef65caff6e48dafb022d01607",
+      "P0_state_sha256_after": "f60ee583e92e92277b0faf6a610ff72cfb147f7ef65caff6e48dafb022d01607",
+      "original_checkpoint": "experiments/EXP-032/models/evidence/M6/original.pth"
+    }
+  }
+}

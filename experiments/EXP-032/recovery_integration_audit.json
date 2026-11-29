@@ -1,0 +1,17 @@
+{
+  "method": "verified SHA256 then torch.load(map_location=cpu) into independent model optimizer scheduler scaler",
+  "five_groups": [
+    "K0",
+    "K1",
+    "K2",
+    "K3",
+    "M6"
+  ],
+  "gpu_storage_audit": "gpu_storage_audit.csv",
+  "gradient_values": "models/evidence/<group>/next_gradients.pth",
+  "gradient_hashes": "next_update_gradient_manifest.json",
+  "before_branch_update_protection": "restored_branch_protection.json",
+  "scheduler_and_scaler": "state checked before and after temporary optimizer update; no epoch advancement or full epoch recovery tested",
+  "rng": "CPU CUDA Python numpy states restored for next-update comparison; sampler and cross-epoch state not tested",
+  "gpu_preflight_code_commit": "f82ace77ba65b29eaefbec575a7e0c86dcc689ff"
+}

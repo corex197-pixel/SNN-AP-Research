@@ -1,0 +1,8 @@
+- This is a preflight candidate pending independent human review, not authorization or evidence of model performance.
+- EXP-030 historical GPU pointers were not captured; new isolated old-path replay supports the alias mechanism but is not direct observation of the historic execution.
+- Old-path diagnostic records gradient hashes; matching K0 gradient tensor files from the independently verified new-path run are present, but the old diagnostic did not separately retain its own gradient tensor file.
+- CPU F-checks use fixture substitutions. The actual CLI is inert, and there is no trusted automated human approval source. Remote identity verification is separate and must be repeated for a future reviewed lock/commit.
+- Scheduler and scaler state equality are checked around temporary update; scheduler epoch progression and cross-epoch RNG/sampler restoration are not validated.
+- Full temporary checkpoints and gradient tensors remain on the server; the repository contains their manifest and hashes.
+- Resource CPU totals are incomplete; reported supervised stage CPU is a measured lower bound rather than full-round CPU.
+- Output boundary checks do not claim protection from adversarial concurrent path replacement.
