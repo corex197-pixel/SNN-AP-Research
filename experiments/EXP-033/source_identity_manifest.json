@@ -1,5 +1,5 @@
 {
-  "code_commit": "b207ea3ac6ade1edca7e9b2e3bbe1a48cad41ba5",
+  "code_commit": "d0a8d2de0a7ef0456d85dac76e301dadc70dd72e",
   "sources": [
     {
       "path": "experiments/EXP-016/compatibility_patch.diff",
@@ -202,7 +202,7 @@
     {
       "path": "/home/hym/keyan1/.local/round014-venv/lib/python3.11/site-packages/spikingjelly/activation_based/auto_cuda/base.py",
       "sha256": "f9e3d57779575f0053f04014714304d29c617f9f9fc6d764b136f8ab2734ec63",
-      "git_blob": "643c12195acf02e3064dc34031b5e4a4c43e04a5",
+      "git_blob": null,
       "tracked": false
     },
     {
@@ -219,8 +219,8 @@
     },
     {
       "path": "experiments/ROUND-031/launch_guard.py",
-      "sha256": "e10adfad3fc4adbbe9873ad61086d3e657fed88ecaf581bedc3d4362f7af59e9",
-      "git_blob": "7f700b0c207b72ea8ed23617d4bb0e125ed4b1e0",
+      "sha256": "91877eee8235032267f03a4bfdb85641e72c3df4f3bc933068c4694be8a123a1",
+      "git_blob": "1c65f51c78ec883ee7c99c06953a00954a22186c",
       "tracked": true
     },
     {
@@ -240,6 +240,60 @@
       "sha256": "dc9d983e9df0c6bf182fd48ff217bac0c7768eb1b7a41e03e352d9e6405787d4",
       "git_blob": "adca393592907c73ff92d64b9f55d17cdfed6a94",
       "tracked": true
+    },
+    {
+      "path": "experiments/EXP-020/config.json",
+      "sha256": "5059c221c1f2702e44c1314651dc8268957bd6cd956b026b5bf0a2805a11ddeb",
+      "git_blob": "a65bd08916a22b0f310d4302b4187cf58831d3e3",
+      "tracked": true
+    },
+    {
+      "path": "experiments/EXP-020/data_split.json",
+      "sha256": "56675fc81200caff16201faf4d7624c80df15401d61565e49f1a9211a60a117b",
+      "git_blob": "0891bfeafe9f15787c4d88a9fec9d698835e1aa8",
+      "tracked": true
+    },
+    {
+      "path": "experiments/EXP-029/config.json",
+      "sha256": "77d812fcb4b6fafddf83188ce23c1d177fbceceb6d797a5d30b9bf1c0aa9502c",
+      "git_blob": "efaf5c6468c56f241144703618df56c9b2a676d1",
+      "tracked": true
+    },
+    {
+      "path": "experiments/EXP-026/selected_neurons.json",
+      "sha256": "56e4d123717a6937ee9b0f9772821c99e266239bcd356a115675643cd21a0736",
+      "git_blob": "8d5037ee09dbc87497dd8414909163a4a479d0bf",
+      "tracked": true
+    },
+    {
+      "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_1",
+      "sha256": "54636561a3ce25bd3e19253c6b0d8538147b0ae398331ac4a2d86c6d987368cd",
+      "git_blob": null,
+      "tracked": false
+    },
+    {
+      "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_2",
+      "sha256": "766b2cef9fbc745cf056b3152224f7cf77163b330ea9a15f9392beb8b89bc5a8",
+      "git_blob": null,
+      "tracked": false
+    },
+    {
+      "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_3",
+      "sha256": "0f00d98ebfb30b3ec0ad19f9756dc2630b89003e10525f5e148445e82aa6a1f9",
+      "git_blob": null,
+      "tracked": false
+    },
+    {
+      "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_4",
+      "sha256": "3f7bb240661948b8f4d53e36ec720d8306f5668bd0071dcb4e6c947f78e9682b",
+      "git_blob": null,
+      "tracked": false
+    },
+    {
+      "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_5",
+      "sha256": "d91802434d8376bbaeeadf58a737e3a1b12ac839077e931237e0dcd43adcb154",
+      "git_blob": null,
+      "tracked": false
     }
   ],
   "inherited_EXP032_source_manifest_sha256": "fda79e44e4bf2ce1b3ecb26d305af003045037240660d6146c811976e99ed8dd",
@@ -250,6 +304,6 @@
     "experiments/ROUND-031/smoke.py": "aef9427c24b28a36617782ac9786967fbc256926",
     "experiments/ROUND-031/endpoint_admission.py": "529dcda3ba556ee18abcd884cba1331b76acd085"
   },
-  "post_smoke_change": "supervisor ledger binding and startup inherited-evidence identity checks only",
-  "policy": "review commit specified at launch after smoke evidence is committed; actual sources validated"
+  "post_smoke_change": "supervisor ledger binding and startup identity checks only",
+  "policy": "review commit specified at launch after smoke evidence is committed; actual sources and train data checked"
 }
