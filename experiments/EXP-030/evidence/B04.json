@@ -1,0 +1,43 @@
+{
+  "contract_id": "B04",
+  "target_groups": [
+    "B0",
+    "P0"
+  ],
+  "actual_sample_count": 512,
+  "actual_input_ids_sha256": "93c4c834c3fd3c8b92a64caa88da8a671e27be23dc2df11999c8e5f3dfbe47d8",
+  "tensor_shapes": {
+    "teacher_logits": [
+      4,
+      512,
+      10
+    ],
+    "P0_logits": [
+      4,
+      512,
+      10
+    ],
+    "teacher_spikes": [
+      4,
+      512,
+      2048,
+      1,
+      1
+    ],
+    "P0_spikes": [
+      4,
+      512,
+      512,
+      1,
+      1
+    ]
+  },
+  "metrics": {
+    "max_normalized_error": 2.403191121990532e-07
+  },
+  "source_manifest_sha256": "6a38c1040d2d402bc5a44ce79e7bd6ef3bd7efe8ae2497a20aa24ca0d1cd6a24",
+  "actual_exit_code": 0,
+  "details": {
+    "raw_artifact": "experiments/EXP-030/models/evidence/temporal.npz"
+  }
+}

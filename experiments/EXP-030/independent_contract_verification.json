@@ -1,0 +1,98 @@
+{
+  "status": "FAILED",
+  "errors": [
+    "assertion:D08_K0:continuous_vs_restored_exact",
+    "assertion:D08_K0:max_parameter_abs_diff",
+    "independent_continuation_mismatch:D08_K0",
+    "assertion:D08_K1:continuous_vs_restored_exact",
+    "assertion:D08_K1:max_parameter_abs_diff",
+    "independent_continuation_mismatch:D08_K1",
+    "assertion:D08_K2:continuous_vs_restored_exact",
+    "assertion:D08_K2:max_parameter_abs_diff",
+    "independent_continuation_mismatch:D08_K2",
+    "assertion:D08_K3:continuous_vs_restored_exact",
+    "assertion:D08_K3:max_parameter_abs_diff",
+    "independent_continuation_mismatch:D08_K3",
+    "assertion:D08_M6:continuous_vs_restored_exact",
+    "assertion:D08_M6:max_parameter_abs_diff",
+    "independent_continuation_mismatch:D08_M6",
+    "independent_candidate:K0",
+    "independent_candidate:K1",
+    "independent_candidate:K2",
+    "independent_candidate:K3",
+    "independent_candidate:M6",
+    "independent_momentum_table:FileNotFoundError(2, 'No such file or directory')"
+  ],
+  "contract_sha256": "bc4cb33dd5dc63635dd1b65d54ef7d0add994bf685fd3df548a0168f9bee4139",
+  "contract_commit": "8e50ebec214c32a9232bf8b344f3602c78ced60d",
+  "source_manifest_sha256": "6a38c1040d2d402bc5a44ce79e7bd6ef3bd7efe8ae2497a20aa24ca0d1cd6a24",
+  "source_manifest_commit": "b9ee7af7ce65986e805983c10146306fa4b500e7",
+  "required_count": 95,
+  "records_count": 95,
+  "independently_recomputed_temporal": {
+    "B04": 2.403191122979792e-07,
+    "B05": 3.7262415076053143e-07,
+    "B06": 5.515470175522595e-07,
+    "B07": 0,
+    "B12_min": 0.5,
+    "B12_max": 2.5,
+    "B12_mean_error": 1.1102230246251565e-16,
+    "B18_nonuniform": 1.0,
+    "B18_shift_different": 2037,
+    "weights_vs_saved_max": 2.0436927972156127e-07
+  },
+  "independently_checked_candidates": {
+    "K0": {
+      "frozen_tensor_differences": [],
+      "gradient_tensors": [
+        "fc2.weight",
+        "fc2.bias"
+      ],
+      "optimizer_exact": true,
+      "continuous_resumed_exact": false,
+      "passed": false
+    },
+    "K1": {
+      "frozen_tensor_differences": [],
+      "gradient_tensors": [
+        "fc2.weight",
+        "fc2.bias"
+      ],
+      "optimizer_exact": true,
+      "continuous_resumed_exact": false,
+      "passed": false
+    },
+    "K2": {
+      "frozen_tensor_differences": [],
+      "gradient_tensors": [
+        "fc2.weight",
+        "fc2.bias"
+      ],
+      "optimizer_exact": true,
+      "continuous_resumed_exact": false,
+      "passed": false
+    },
+    "K3": {
+      "frozen_tensor_differences": [],
+      "gradient_tensors": [
+        "fc2.weight",
+        "fc2.bias"
+      ],
+      "optimizer_exact": true,
+      "continuous_resumed_exact": false,
+      "passed": false
+    },
+    "M6": {
+      "frozen_tensor_differences": [],
+      "gradient_tensors": [
+        "fc2.weight",
+        "fc2.bias"
+      ],
+      "optimizer_exact": true,
+      "continuous_resumed_exact": false,
+      "passed": false
+    }
+  },
+  "formal_training_authorized": false,
+  "formal_evaluation_authorized": false
+}

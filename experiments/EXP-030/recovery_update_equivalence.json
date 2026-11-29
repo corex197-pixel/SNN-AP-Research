@@ -1,0 +1,22 @@
+{
+  "K0": {
+    "exact": false,
+    "max_parameter_difference": 2.568960189819336e-05
+  },
+  "K1": {
+    "exact": false,
+    "max_parameter_difference": 5.1915645599365234e-05
+  },
+  "K2": {
+    "exact": false,
+    "max_parameter_difference": 4.8667192459106445e-05
+  },
+  "K3": {
+    "exact": false,
+    "max_parameter_difference": 4.582107067108154e-05
+  },
+  "M6": {
+    "exact": false,
+    "max_parameter_difference": 5.438178777694702e-05
+  }
+}

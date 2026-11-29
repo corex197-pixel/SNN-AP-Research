@@ -1,0 +1,103 @@
+{
+  "cpu_reproduction": {
+    "same_storage_after_load_state_dict": true,
+    "updating_original_changes_restored_momentum": true,
+    "scope": "CPU synthetic demonstration; GPU alias not directly instrumented"
+  },
+  "actual_momentum_rows": [
+    {
+      "group": "K0",
+      "parameter": "fc2.weight",
+      "same": true,
+      "original_hash_matches": true,
+      "restored_hash_matches": true,
+      "shape_matches": true,
+      "dtype_matches": true
+    },
+    {
+      "group": "K0",
+      "parameter": "fc2.bias",
+      "same": true,
+      "original_hash_matches": true,
+      "restored_hash_matches": true,
+      "shape_matches": true,
+      "dtype_matches": true
+    },
+    {
+      "group": "K1",
+      "parameter": "fc2.weight",
+      "same": true,
+      "original_hash_matches": true,
+      "restored_hash_matches": true,
+      "shape_matches": true,
+      "dtype_matches": true
+    },
+    {
+      "group": "K1",
+      "parameter": "fc2.bias",
+      "same": true,
+      "original_hash_matches": true,
+      "restored_hash_matches": true,
+      "shape_matches": true,
+      "dtype_matches": true
+    },
+    {
+      "group": "K2",
+      "parameter": "fc2.weight",
+      "same": true,
+      "original_hash_matches": true,
+      "restored_hash_matches": true,
+      "shape_matches": true,
+      "dtype_matches": true
+    },
+    {
+      "group": "K2",
+      "parameter": "fc2.bias",
+      "same": true,
+      "original_hash_matches": true,
+      "restored_hash_matches": true,
+      "shape_matches": true,
+      "dtype_matches": true
+    },
+    {
+      "group": "K3",
+      "parameter": "fc2.weight",
+      "same": true,
+      "original_hash_matches": true,
+      "restored_hash_matches": true,
+      "shape_matches": true,
+      "dtype_matches": true
+    },
+    {
+      "group": "K3",
+      "parameter": "fc2.bias",
+      "same": true,
+      "original_hash_matches": true,
+      "restored_hash_matches": true,
+      "shape_matches": true,
+      "dtype_matches": true
+    },
+    {
+      "group": "M6",
+      "parameter": "fc2.weight",
+      "same": true,
+      "original_hash_matches": true,
+      "restored_hash_matches": true,
+      "shape_matches": true,
+      "dtype_matches": true
+    },
+    {
+      "group": "M6",
+      "parameter": "fc2.bias",
+      "same": true,
+      "original_hash_matches": true,
+      "restored_hash_matches": true,
+      "shape_matches": true,
+      "dtype_matches": true
+    }
+  ],
+  "all_rows_match": true,
+  "elapsed_wall_seconds_after_import": 1.5252263608854264,
+  "cpu_seconds_after_import": 7.511954999999998,
+  "interpretation": "possible shared-storage alias from same-device optimizer.load_state_dict; actual GPU run requires independent verification"
+}

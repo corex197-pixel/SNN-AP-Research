@@ -1,0 +1,15 @@
+
+### cpu supervisor log
+/home/heiyuming/.local/lib/python3.11/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+CPU_PREFLIGHT_COMPLETED 38
+
+
+### gpu supervisor log
+/home/heiyuming/.local/lib/python3.11/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+GPU_PREFLIGHT_FINISHED 57
+
+
+### verify supervisor log
+FAILED 95 errors ['assertion:D08_K0:continuous_vs_restored_exact', 'assertion:D08_K0:max_parameter_abs_diff', 'independent_continuation_mismatch:D08_K0', 'assertion:D08_K1:continuous_vs_restored_exact', 'assertion:D08_K1:max_parameter_abs_diff', 'independent_continuation_mismatch:D08_K1', 'assertion:D08_K2:continuous_vs_restored_exact', 'assertion:D08_K2:max_parameter_abs_diff', 'independent_continuation_mismatch:D08_K2', 'assertion:D08_K3:continuous_vs_restored_exact', 'assertion:D08_K3:max_parameter_abs_diff', 'independent_continuation_mismatch:D08_K3', 'assertion:D08_M6:continuous_vs_restored_exact', 'assertion:D08_M6:max_parameter_abs_diff', 'independent_continuation_mismatch:D08_M6', 'independent_candidate:K0', 'independent_candidate:K1', 'independent_candidate:K2', 'independent_candidate:K3', 'independent_candidate:M6', "independent_momentum_table:FileNotFoundError(2, 'No such file or directory')"]

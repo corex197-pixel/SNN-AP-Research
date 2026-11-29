@@ -1,0 +1,23 @@
+{
+  "contract_id": "F22",
+  "target_groups": [
+    "ALL"
+  ],
+  "actual_sample_count": 0,
+  "actual_input_ids_sha256": null,
+  "tensor_shapes": {},
+  "metrics": {
+    "rejected": true,
+    "scenario": "wrong_candidate",
+    "training_calls": 0,
+    "optimizer_formal_updates": 0,
+    "validation_loader_calls": 0,
+    "evaluation_calls": 0
+  },
+  "source_manifest_sha256": "6a38c1040d2d402bc5a44ce79e7bd6ef3bd7efe8ae2497a20aa24ca0d1cd6a24",
+  "actual_exit_code": 0,
+  "details": {
+    "rejection_reason": "DENIED:target:C_M6",
+    "fixture_only": true
+  }
+}

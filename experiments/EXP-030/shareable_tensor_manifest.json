@@ -1,0 +1,131 @@
+{
+  "groups": {
+    "K0": {
+      "file": "experiments/EXP-030/shareable_tensor_evidence/K0.npz",
+      "sha256": "f87bceffade1e2fa390b4af731ab42b5fc479ded827b0be92d4c767528ba5dde",
+      "contents": [
+        "original_model_fc2.weight",
+        "original_model_fc2.bias",
+        "original_momentum_0",
+        "original_momentum_1",
+        "original_gradient_fc2.weight",
+        "original_gradient_fc2.bias",
+        "restored_model_fc2.weight",
+        "restored_model_fc2.bias",
+        "restored_momentum_0",
+        "restored_momentum_1",
+        "continuous_model_fc2.weight",
+        "continuous_model_fc2.bias",
+        "continuous_momentum_0",
+        "continuous_momentum_1",
+        "resumed_model_fc2.weight",
+        "resumed_model_fc2.bias",
+        "resumed_momentum_0",
+        "resumed_momentum_1"
+      ],
+      "note": "lossless selected readout and optimizer momentum tensors; full model checkpoints remain local"
+    },
+    "K1": {
+      "file": "experiments/EXP-030/shareable_tensor_evidence/K1.npz",
+      "sha256": "560cb263e150a1890019b472dd2b45b60baf442403be965730fc2cf2b003d7ef",
+      "contents": [
+        "original_model_fc2.weight",
+        "original_model_fc2.bias",
+        "original_momentum_0",
+        "original_momentum_1",
+        "original_gradient_fc2.weight",
+        "original_gradient_fc2.bias",
+        "restored_model_fc2.weight",
+        "restored_model_fc2.bias",
+        "restored_momentum_0",
+        "restored_momentum_1",
+        "continuous_model_fc2.weight",
+        "continuous_model_fc2.bias",
+        "continuous_momentum_0",
+        "continuous_momentum_1",
+        "resumed_model_fc2.weight",
+        "resumed_model_fc2.bias",
+        "resumed_momentum_0",
+        "resumed_momentum_1"
+      ],
+      "note": "lossless selected readout and optimizer momentum tensors; full model checkpoints remain local"
+    },
+    "K2": {
+      "file": "experiments/EXP-030/shareable_tensor_evidence/K2.npz",
+      "sha256": "963c24c918874579b3abd1ca303743eced3fefb769493083ff065cae332f2887",
+      "contents": [
+        "original_model_fc2.weight",
+        "original_model_fc2.bias",
+        "original_momentum_0",
+        "original_momentum_1",
+        "original_gradient_fc2.weight",
+        "original_gradient_fc2.bias",
+        "restored_model_fc2.weight",
+        "restored_model_fc2.bias",
+        "restored_momentum_0",
+        "restored_momentum_1",
+        "continuous_model_fc2.weight",
+        "continuous_model_fc2.bias",
+        "continuous_momentum_0",
+        "continuous_momentum_1",
+        "resumed_model_fc2.weight",
+        "resumed_model_fc2.bias",
+        "resumed_momentum_0",
+        "resumed_momentum_1"
+      ],
+      "note": "lossless selected readout and optimizer momentum tensors; full model checkpoints remain local"
+    },
+    "K3": {
+      "file": "experiments/EXP-030/shareable_tensor_evidence/K3.npz",
+      "sha256": "49984a7f31c8a31db4edcb6813f4efa7b2fd8828b57301824c19606ab6368968",
+      "contents": [
+        "original_model_fc2.weight",
+        "original_model_fc2.bias",
+        "original_momentum_0",
+        "original_momentum_1",
+        "original_gradient_fc2.weight",
+        "original_gradient_fc2.bias",
+        "restored_model_fc2.weight",
+        "restored_model_fc2.bias",
+        "restored_momentum_0",
+        "restored_momentum_1",
+        "continuous_model_fc2.weight",
+        "continuous_model_fc2.bias",
+        "continuous_momentum_0",
+        "continuous_momentum_1",
+        "resumed_model_fc2.weight",
+        "resumed_model_fc2.bias",
+        "resumed_momentum_0",
+        "resumed_momentum_1"
+      ],
+      "note": "lossless selected readout and optimizer momentum tensors; full model checkpoints remain local"
+    },
+    "M6": {
+      "file": "experiments/EXP-030/shareable_tensor_evidence/M6.npz",
+      "sha256": "8ce93d910f8deeeb10c3068889247afa65a652f0b7ce6dd9104700890ee19e5a",
+      "contents": [
+        "original_model_fc2.weight",
+        "original_model_fc2.bias",
+        "original_momentum_0",
+        "original_momentum_1",
+        "original_gradient_fc2.weight",
+        "original_gradient_fc2.bias",
+        "restored_model_fc2.weight",
+        "restored_model_fc2.bias",
+        "restored_momentum_0",
+        "restored_momentum_1",
+        "continuous_model_fc2.weight",
+        "continuous_model_fc2.bias",
+        "continuous_momentum_0",
+        "continuous_momentum_1",
+        "resumed_model_fc2.weight",
+        "resumed_model_fc2.bias",
+        "resumed_momentum_0",
+        "resumed_momentum_1"
+      ],
+      "note": "lossless selected readout and optimizer momentum tensors; full model checkpoints remain local"
+    }
+  },
+  "cpu_seconds_after_import": 0.9703359999999996,
+  "wall_seconds_after_import": 0.9704039639327675
+}

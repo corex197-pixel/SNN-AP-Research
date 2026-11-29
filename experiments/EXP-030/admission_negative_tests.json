@@ -1,0 +1,236 @@
+{
+  "tests": [
+    {
+      "rejected": true,
+      "scenario": "missing_group",
+      "training_calls": 0,
+      "optimizer_formal_updates": 0,
+      "validation_loader_calls": 0,
+      "evaluation_calls": 0,
+      "rejection_reason": "DENIED:missing:C_K3"
+    },
+    {
+      "rejected": true,
+      "scenario": "teacher_changed",
+      "training_calls": 0,
+      "optimizer_formal_updates": 0,
+      "validation_loader_calls": 0,
+      "evaluation_calls": 0,
+      "rejection_reason": "DENIED:assertion:A01:teacher_sha256"
+    },
+    {
+      "rejected": true,
+      "scenario": "optimizer_scope",
+      "training_calls": 0,
+      "optimizer_formal_updates": 0,
+      "validation_loader_calls": 0,
+      "evaluation_calls": 0,
+      "rejection_reason": "DENIED:assertion:A05:K0_scope"
+    },
+    {
+      "rejected": true,
+      "scenario": "config_changed",
+      "training_calls": 0,
+      "optimizer_formal_updates": 0,
+      "validation_loader_calls": 0,
+      "evaluation_calls": 0,
+      "rejection_reason": "DENIED:assertion:A06:beta"
+    },
+    {
+      "rejected": true,
+      "scenario": "training_remote",
+      "training_calls": 0,
+      "optimizer_formal_updates": 0,
+      "validation_loader_calls": 0,
+      "evaluation_calls": 0,
+      "rejection_reason": "DENIED:remote_lock_mismatch"
+    },
+    {
+      "rejected": true,
+      "scenario": "missing_endpoint",
+      "training_calls": 0,
+      "optimizer_formal_updates": 0,
+      "validation_loader_calls": 0,
+      "evaluation_calls": 0,
+      "rejection_reason": "DENIED:missing_endpoint:M6"
+    },
+    {
+      "rejected": true,
+      "scenario": "missing_reload",
+      "training_calls": 0,
+      "optimizer_formal_updates": 0,
+      "validation_loader_calls": 0,
+      "evaluation_calls": 0,
+      "rejection_reason": "DENIED:endpoint_reload:M6"
+    },
+    {
+      "rejected": true,
+      "scenario": "endpoint_changed",
+      "training_calls": 0,
+      "optimizer_formal_updates": 0,
+      "validation_loader_calls": 0,
+      "evaluation_calls": 0,
+      "rejection_reason": "DENIED:endpoint_identity:M6"
+    },
+    {
+      "rejected": true,
+      "scenario": "training_incomplete",
+      "training_calls": 0,
+      "optimizer_formal_updates": 0,
+      "validation_loader_calls": 0,
+      "evaluation_calls": 0,
+      "rejection_reason": "DENIED:training_incomplete:M6"
+    },
+    {
+      "rejected": true,
+      "scenario": "evaluation_remote",
+      "training_calls": 0,
+      "optimizer_formal_updates": 0,
+      "validation_loader_calls": 0,
+      "evaluation_calls": 0,
+      "rejection_reason": "DENIED:remote_lock_mismatch"
+    },
+    {
+      "rejected": true,
+      "scenario": "missing_B01",
+      "training_calls": 0,
+      "optimizer_formal_updates": 0,
+      "validation_loader_calls": 0,
+      "evaluation_calls": 0,
+      "rejection_reason": "DENIED:missing:B01"
+    },
+    {
+      "rejected": true,
+      "scenario": "missing_B02",
+      "training_calls": 0,
+      "optimizer_formal_updates": 0,
+      "validation_loader_calls": 0,
+      "evaluation_calls": 0,
+      "rejection_reason": "DENIED:missing:B02"
+    },
+    {
+      "rejected": true,
+      "scenario": "missing_B03",
+      "training_calls": 0,
+      "optimizer_formal_updates": 0,
+      "validation_loader_calls": 0,
+      "evaluation_calls": 0,
+      "rejection_reason": "DENIED:missing:B03"
+    },
+    {
+      "rejected": true,
+      "scenario": "missing_momentum",
+      "training_calls": 0,
+      "optimizer_formal_updates": 0,
+      "validation_loader_calls": 0,
+      "evaluation_calls": 0,
+      "rejection_reason": "DENIED:missing:D05_K0"
+    },
+    {
+      "rejected": true,
+      "scenario": "altered_momentum",
+      "training_calls": 0,
+      "optimizer_formal_updates": 0,
+      "validation_loader_calls": 0,
+      "evaluation_calls": 0,
+      "rejection_reason": "DENIED:independent_optimizer_mismatch:D04_K0,independent_momentum_mismatch:D05_K0"
+    },
+    {
+      "rejected": true,
+      "scenario": "joint_count_256",
+      "training_calls": 0,
+      "optimizer_formal_updates": 0,
+      "validation_loader_calls": 0,
+      "evaluation_calls": 0,
+      "rejection_reason": "DENIED:input:B04,evidence_identity:B04"
+    },
+    {
+      "rejected": true,
+      "scenario": "same_count_wrong_ids",
+      "training_calls": 0,
+      "optimizer_formal_updates": 0,
+      "validation_loader_calls": 0,
+      "evaluation_calls": 0,
+      "rejection_reason": "DENIED:input:B04"
+    },
+    {
+      "rejected": true,
+      "scenario": "passed_but_error",
+      "training_calls": 0,
+      "optimizer_formal_updates": 0,
+      "validation_loader_calls": 0,
+      "evaluation_calls": 0,
+      "rejection_reason": "DENIED:assertion:B04:max_normalized_error"
+    },
+    {
+      "rejected": true,
+      "scenario": "missing_evidence",
+      "training_calls": 0,
+      "optimizer_formal_updates": 0,
+      "validation_loader_calls": 0,
+      "evaluation_calls": 0,
+      "rejection_reason": "DENIED:evidence_missing:B04"
+    },
+    {
+      "rejected": true,
+      "scenario": "changed_evidence_hash",
+      "training_calls": 0,
+      "optimizer_formal_updates": 0,
+      "validation_loader_calls": 0,
+      "evaluation_calls": 0,
+      "rejection_reason": "DENIED:evidence_hash:B04"
+    },
+    {
+      "rejected": true,
+      "scenario": "changed_source",
+      "training_calls": 0,
+      "optimizer_formal_updates": 0,
+      "validation_loader_calls": 0,
+      "evaluation_calls": 0,
+      "rejection_reason": "DENIED:source changed:/home/hym/keyan1/experiments/ROUND-028/verifier.py"
+    },
+    {
+      "rejected": true,
+      "scenario": "wrong_candidate",
+      "training_calls": 0,
+      "optimizer_formal_updates": 0,
+      "validation_loader_calls": 0,
+      "evaluation_calls": 0,
+      "rejection_reason": "DENIED:target:C_M6"
+    },
+    {
+      "rejected": true,
+      "scenario": "old_lock",
+      "training_calls": 0,
+      "optimizer_formal_updates": 0,
+      "validation_loader_calls": 0,
+      "evaluation_calls": 0,
+      "rejection_reason": "DENIED:old_or_wrong_admission_lock"
+    },
+    {
+      "rejected": true,
+      "scenario": "missing_training_authorization",
+      "training_calls": 0,
+      "optimizer_formal_updates": 0,
+      "validation_loader_calls": 0,
+      "evaluation_calls": 0,
+      "rejection_reason": "DENIED:missing_independent_review_or_user_authorization"
+    },
+    {
+      "rejected": true,
+      "scenario": "missing_review_authorization",
+      "training_calls": 0,
+      "optimizer_formal_updates": 0,
+      "validation_loader_calls": 0,
+      "evaluation_calls": 0,
+      "rejection_reason": "DENIED:missing_independent_review_or_user_authorization"
+    }
+  ],
+  "all_rejected": true,
+  "positive_controls": {
+    "training": 1,
+    "validation_loader": 1,
+    "evaluation": 1
+  },
+  "scope": "actual formal_entry.run with synthetic evidence, authorization and action spies"
+}

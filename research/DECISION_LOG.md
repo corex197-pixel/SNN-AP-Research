@@ -92,3 +92,5 @@ Retain UniSparse controlled baseline and EXP-028 conventional finetuning control
 
 ## DEC-028 — REPAIR + INDEPENDENT ADMISSION
 One final bounded repair; preserve EXP-029 PARTIAL / INVALID_EVIDENCE. Stage A only: precommitted independent contract and real temporary-candidate checks. Stop for theoretical review and separate authorization; no training or official validation.
+
+ROUND-028 stage-A stop: EXP-030 recovery next-update exactness failed for K0/K1/K2/K3/M6; do not generate admission lock or train. Preserve all evidence and require independent researcher review; no new scientific decision inferred. See ../experiments/EXP-030/REPORT.md.

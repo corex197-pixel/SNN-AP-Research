@@ -1,0 +1,4 @@
+stage,exit_code,wall_seconds,measured_child_cpu_seconds,gpu_wall_upper_bound_seconds,accounting
+cpu,0,5.827602277044207,32.120787,0,whole supervised process; GPU wall includes initialization
+gpu,0,35.42606557300314,54.879579,35.42606557300314,whole supervised process; GPU wall includes initialization
+verify,1,7.38896357617341,47.019922,0,whole supervised process; GPU wall includes initialization

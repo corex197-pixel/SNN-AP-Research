@@ -1,0 +1,30 @@
+{
+  "execution_status": "PREFLIGHT_FAILED",
+  "admission_status": "BLOCKED",
+  "formal_training_authorized": false,
+  "formal_training_started": false,
+  "formal_validation_read": false,
+  "independent_errors": [
+    "assertion:D08_K0:continuous_vs_restored_exact",
+    "assertion:D08_K0:max_parameter_abs_diff",
+    "independent_continuation_mismatch:D08_K0",
+    "assertion:D08_K1:continuous_vs_restored_exact",
+    "assertion:D08_K1:max_parameter_abs_diff",
+    "independent_continuation_mismatch:D08_K1",
+    "assertion:D08_K2:continuous_vs_restored_exact",
+    "assertion:D08_K2:max_parameter_abs_diff",
+    "independent_continuation_mismatch:D08_K2",
+    "assertion:D08_K3:continuous_vs_restored_exact",
+    "assertion:D08_K3:max_parameter_abs_diff",
+    "independent_continuation_mismatch:D08_K3",
+    "assertion:D08_M6:continuous_vs_restored_exact",
+    "assertion:D08_M6:max_parameter_abs_diff",
+    "independent_continuation_mismatch:D08_M6",
+    "independent_candidate:K0",
+    "independent_candidate:K1",
+    "independent_candidate:K2",
+    "independent_candidate:K3",
+    "independent_candidate:M6",
+    "independent_momentum_table:FileNotFoundError(2, 'No such file or directory')"
+  ]
+}

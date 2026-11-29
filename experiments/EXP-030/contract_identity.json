@@ -1,0 +1,10 @@
+{
+  "contract_commit": "8e50ebec214c32a9232bf8b344f3602c78ced60d",
+  "contract_json_sha256": "bc4cb33dd5dc63635dd1b65d54ef7d0add994bf685fd3df548a0168f9bee4139",
+  "contract_md_sha256": "f075006ec65043cfe2440d8167f6ceab54404ccde69429d653baed233ac5d61b",
+  "code_commit": "470d16b0ef5223d8e951ee8886b11277e5021527",
+  "source_manifest_commit": "b9ee7af7ce65986e805983c10146306fa4b500e7",
+  "source_manifest_sha256": "6a38c1040d2d402bc5a44ce79e7bd6ef3bd7efe8ae2497a20aa24ca0d1cd6a24",
+  "attestation_commit": "ed0390e06a86ea380834386d221d263a8b949add",
+  "candidate_lock": "NOT_CREATED"
+}

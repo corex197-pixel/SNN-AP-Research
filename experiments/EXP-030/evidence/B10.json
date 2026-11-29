@@ -1,0 +1,60 @@
+{
+  "contract_id": "B10",
+  "target_groups": [
+    "ALL"
+  ],
+  "actual_sample_count": 0,
+  "actual_input_ids_sha256": null,
+  "tensor_shapes": {},
+  "metrics": {
+    "equal_damage": true
+  },
+  "source_manifest_sha256": "6a38c1040d2d402bc5a44ce79e7bd6ef3bd7efe8ae2497a20aa24ca0d1cd6a24",
+  "actual_exit_code": 0,
+  "details": {
+    "damage": [
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        2.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "weights": [
+      [
+        1.0,
+        0.5,
+        1.0
+      ],
+      [
+        1.0,
+        0.5,
+        1.0
+      ],
+      [
+        1.0,
+        2.5,
+        1.0
+      ],
+      [
+        1.0,
+        0.5,
+        1.0
+      ]
+    ]
+  }
+}

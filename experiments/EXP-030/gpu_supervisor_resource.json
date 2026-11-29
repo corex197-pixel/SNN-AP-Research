@@ -1,0 +1,9 @@
+{
+  "stage": "gpu",
+  "exit_code": 0,
+  "timed_out": false,
+  "wall_seconds": 35.42606557300314,
+  "child_cpu_seconds": 54.879579,
+  "gpu_uuid": "GPU-a2cc60c0-2774-a27c-7743-76d6235507f6",
+  "process_tree_accounting": "waited child and reaped descendants; work preceding this supervisor not included"
+}

@@ -1,0 +1,7 @@
+- Stage A failed: five next-step comparisons are not exact; candidate lock not generated.
+- The original independent verification contained a missing-CSV error due to an output-path defect; a later separate CPU audit checked the relocated CSV against all ten saved momentum tensors. Original failure remains unchanged.
+- Same-device optimizer-state storage alias is demonstrated on CPU only; the original GPU run did not instrument storage pointers, so its root cause is not proven.
+- 25 gate negatives exercise `formal_entry.run` with injected fixtures and inert spies; that API accepts caller-supplied authorization and remote-match values. CLI denies unconditionally; production independent authentication is not established.
+- Full temporary checkpoints remain on server, not GitHub. The lossless exported fc2/momentum subset and the temporal NPZ are shareable, while the raw manifest hashes full files.
+- CPU accounting is incomplete for preparation, some independent checks and imports. The supervised process-tree measurements are a lower bound, not total CPU consumption.
+- Formal training, formal validation and test set were not used; hypotheses remain untested.

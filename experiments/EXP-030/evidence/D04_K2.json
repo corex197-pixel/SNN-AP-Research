@@ -1,0 +1,51 @@
+{
+  "contract_id": "D04_K2",
+  "target_groups": [
+    "K2"
+  ],
+  "actual_sample_count": 256,
+  "actual_input_ids_sha256": "d6a2a69cb6b00d60f5f449c0c8a9ffdd3dbdaff0073d0e6e0deca9ddc6d61213",
+  "tensor_shapes": {
+    "input": [
+      256,
+      3,
+      32,
+      32
+    ]
+  },
+  "metrics": {
+    "optimizer_state_exact": true
+  },
+  "source_manifest_sha256": "6a38c1040d2d402bc5a44ce79e7bd6ef3bd7efe8ae2497a20aa24ca0d1cd6a24",
+  "actual_exit_code": 0,
+  "details": {
+    "original": "experiments/EXP-030/models/evidence/K2/original.pth",
+    "restored": "experiments/EXP-030/models/evidence/K2/restored.pth",
+    "continuous": "experiments/EXP-030/models/evidence/K2/continuous.pth",
+    "resumed": "experiments/EXP-030/models/evidence/K2/resumed.pth",
+    "momentum_rows": [
+      {
+        "group": "K2",
+        "parameter": "fc2.weight",
+        "shape": "[100, 512, 1, 1]",
+        "dtype": "torch.float32",
+        "restored_shape": "[100, 512, 1, 1]",
+        "restored_dtype": "torch.float32",
+        "max_abs_difference": 0.0,
+        "original_sha256": "a05ab0a0840e08878a47a7dfdbb51d1253939ee6f80bd677c167e8980407f257",
+        "restored_sha256": "a05ab0a0840e08878a47a7dfdbb51d1253939ee6f80bd677c167e8980407f257"
+      },
+      {
+        "group": "K2",
+        "parameter": "fc2.bias",
+        "shape": "[100]",
+        "dtype": "torch.float32",
+        "restored_shape": "[100]",
+        "restored_dtype": "torch.float32",
+        "max_abs_difference": 0.0,
+        "original_sha256": "184ce17aed76258fc53eba21878f804ca706ef920fdd3e6d26d246c9849157f9",
+        "restored_sha256": "184ce17aed76258fc53eba21878f804ca706ef920fdd3e6d26d246c9849157f9"
+      }
+    ]
+  }
+}
