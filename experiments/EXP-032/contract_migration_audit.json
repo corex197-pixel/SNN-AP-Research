@@ -1,0 +1,30 @@
+{
+  "original_sha256": "bc4cb33dd5dc63635dd1b65d54ef7d0add994bf685fd3df548a0168f9bee4139",
+  "migrated_sha256": "ece2e18d7a553a35d7bf60576e8954bed3e0c2897b5c245ceb7042b3f0bd0290",
+  "original_count": 95,
+  "migrated_count": 95,
+  "contract_ids_equal": true,
+  "compared_fields": [
+    "contract_id",
+    "stage",
+    "target_groups",
+    "required_input_identity",
+    "expected_sample_count",
+    "expected_input_ids_sha256",
+    "required_tensor_shapes",
+    "required_assertions",
+    "numeric_tolerance",
+    "failure_action",
+    "source_protocol",
+    "evidence_kind"
+  ],
+  "disallowed_differences": [],
+  "allowed_changes": [
+    "experiment identity",
+    "stage authorization",
+    "derived task reference",
+    "evidence directory",
+    "source manifest path"
+  ],
+  "status": "PASSED"
+}
