@@ -1,5 +1,5 @@
 {
-  "code_commit": "c8bf9d315cc0a8ea86ae6d26826755b167d719b5",
+  "code_commit": "b207ea3ac6ade1edca7e9b2e3bbe1a48cad41ba5",
   "sources": [
     {
       "path": "experiments/EXP-016/compatibility_patch.diff",
@@ -219,8 +219,8 @@
     },
     {
       "path": "experiments/ROUND-031/launch_guard.py",
-      "sha256": "4f9580bd10c10d01b5b3def3e0551c9b3e7f0398c45e306d08510ee5fd682e90",
-      "git_blob": "71752ba1b99fdcc131d4de1fdc5416e2e0a7dc7a",
+      "sha256": "e10adfad3fc4adbbe9873ad61086d3e657fed88ecaf581bedc3d4362f7af59e9",
+      "git_blob": "7f700b0c207b72ea8ed23617d4bb0e125ed4b1e0",
       "tracked": true
     },
     {
@@ -231,8 +231,8 @@
     },
     {
       "path": "experiments/ROUND-031/supervisor.py",
-      "sha256": "11e31a81aabcf1baad3ef7830be9024eee2fff9aa904d71fbb63ae651a139d13",
-      "git_blob": "c50780daa2d748b61ee4537b4056524e067d5713",
+      "sha256": "272275779a065de08c26e255c06a2996987db72ca2cdbe073cd86e7ad84ebf31",
+      "git_blob": "aa7f0ff6558f4b2fdb7d5621ae1ee3f87f7ce1f4",
       "tracked": true
     },
     {
@@ -243,5 +243,13 @@
     }
   ],
   "inherited_EXP032_source_manifest_sha256": "fda79e44e4bf2ce1b3ecb26d305af003045037240660d6146c811976e99ed8dd",
-  "policy": "review commit specified at launch after smoke evidence is committed; tracked blobs and external compatibility source checked"
+  "smoke_execution_code_commit": "c8bf9d315cc0a8ea86ae6d26826755b167d719b5",
+  "smoke_execution_head": "4f376f31a2d97fa3ea2089a82ebf2b965776ff36",
+  "unchanged_scientific_source_blobs": {
+    "experiments/ROUND-031/train.py": "adca393592907c73ff92d64b9f55d17cdfed6a94",
+    "experiments/ROUND-031/smoke.py": "aef9427c24b28a36617782ac9786967fbc256926",
+    "experiments/ROUND-031/endpoint_admission.py": "529dcda3ba556ee18abcd884cba1331b76acd085"
+  },
+  "post_smoke_change": "supervisor ledger binding and startup inherited-evidence identity checks only",
+  "policy": "review commit specified at launch after smoke evidence is committed; actual sources validated"
 }
