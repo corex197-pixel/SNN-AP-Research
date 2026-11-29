@@ -1,0 +1,13 @@
+{
+  "status": "COMPLETED",
+  "code_sha": "76f8c01edb1f4ca7dc4719c82ed307d66b02716f",
+  "stage_id": "EXP-033-RUN-001",
+  "completed_epochs": {
+    "K0": 5,
+    "K1": 5,
+    "K2": 5,
+    "K3": 5,
+    "M6": 5
+  },
+  "training_seconds": 763.8128394610249
+}

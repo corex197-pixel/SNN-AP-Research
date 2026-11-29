@@ -1,0 +1,13 @@
+{
+  "unchanged": true,
+  "before_count": 457,
+  "after_count": 457,
+  "changes": {
+    "added": [],
+    "removed": [],
+    "modified": []
+  },
+  "cpu_seconds": 3.722991,
+  "wall_seconds": 3.7230659378692508,
+  "scope": "after actual training and endpoint; includes ignored local evidence"
+}

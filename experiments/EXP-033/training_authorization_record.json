@@ -1,0 +1,11 @@
+{
+  "source": "interactive terminal human approval",
+  "scope": "EXP-033 five-group training and endpoint; no validation",
+  "reviewed_commit": "76f8c01edb1f4ca7dc4719c82ed307d66b02716f",
+  "source_manifest_sha256": "24d71af2c1d2dc3679ea4f3bce77446d608bb030ba802267adbe2e4c56e1fe30",
+  "config_sha256": "5e7b5def11c71e40f43fa070d7a2a3a9c47921fe90862156092cac9978d158fb",
+  "gpu_uuid": "GPU-a2cc60c0-2774-a27c-7743-76d6235507f6",
+  "remaining_gpu_seconds": 1780.1230763839558,
+  "remaining_cpu_seconds": 5063.018894,
+  "approved_challenge": "APPROVE EXP-033 76f8c01edb1f4ca7dc4719c82ed307d66b02716f 24d71af2c1d2dc3679ea4f3bce77446d608bb030ba802267adbe2e4c56e1fe30 5e7b5def11c71e40f43fa070d7a2a3a9c47921fe90862156092cac9978d158fb"
+}

@@ -100,3 +100,7 @@ DEC-029 SUSPEND + ROOT CAUSE REPAIR: preserve EXP-029/030 statuses, suspend PD-T
 DEC-030 INTEGRATE + FINAL GPU ADMISSION: accept EXP-031 CPU-scoped findings, preserve historical statuses, execute EXP-032 95-check GPU preflight only; no formal action without independent review and new authorization.
 
 DEC-031 IMPLEMENT + FINAL BOUNDED VALIDATION: accept independent review of EXP-032, preserve historical states, prepare EXP-033; require human confirmation bound to new execution identities before training; formal evaluation remains unauthorized.
+
+EXP-033 delivery audit: preserve actual five-group training and candidate lock; original evaluation entry_negative_tests is absent from ROUND-031 candidate lock required set. Do not retrospectively change the original lock or represent endpoint protocol coverage as complete. Formal evaluation remains blocked pending theory review and a separately authorized solution.
+
+EXP-033 data isolation deviation: the shared loader preloads held-out validation records while training and endpoint consume train-only indices. Preserve evidence and defer protocol-validity assessment to the researcher; no validation evaluation or automatic further experiment.

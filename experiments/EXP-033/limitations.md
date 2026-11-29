@@ -1,5 +1,6 @@
-- No formal training or endpoint admission has run; user must confirm the final commit and fixed identities at an interactive terminal.
-- The five-group GPU smoke compares the actual step gradients with EXP-032; it is not a full five-epoch training or endpoint test.
-- CPU accounting is incomplete; a 300-second unmeasured preparation reserve is a precaution, not a measured total.
-- EXP-032 tested a single-step disk restore, not cross-epoch resumption; this run does not automatically resume or restart.
-- Formal validation and official testing remain prohibited, and H-030/H-031/H-032 remain UNTESTED.
+- The endpoint process completed 11 recorded object-level tests, but its candidate lock omitted the originally required evaluation entry_negative_tests item; formal evaluation readiness is incomplete. Preserve the original lock; no retroactive claim that the omission passed.
+- EXP-032 evaluation negatives used fixtures and do not prove the future actual EXP-033 evaluation entry. Formal evaluation requires independent review, a properly verified entry, and separate user authorization.
+- CPU delivery verification rechecked all 30 checkpoint hashes and actual endpoint state, but did not rerun GPU forward or spikes; it relies on preserved actual endpoint execution evidence for those checks.
+- GPU process wall is an upper bound including startup and interactive wait, not measured kernel time. CPU accounting excludes some preparation, imports and process-tree activity.
+- The five final checkpoints and 25 recovery checkpoints remain on the server and are not committed to GitHub.
+- The loader unpickles all 50,000 CIFAR training-file records into memory, including held-out development-validation images and labels. No evidence shows validation indices were sampled, forwarded or evaluated, but physical no-access was not met. Official test batches were not read by this loader. H-030/H-031/H-032 remain UNTESTED.

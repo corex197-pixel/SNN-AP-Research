@@ -1,0 +1,38 @@
+{
+  "original_round027_gate_required_tests": [
+    "endpoint_K0",
+    "endpoint_K1",
+    "endpoint_K2",
+    "endpoint_K3",
+    "endpoint_M6",
+    "entry_negative_tests",
+    "forward_reload_K0",
+    "forward_reload_K1",
+    "forward_reload_K2",
+    "forward_reload_K3",
+    "forward_reload_M6",
+    "training_complete"
+  ],
+  "candidate_lock_required_tests": [
+    "endpoint_K0",
+    "endpoint_K1",
+    "endpoint_K2",
+    "endpoint_K3",
+    "endpoint_M6",
+    "forward_reload_K0",
+    "forward_reload_K1",
+    "forward_reload_K2",
+    "forward_reload_K3",
+    "forward_reload_M6",
+    "training_complete"
+  ],
+  "missing_from_candidate_lock": [
+    "entry_negative_tests"
+  ],
+  "finding": "ROUND-031 endpoint implementation omitted the original evaluation entry_negative_tests item from its required set; inherited EXP-032 fixture tests are not an actual new EXP-033 evaluator check.",
+  "candidate_lock_unchanged": true,
+  "endpoint_runtime_status": "ENDPOINT_ADMISSION_COMPLETED",
+  "formal_evaluation_authorized": false,
+  "evaluation_readiness": "INCOMPLETE_PENDING_INDEPENDENT_REVIEW",
+  "full_scientific_performance_validity": "NOT_ESTABLISHED"
+}

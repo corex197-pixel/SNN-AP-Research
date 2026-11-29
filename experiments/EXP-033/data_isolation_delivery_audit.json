@@ -1,0 +1,15 @@
+{
+  "status": "HELD_OUT_ARRAYS_PRELOADED_BUT_NO_EVALUATION_OBSERVED",
+  "source": "experiments/ROUND-014/controlled_data.py",
+  "source_sha256": "6cd794b252ad7219e2e9f880533aa8d41e832f03a6f8629bf3c8c2b9b8e52792",
+  "loader_behavior": "opens five CIFAR train data_batch files, unpickles and concatenates all 50000 images and labels, including records belonging to development-validation split",
+  "training_indices_count": 45000,
+  "development_validation_indices_count": 4500,
+  "diagnostic_count": 500,
+  "D_grad_count": 512,
+  "D_grad_subset_of_train": true,
+  "train_validation_disjoint": true,
+  "model_input_indices": "training loader uses split train only; endpoint loader uses D_grad subset; sequences checked in delivery_integrity_audit.json",
+  "formal_validation_loader_constructed_or_evaluated": false,
+  "qualification": "Bulk unpickling loads held-out records into process memory; strict no-access interpretation is breached. No evidence of held-out samples being selected, forwarded or used for model updates. Full protocol validity requires independent researcher review."
+}

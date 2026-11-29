@@ -1,16 +1,7 @@
 {
-  "execution_status": "IMPLEMENTED_NOT_RUN",
-  "phase": "PENDING_HUMAN_START_CONFIRMATION",
-  "formal_training_started": false,
-  "completed_epochs": {
-    "K0": 0,
-    "K1": 0,
-    "K2": 0,
-    "K3": 0,
-    "M6": 0
-  },
-  "formal_validation_read": false,
-  "official_test_read": false,
-  "training_authorization_record": "NOT_CREATED",
-  "integration_smoke": "PASSED"
+  "status": "ENDPOINT_ADMISSION_COMPLETED",
+  "phase": "endpoint_admission",
+  "code_sha": "76f8c01edb1f4ca7dc4719c82ed307d66b02716f",
+  "stage_id": "EXP-033-RUN-001",
+  "validation_started": false
 }

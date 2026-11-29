@@ -1,0 +1,15 @@
+{
+  "training_execution": "TRAINING_COMPLETED",
+  "endpoint_process": "ENDPOINT_ADMISSION_COMPLETED",
+  "endpoint_protocol_coverage": "INCOMPLETE",
+  "missing_requirement": "entry_negative_tests",
+  "candidate_evaluation_lock": "PENDING_INDEPENDENT_REVIEW_NOT_FORMAL_AUTHORIZATION",
+  "formal_validation_started": false,
+  "official_test_access": false,
+  "scientific_validity": "NOT_ESTABLISHED",
+  "H-030": "UNTESTED",
+  "H-031": "UNTESTED",
+  "H-032": "UNTESTED",
+  "data_isolation": "HELD_OUT_ARRAYS_PRELOADED_BUT_NO_EVALUATION_OBSERVED",
+  "strict_no_validation_access": "NOT_MET_BY_BULK_LOADER"
+}
