@@ -1,0 +1,5 @@
+- No formal training or endpoint admission has run; user must confirm the final commit and fixed identities at an interactive terminal.
+- The five-group GPU smoke compares the actual step gradients with EXP-032; it is not a full five-epoch training or endpoint test.
+- CPU accounting is incomplete; a 300-second unmeasured preparation reserve is a precaution, not a measured total.
+- EXP-032 tested a single-step disk restore, not cross-epoch resumption; this run does not automatically resume or restart.
+- Formal validation and official testing remain prohibited, and H-030/H-031/H-032 remain UNTESTED.

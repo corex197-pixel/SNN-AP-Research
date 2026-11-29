@@ -1,0 +1,8 @@
+{
+  "actual_formal_code_commit": "d0a8d2de0a7ef0456d85dac76e301dadc70dd72e",
+  "smoke_code_commit": "c8bf9d315cc0a8ea86ae6d26826755b167d719b5",
+  "smoke_head": "4f376f31a2d97fa3ea2089a82ebf2b965776ff36",
+  "source_manifest_sha256": "24d71af2c1d2dc3679ea4f3bce77446d608bb030ba802267adbe2e4c56e1fe30",
+  "config_sha256": "5e7b5def11c71e40f43fa070d7a2a3a9c47921fe90862156092cac9978d158fb",
+  "reviewed_result_commit": "provided separately after commit"
+}

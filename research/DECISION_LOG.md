@@ -98,3 +98,5 @@ ROUND-028 stage-A stop: EXP-030 recovery next-update exactness failed for K0/K1/
 DEC-029 SUSPEND + ROOT CAUSE REPAIR: preserve EXP-029/030 statuses, suspend PD-TKD performance tests. EXP-031 CPU-only engineering checks completed; no inference that historical GPU admission passed, no automatic GPU or formal stage. Await independent review.
 
 DEC-030 INTEGRATE + FINAL GPU ADMISSION: accept EXP-031 CPU-scoped findings, preserve historical statuses, execute EXP-032 95-check GPU preflight only; no formal action without independent review and new authorization.
+
+DEC-031 IMPLEMENT + FINAL BOUNDED VALIDATION: accept independent review of EXP-032, preserve historical states, prepare EXP-033; require human confirmation bound to new execution identities before training; formal evaluation remains unauthorized.

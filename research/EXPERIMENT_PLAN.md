@@ -89,3 +89,6 @@ Precommit independent acceptance contract, then CPU and single GPU temporary-mod
 
 ## ROUND-030 EXP-032
 DEC-030 fixed 95-check contract migration and one GPU engineering preflight; no formal training or validation. Candidate lock awaits human independent review and additional authorization. See ROUND-030-TASK.md.
+
+## ROUND-031 EXP-033
+Fixed five groups five epochs followed by endpoint admission only, no validation. Human confirmation after final source and config identities is required. See ROUND-031-TASK.md.

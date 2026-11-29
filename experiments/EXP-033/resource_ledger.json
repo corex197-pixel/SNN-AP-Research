@@ -1,0 +1,19 @@
+{
+  "gpu_process_wall_seconds": 19.876923616044223,
+  "measured_cpu_seconds": 36.981106000000004,
+  "cpu_unmeasured_preparation_reserve_seconds": 300.0,
+  "stages": [
+    {
+      "stage": "smoke",
+      "state": "FINISHED",
+      "wall_seconds": 19.876923616044223,
+      "measured_cpu_seconds": 36.981106000000004,
+      "exit_code": 0,
+      "timed_out": false,
+      "gpu_uuid": "GPU-a2cc60c0-2774-a27c-7743-76d6235507f6",
+      "cpu_limitations": "live process polling can miss already reaped descendants"
+    }
+  ],
+  "gpu_budget_seconds": 1800,
+  "cpu_budget_seconds": 5400
+}
