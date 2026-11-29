@@ -15,6 +15,12 @@ else:
  state={'gpu_process_wall_seconds':0.,'measured_cpu_seconds':0.,'cpu_unmeasured_preparation_reserve_seconds':300.,'stages':[],'gpu_budget_seconds':1800,'cpu_budget_seconds':5400};dump('resource_ledger.json',state)
 if mode=='smoke' and any(z['stage']=='smoke' for z in state['stages']):raise SystemExit('no repeated smoke')
 if mode=='start' and (not any(z['stage']=='smoke' and z['exit_code']==0 for z in state['stages']) or any(z['stage'] in ('training','endpoint') for z in state['stages'])):raise SystemExit('no completed smoke or attempt already exists')
+if mode=='start':
+ reviewed=os.environ.get('ROUND031_REVIEW_COMMIT','')
+ if len(reviewed)!=40:raise SystemExit('reviewed commit required')
+ try:baseline=subprocess.check_output(['git','show',reviewed+':experiments/EXP-033/resource_ledger.json'],cwd=ROOT,stderr=subprocess.DEVNULL)
+ except subprocess.CalledProcessError:raise SystemExit('remote-reviewed budget ledger missing')
+ if baseline!=ledger.read_bytes():raise SystemExit('budget ledger differs from reviewed commit; refusing reset')
 def terminate_tree(pid,force=False):
  try:
   pr=psutil.Process(pid);children=pr.children(recursive=True)
