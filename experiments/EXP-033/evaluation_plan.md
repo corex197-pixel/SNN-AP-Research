@@ -1,0 +1,1 @@
+Formal validation and official test access remain prohibited in ROUND-031. The endpoint process uses only fixed training-source D_grad IDs and does not launch evaluation. A candidate evaluation lock, if generated, requires independent review and separate authorization.

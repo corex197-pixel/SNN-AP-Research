@@ -1,0 +1,11 @@
+"""Five temporary students through the actual training_step; never formal training."""
+import sys,json,hashlib,random,time,traceback
+from pathlib import Path
+import train as T
+from common import *
+E=T.E
+assert __name__=='__main__'
+T.init_runtime();teacher=T.model_teacher();p0,_,_=T.model_p0(teacher);th=T.statehash(teacher);ph=T.statehash(p0);split=json.loads(T.SPL.read_text());data=T.K.TrainFileOnly(split['train'],True);dl,seq,_=T.training_loader(data,split['train'],1);x,y,sid=next(iter(dl));assert sid.tolist()==seq[:256] and T.idhash(sid.tolist())=='d6a2a69cb6b00d60f5f449c0c8a9ffdd3dbdaff0073d0e6e0deca9ddc6d61213';x=x.cuda();y=y.cuda();baseline=json.loads((T.ROOT/'experiments/EXP-032/candidate_preflight_results.json').read_text());rows={};h=lambda t:hashlib.sha256(t.contiguous().numpy().tobytes()).hexdigest()
+for g in T.NAMES:
+ random.seed(12450);T.np.random.seed(12450);T.torch.manual_seed(12450);T.torch.cuda.manual_seed(12450);m,_,_=T.model_p0(teacher);before=T.snapshot(m);assert T.statehash(m)==ph;opt,sch,sc=T.setup_student(m);assert sorted(n for n,p in m.named_parameters() if p.requires_grad)==['fc2.bias','fc2.weight'];z,loss,ce,kd,d,w,kl,skip,grad=T.training_step(g,m,opt,sc,teacher,p0,x,y);ref=baseline[g]['details']['gradient_sha256'];actual={n:h(v) for n,v in grad.items()};after=T.snapshot(m);bad=[n for n,v in before.items() if n not in ('fc2.weight','fc2.bias') and not T.torch.equal(v,after[n])];ok=not bad and not skip and actual==ref and T.statehash(teacher)==th and T.statehash(p0)==ph and T.manual_calls['count']==0 and sum(p.numel() for p in m.parameters())==11399524;rows[g]={'gradient_sha256':actual,'EXP032_gradient_sha256':ref,'gradient_hash_equal':actual==ref,'loss':float(loss),'CE':float(ce),'KD':float(kd),'frozen_differences':bad,'teacher_and_P0_unchanged':T.statehash(teacher)==th and T.statehash(p0)==ph,'manual_calls':T.manual_calls['count'],'AMP_skipped':skip,'passed':bool(ok)};T.dump('actual_training_entry_tests_partial.json',{'groups':rows});assert ok,g
+a={'status':'PASSED','groups':rows,'samples':len(sid),'sample_ids_sha256':T.idhash(sid.tolist()),'actual_training_step':'ROUND-031/train.py:training_step','formal_training_started':False,'formal_validation_read':False};T.dump('actual_training_entry_tests.json',a);print('FIVE_GROUP_SMOKE_PASSED',flush=True)
