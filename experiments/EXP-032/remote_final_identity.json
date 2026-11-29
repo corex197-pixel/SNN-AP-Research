@@ -1,0 +1,23 @@
+{
+  "branch": "research/round-030-final-gpu-admission",
+  "commit": "8031a63964a8b088eb398e2271e0b927a78cf598",
+  "files": {
+    "research/ROUND-030-ADMISSION-CONTRACT.json": {
+      "local_sha256": "ece2e18d7a553a35d7bf60576e8954bed3e0c2897b5c245ceb7042b3f0bd0290",
+      "remote_sha256": "ece2e18d7a553a35d7bf60576e8954bed3e0c2897b5c245ceb7042b3f0bd0290"
+    },
+    "experiments/EXP-032/source_identity_manifest.json": {
+      "local_sha256": "fda79e44e4bf2ce1b3ecb26d305af003045037240660d6146c811976e99ed8dd",
+      "remote_sha256": "fda79e44e4bf2ce1b3ecb26d305af003045037240660d6146c811976e99ed8dd"
+    },
+    "experiments/EXP-032/evidence_index.json": {
+      "local_sha256": "797d11e62941f3baed509167e0358ccb06250b23ba190ee819e34cc0b072d566",
+      "remote_sha256": "797d11e62941f3baed509167e0358ccb06250b23ba190ee819e34cc0b072d566"
+    },
+    "experiments/EXP-032/candidate_training_admission_lock.json": {
+      "local_sha256": "c6d0c0cf04e96c48690db82d63f76f6d2fb8edef45c01f9abd5c546c65580a01",
+      "remote_sha256": "c6d0c0cf04e96c48690db82d63f76f6d2fb8edef45c01f9abd5c546c65580a01"
+    }
+  },
+  "actual_remote_query": true
+}
