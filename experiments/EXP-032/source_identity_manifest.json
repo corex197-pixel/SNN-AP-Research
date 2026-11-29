@@ -1,0 +1,212 @@
+{
+  "code_commit": "f82ace77ba65b29eaefbec575a7e0c86dcc689ff",
+  "sources": [
+    {
+      "path": "experiments/EXP-016/compatibility_patch.diff",
+      "sha256": "4b3f579d9970b91a649315c1846e69fb8f24713414e089a4f39f589b53860678",
+      "git_blob": "12f6849e5105d2e2cbdcce9236624ed53fbd8dc6",
+      "tracked": true
+    },
+    {
+      "path": "experiments/ROUND-014/controlled_data.py",
+      "sha256": "6cd794b252ad7219e2e9f880533aa8d41e832f03a6f8629bf3c8c2b9b8e52792",
+      "git_blob": "9d6ce7c362c17207943877a6e938a056eb74bc2e",
+      "tracked": true
+    },
+    {
+      "path": "experiments/ROUND-018/math_core.py",
+      "sha256": "6100fd270c311e785db5ad121ddfd447953fc58f85d73967eb12c61602d6f00d",
+      "git_blob": "3e937eaa5c0cefda0522c6dd71b97acf2504709d",
+      "tracked": true
+    },
+    {
+      "path": "experiments/ROUND-019/core.py",
+      "sha256": "6a287a3000b790075000fd2401999e13e14bed6f900a61004f0e69f7c42ba288",
+      "git_blob": "afe09a83a298e72c3e2029a360c420f2e7a1ff55",
+      "tracked": true
+    },
+    {
+      "path": "experiments/ROUND-022/core.py",
+      "sha256": "5cd1fce2cf5a125efa60eb0e48b56756fd3e9371bcdbcfc88d22befbeaca6622",
+      "git_blob": "12a5db98570248ec9e546b23a5f04503e2cf9896",
+      "tracked": true
+    },
+    {
+      "path": "experiments/ROUND-027/common.py",
+      "sha256": "79236d26f5032e809b92baeef1a643cfe98e349b86d9ea1fdf11c3a8ac99991c",
+      "git_blob": "5ed61f05f3e3507ec6dd0ef2e3dc53e86cdbb4c6",
+      "tracked": true
+    },
+    {
+      "path": "experiments/ROUND-027/recovery_audit.py",
+      "sha256": "2fd6d1f3fb73690bc756c2dacc2accc207e3f09520e4eb30d6de6461b3b641a5",
+      "git_blob": "298e243561cde983e66832372aeab4d996415044",
+      "tracked": true
+    },
+    {
+      "path": "experiments/ROUND-027/synthetic_readout.py",
+      "sha256": "b9d3f1d012a4267d35a0edfd2a06095a573b3c83ac251dc10aa0b1fa13a8c487",
+      "git_blob": "3250a79f6c04ae693e80df9cc67f3f1b2c13ac80",
+      "tracked": true
+    },
+    {
+      "path": "experiments/ROUND-029/optimizer_recovery.py",
+      "sha256": "80af1e6fc5874ac631de8ca6579952281e2c41debabb7d20f9f2a8b0e1a637f9",
+      "git_blob": "7ab62293fea331b906388dcd984c6ea0af241011",
+      "tracked": true
+    },
+    {
+      "path": "experiments/ROUND-029/output_guard.py",
+      "sha256": "8ef0be64856cee038a006385104dc44f8b985191e692250eeeb9ae84e0b0d054",
+      "git_blob": "1d1a571852a30fe9f7379bc28e22370f22a727a2",
+      "tracked": true
+    },
+    {
+      "path": "experiments/ROUND-030/cpu_integration.py",
+      "sha256": "0ee87a16928dd2e47c91e618cb881bc678fe8dbc34b87d5dc1a5b9ad598c7443",
+      "git_blob": "95039894a73ffeb38bb3294771b3d15bc427be16",
+      "tracked": true
+    },
+    {
+      "path": "experiments/ROUND-030/cpu_preflight.py",
+      "sha256": "f777a23492a297b5f7a01c5725d2c5f86cd4b455b3ce56dd476df592b6d4086b",
+      "git_blob": "2fb5fc22ac47787f0f7814bb0fc84ce245b23c17",
+      "tracked": true
+    },
+    {
+      "path": "experiments/ROUND-030/evidence.py",
+      "sha256": "5abd0c6d46c7874c7b459c671de58849b1e90544ea3ac3ff6058e121bab6edc8",
+      "git_blob": "9cda484b6f0deff0eb765dce14e026853d1bf81e",
+      "tracked": true
+    },
+    {
+      "path": "experiments/ROUND-030/formal_entry.py",
+      "sha256": "77aa09f71a4fb617fa108c55e619b6009de55dcf0f37ad740f81eed27d2c4914",
+      "git_blob": "3db6b245ad8198d0b51a45db8307913f18404994",
+      "tracked": true
+    },
+    {
+      "path": "experiments/ROUND-030/gpu_preflight.py",
+      "sha256": "9915dfea854cb34d8f8d10580cd5b870d66158209523d4fd248214ca9325e6ae",
+      "git_blob": "ade663d3246a14e30cd075a1db9fa2c991ecb80f",
+      "tracked": true
+    },
+    {
+      "path": "experiments/ROUND-030/independent_verify.py",
+      "sha256": "b13a633c0bca307aa449a18559f61c1991871e438a153083ae29cd9e6165c522",
+      "git_blob": "04a180c14bac18d1ca860ddcb68e55a8b8f86d1d",
+      "tracked": true
+    },
+    {
+      "path": "experiments/ROUND-030/output.py",
+      "sha256": "7fd6b0b9b98d3445c42502a3a3efe886696901b9278107902e5872b6eda5f996",
+      "git_blob": "cbc520c9e743c60a4363521ed50781b5754a6fd6",
+      "tracked": true
+    },
+    {
+      "path": "experiments/ROUND-030/remote_identity.py",
+      "sha256": "d5873679481490f1caf9d9a5eb75919d7218cee4ae1bdffaeb3f9ac4193af8a7",
+      "git_blob": "3ce01594aee29d3019935ac50006a9e0ee58336e",
+      "tracked": true
+    },
+    {
+      "path": "experiments/ROUND-030/source_identity.py",
+      "sha256": "53d0f5e70cd41b950503c2c0ecda9de0db01d9133a807aea2ec5e335bb431da7",
+      "git_blob": "0ddca0129ade5bb3592fd801a4a87436080e6d80",
+      "tracked": true
+    },
+    {
+      "path": "experiments/ROUND-030/supervisor.py",
+      "sha256": "40afde00b1873abe1f0abe0a963f2e52e5a3428e704e4f9906996451ad052cda",
+      "git_blob": "fc97ff0dcd236cf1f02bffa31d7f84d0af7610d2",
+      "tracked": true
+    },
+    {
+      "path": "experiments/ROUND-030/verifier.py",
+      "sha256": "94cae617834a79fbd86e85694694b968c69d52e09990375056b62f9af41cb88d",
+      "git_blob": "ee12851dc33acbe4126b83b63f0cfbc7fd5f0eff",
+      "tracked": true
+    },
+    {
+      "path": "vendor/UniSparse/main.py",
+      "sha256": "205b1e70e8ced5705349c2895b5ba00f8e7c052b3d8e4ffd528870a9d1249b8e",
+      "git_blob": "30ea059e4e81eb1c0d37a1848ab4294ec4b6bbed",
+      "tracked": true
+    },
+    {
+      "path": "vendor/UniSparse/models/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "tracked": true
+    },
+    {
+      "path": "vendor/UniSparse/models/cifarnet.py",
+      "sha256": "a118aa4cb8d317b9b5eda533531de1f078975bd67d401aae3f998b6bd70b4a6d",
+      "git_blob": "080df1cb5f44e461b5766a237ca0c6f76342f8e9",
+      "tracked": true
+    },
+    {
+      "path": "vendor/UniSparse/models/resnet.py",
+      "sha256": "2d050435534dd7560d287853a6eb872581033f9328914a61fef02ddde73f033a",
+      "git_blob": "75a03d0bfed2c35af09d8732d87c3ecf07428ca3",
+      "tracked": true
+    },
+    {
+      "path": "vendor/UniSparse/models/spikformer.py",
+      "sha256": "6deae21e6f6cc8385e0580c3aa4c39fe928425f8d51f6e998efd7de77101f218",
+      "git_blob": "59866db0430ee222d84a396d2c4714cdada7dbff",
+      "tracked": true
+    },
+    {
+      "path": "vendor/UniSparse/models/submodules/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "tracked": true
+    },
+    {
+      "path": "vendor/UniSparse/models/submodules/blocks.py",
+      "sha256": "5d0f098977359ea4783b3a778c3c2e2519180a4c6c3b452be93c92f93d0c361b",
+      "git_blob": "d1919309fe41bf360acf14b6a021e86afe6d5ba3",
+      "tracked": true
+    },
+    {
+      "path": "vendor/UniSparse/models/submodules/layers.py",
+      "sha256": "5e609d9388a794fdabff0778b4e26c6d9140fcbb1c3138333ca52752f90ab414",
+      "git_blob": "b4991dc4af43c9670a07d86611bb460dc9806754",
+      "tracked": true
+    },
+    {
+      "path": "vendor/UniSparse/models/vggsnn.py",
+      "sha256": "37cb20c592941884f58e5c8890cd6bd726a3762ec056c7cca59e2ded1c355da3",
+      "git_blob": "075ebb9c271004f69cdf408ef3f8a4d141f9ecac",
+      "tracked": true
+    },
+    {
+      "path": "vendor/UniSparse/utils/augment.py",
+      "sha256": "766aae497a35c8a22eb4c18257941621c3c978ce915aae29d222cd01c1648efa",
+      "git_blob": "ba5512a982dd86e99aadbbd8823b180e778a37f8",
+      "tracked": true
+    },
+    {
+      "path": "vendor/UniSparse/utils/scheduler.py",
+      "sha256": "38c4dc14a7f9605d6bb4d4517b81e7eaade4745a15f457ad96e2d72e0f3fafce",
+      "git_blob": "fbeb0d2c65b45f851af151f499c6965f494f2a7e",
+      "tracked": true
+    },
+    {
+      "path": "vendor/UniSparse/utils/utils.py",
+      "sha256": "b53b4c4d41aeac5a5a393e28d6ba25ea3a1e68f84370bc6f6bf8ee2de4d6963f",
+      "git_blob": "f870bf395770002eb2b2616121f0e70ff3fb82b3",
+      "tracked": true
+    },
+    {
+      "path": "/home/hym/keyan1/.local/round014-venv/lib/python3.11/site-packages/spikingjelly/activation_based/auto_cuda/base.py",
+      "sha256": "f9e3d57779575f0053f04014714304d29c617f9f9fc6d764b136f8ab2734ec63",
+      "git_blob": "643c12195acf02e3064dc34031b5e4a4c43e04a5",
+      "tracked": false,
+      "note": "isolated environment compatibility patch; not a committed repository file"
+    }
+  ],
+  "policy": "tracked blobs pinned to code commit; external isolated compatibility patch hash pinned",
+  "formal_training_authorized": false
+}
