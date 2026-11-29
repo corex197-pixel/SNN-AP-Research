@@ -1,0 +1,1 @@
+{"experiment":"EXP-031","scope":"CPU_ONLY_ENGINEERING_DIAGNOSIS","gpu_budget_seconds":0,"cpu_budget_seconds":900,"lr":0.01,"momentum":0.9,"weight_decay":0,"dampening":0,"nesterov":false,"contract_sha256":"bc4cb33dd5dc63635dd1b65d54ef7d0add994bf685fd3df548a0168f9bee4139","historical_contract_unchanged":true,"formal_training_authorized":false,"formal_validation_authorized":false}
