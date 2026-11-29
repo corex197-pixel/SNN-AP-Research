@@ -1,0 +1,30 @@
+{
+  "tests": [
+    {
+      "test": "normal",
+      "passed": true
+    },
+    {
+      "test": "reject_EXP029",
+      "passed": true
+    },
+    {
+      "test": "reject_EXP030",
+      "passed": true
+    },
+    {
+      "test": "reject_traversal",
+      "passed": true
+    },
+    {
+      "test": "reject_historical_symlink",
+      "passed": true
+    },
+    {
+      "test": "no_escape_file",
+      "passed": true
+    }
+  ],
+  "scope": "fresh temporary directory; historical directory hashes separately audited",
+  "result": "PASSED"
+}

@@ -94,3 +94,5 @@ Retain UniSparse controlled baseline and EXP-028 conventional finetuning control
 One final bounded repair; preserve EXP-029 PARTIAL / INVALID_EVIDENCE. Stage A only: precommitted independent contract and real temporary-candidate checks. Stop for theoretical review and separate authorization; no training or official validation.
 
 ROUND-028 stage-A stop: EXP-030 recovery next-update exactness failed for K0/K1/K2/K3/M6; do not generate admission lock or train. Preserve all evidence and require independent researcher review; no new scientific decision inferred. See ../experiments/EXP-030/REPORT.md.
+
+DEC-029 SUSPEND + ROOT CAUSE REPAIR: preserve EXP-029/030 statuses, suspend PD-TKD performance tests. EXP-031 CPU-only engineering checks completed; no inference that historical GPU admission passed, no automatic GPU or formal stage. Await independent review.

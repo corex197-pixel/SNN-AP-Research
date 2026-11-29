@@ -1,0 +1,18 @@
+{
+  "tests": [
+    {
+      "kind": "training",
+      "exit_code": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"/home/hym/keyan1/experiments/ROUND-028/formal_entry.py\", line 13, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"/home/hym/keyan1/experiments/ROUND-028/formal_entry.py\", line 12, in main\n    raise PermissionError('Stage A only: independent review and explicit new user authorization are required; formal entry is inert.')\nPermissionError: Stage A only: independent review and explicit new user authorization are required; formal entry is inert.\n",
+      "refused": true
+    },
+    {
+      "kind": "evaluation",
+      "exit_code": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"/home/hym/keyan1/experiments/ROUND-028/formal_entry.py\", line 13, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"/home/hym/keyan1/experiments/ROUND-028/formal_entry.py\", line 12, in main\n    raise PermissionError('Stage A only: independent review and explicit new user authorization are required; formal entry is inert.')\nPermissionError: Stage A only: independent review and explicit new user authorization are required; formal entry is inert.\n",
+      "refused": true
+    }
+  ],
+  "actual_cli_refuses": true,
+  "limitations": "No authentication system or formal-action callback was enabled"
+}

@@ -1,0 +1,7 @@
+{
+  "exit_code": 0,
+  "wall_seconds": 7.826100650941953,
+  "child_cpu_seconds": 7.863355,
+  "gpu_seconds": 0,
+  "scope": "supervised command including imports and reaped subprocesses; earlier preparation and later reporting not included"
+}

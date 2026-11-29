@@ -1,0 +1,6 @@
+- EXP-030 GPU alias root cause is UNCONFIRMED: its GPU storage pointers and actual next-update gradients were not captured.
+- Disk recovery helper is CPU tested only and is not integrated into old ROUND-028 GPU code, which remains unchanged.
+- The output guard is tested on normal files, traversal, historical roots and symlink paths; no claim of safety against adversarial concurrent path replacement.
+- The real CLI refuses training and evaluation, but callable prior guard accepts injected approval and remote-match values. Production independent authentication remains unresolved.
+- Only measured process segments are accounted for; total CPU usage is not fully measured.
+- No model training, real validation or GPU preflight; no admission lock; no changes to historical experimental validity or hypotheses.

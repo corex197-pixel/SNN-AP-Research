@@ -1,0 +1,4 @@
+mode,A_data_ptr,B_data_ptr,A_offset,B_offset,shape,dtype,shared
+direct,94814367275904,94814367275904,0,0,"[1, 2]",torch.float64,True
+deepcopy,94814373519488,94814373510080,0,0,"[1, 2]",torch.float64,False
+disk,94814368982656,94814371782976,0,0,"[1, 2]",torch.float64,False

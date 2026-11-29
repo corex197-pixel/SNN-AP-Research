@@ -1,0 +1,30 @@
+{
+  "synthetic_input": [
+    [
+      1.0,
+      2.0
+    ],
+    [
+      -0.5,
+      1.0
+    ]
+  ],
+  "synthetic_target": [
+    [
+      0.3
+    ],
+    [
+      -0.4
+    ]
+  ],
+  "initial_model_optimizer_equal": true,
+  "input_shared_by_value": true,
+  "predictions_equal": true,
+  "autograd_gradients_equal": true,
+  "restored_model_optimizer_unchanged_by_original_update": true,
+  "final_model_optimizer_scheduler_scaler_exact": true,
+  "loss_A": 0.05270378906250003,
+  "loss_B": 0.05270378906250003,
+  "cpu_self_seconds_after_import": 0.7598500000000001,
+  "wall_seconds_after_import": 0.773737973999232
+}

@@ -1,0 +1,13 @@
+{
+  "before_files": 254,
+  "after_files": 254,
+  "unchanged": true,
+  "changes": {
+    "added": [],
+    "removed": [],
+    "modified": []
+  },
+  "hash_algorithm": "sha256; symlink targets recorded",
+  "wall_seconds": 2.5082638419698924,
+  "cpu_seconds": 2.508038
+}

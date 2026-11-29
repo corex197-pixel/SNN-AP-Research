@@ -1,0 +1,6 @@
+stage,cpu_seconds,scope
+historical_before,2.534992,hash process self
+main_supervised,7.863355,includes imports and reaped CLI test processes
+historical_after_first,2.536905,hash process self
+autograd_after_import,0.7598500000000001,"autograd process after imports, import excluded"
+historical_after_final,2.508038,hash process self

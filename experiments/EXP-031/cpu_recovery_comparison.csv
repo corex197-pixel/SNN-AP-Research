@@ -1,0 +1,4 @@
+mode,shared_storage,restored_optimizer_unchanged,gradients_identical,parameter_max_abs_difference,all_states_exact_after_step,analytic_max_error
+direct,True,False,True,0.036900000000000155,False,1.5265566588595902e-16
+deepcopy,False,True,True,0.0,True,0.0
+disk,False,True,True,0.0,True,0.0

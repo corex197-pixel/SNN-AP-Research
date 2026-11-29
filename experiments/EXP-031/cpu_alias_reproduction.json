@@ -1,0 +1,407 @@
+{
+  "direct": {
+    "initial_parameter": [
+      [
+        1.0,
+        -2.0
+      ]
+    ],
+    "gradient_first": [
+      [
+        2.0,
+        -1.0
+      ]
+    ],
+    "gradient_next": [
+      [
+        3.0,
+        4.0
+      ]
+    ],
+    "parameter_at_restore_A": [
+      [
+        0.98,
+        -1.99
+      ]
+    ],
+    "parameter_at_restore_B": [
+      [
+        0.98,
+        -1.99
+      ]
+    ],
+    "A_storage_at_restore": {
+      "data_ptr": 94814367275904,
+      "storage_offset": 0,
+      "shape": [
+        1,
+        2
+      ],
+      "dtype": "torch.float64",
+      "values": [
+        [
+          2.0,
+          -1.0
+        ]
+      ]
+    },
+    "B_storage_at_restore": {
+      "data_ptr": 94814367275904,
+      "storage_offset": 0,
+      "shape": [
+        1,
+        2
+      ],
+      "dtype": "torch.float64",
+      "values": [
+        [
+          2.0,
+          -1.0
+        ]
+      ]
+    },
+    "shared_storage": true,
+    "momentum_initial_A": [
+      [
+        2.0,
+        -1.0
+      ]
+    ],
+    "momentum_initial_B": [
+      [
+        2.0,
+        -1.0
+      ]
+    ],
+    "momentum_A_after_first_branch": [
+      [
+        4.8,
+        3.1
+      ]
+    ],
+    "momentum_B_after_first_branch_before_update": [
+      [
+        4.8,
+        3.1
+      ]
+    ],
+    "restored_model_unchanged_by_first_branch": true,
+    "restored_optimizer_unchanged_by_first_branch": false,
+    "identical_gradients": true,
+    "final_parameter_A": [
+      [
+        0.9319999999999999,
+        -2.021
+      ]
+    ],
+    "final_parameter_B": [
+      [
+        0.9067999999999999,
+        -2.0579
+      ]
+    ],
+    "final_momentum_A": [
+      [
+        7.32,
+        6.79
+      ]
+    ],
+    "final_momentum_B": [
+      [
+        7.32,
+        6.79
+      ]
+    ],
+    "max_parameter_abs_difference": 0.036900000000000155,
+    "all_states_exact_after_step": false,
+    "analytic_expected_A": [
+      [
+        0.9319999999999999,
+        -2.021
+      ]
+    ],
+    "analytic_expected_B": [
+      [
+        0.9067999999999999,
+        -2.0579
+      ]
+    ],
+    "analytic_parameter_difference_B_minus_A": [
+      [
+        -0.0252,
+        -0.0369
+      ]
+    ],
+    "analytic_max_error": 1.5265566588595902e-16
+  },
+  "deepcopy": {
+    "initial_parameter": [
+      [
+        1.0,
+        -2.0
+      ]
+    ],
+    "gradient_first": [
+      [
+        2.0,
+        -1.0
+      ]
+    ],
+    "gradient_next": [
+      [
+        3.0,
+        4.0
+      ]
+    ],
+    "parameter_at_restore_A": [
+      [
+        0.98,
+        -1.99
+      ]
+    ],
+    "parameter_at_restore_B": [
+      [
+        0.98,
+        -1.99
+      ]
+    ],
+    "A_storage_at_restore": {
+      "data_ptr": 94814373519488,
+      "storage_offset": 0,
+      "shape": [
+        1,
+        2
+      ],
+      "dtype": "torch.float64",
+      "values": [
+        [
+          2.0,
+          -1.0
+        ]
+      ]
+    },
+    "B_storage_at_restore": {
+      "data_ptr": 94814373510080,
+      "storage_offset": 0,
+      "shape": [
+        1,
+        2
+      ],
+      "dtype": "torch.float64",
+      "values": [
+        [
+          2.0,
+          -1.0
+        ]
+      ]
+    },
+    "shared_storage": false,
+    "momentum_initial_A": [
+      [
+        2.0,
+        -1.0
+      ]
+    ],
+    "momentum_initial_B": [
+      [
+        2.0,
+        -1.0
+      ]
+    ],
+    "momentum_A_after_first_branch": [
+      [
+        4.8,
+        3.1
+      ]
+    ],
+    "momentum_B_after_first_branch_before_update": [
+      [
+        2.0,
+        -1.0
+      ]
+    ],
+    "restored_model_unchanged_by_first_branch": true,
+    "restored_optimizer_unchanged_by_first_branch": true,
+    "identical_gradients": true,
+    "final_parameter_A": [
+      [
+        0.9319999999999999,
+        -2.021
+      ]
+    ],
+    "final_parameter_B": [
+      [
+        0.9319999999999999,
+        -2.021
+      ]
+    ],
+    "final_momentum_A": [
+      [
+        4.8,
+        3.1
+      ]
+    ],
+    "final_momentum_B": [
+      [
+        4.8,
+        3.1
+      ]
+    ],
+    "max_parameter_abs_difference": 0.0,
+    "all_states_exact_after_step": true,
+    "analytic_expected_A": [
+      [
+        0.9319999999999999,
+        -2.021
+      ]
+    ],
+    "analytic_expected_B": [
+      [
+        0.9319999999999999,
+        -2.021
+      ]
+    ],
+    "analytic_parameter_difference_B_minus_A": [
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "analytic_max_error": 0.0
+  },
+  "disk": {
+    "initial_parameter": [
+      [
+        1.0,
+        -2.0
+      ]
+    ],
+    "gradient_first": [
+      [
+        2.0,
+        -1.0
+      ]
+    ],
+    "gradient_next": [
+      [
+        3.0,
+        4.0
+      ]
+    ],
+    "parameter_at_restore_A": [
+      [
+        0.98,
+        -1.99
+      ]
+    ],
+    "parameter_at_restore_B": [
+      [
+        0.98,
+        -1.99
+      ]
+    ],
+    "A_storage_at_restore": {
+      "data_ptr": 94814368982656,
+      "storage_offset": 0,
+      "shape": [
+        1,
+        2
+      ],
+      "dtype": "torch.float64",
+      "values": [
+        [
+          2.0,
+          -1.0
+        ]
+      ]
+    },
+    "B_storage_at_restore": {
+      "data_ptr": 94814371782976,
+      "storage_offset": 0,
+      "shape": [
+        1,
+        2
+      ],
+      "dtype": "torch.float64",
+      "values": [
+        [
+          2.0,
+          -1.0
+        ]
+      ]
+    },
+    "shared_storage": false,
+    "momentum_initial_A": [
+      [
+        2.0,
+        -1.0
+      ]
+    ],
+    "momentum_initial_B": [
+      [
+        2.0,
+        -1.0
+      ]
+    ],
+    "momentum_A_after_first_branch": [
+      [
+        4.8,
+        3.1
+      ]
+    ],
+    "momentum_B_after_first_branch_before_update": [
+      [
+        2.0,
+        -1.0
+      ]
+    ],
+    "restored_model_unchanged_by_first_branch": true,
+    "restored_optimizer_unchanged_by_first_branch": true,
+    "identical_gradients": true,
+    "final_parameter_A": [
+      [
+        0.9319999999999999,
+        -2.021
+      ]
+    ],
+    "final_parameter_B": [
+      [
+        0.9319999999999999,
+        -2.021
+      ]
+    ],
+    "final_momentum_A": [
+      [
+        4.8,
+        3.1
+      ]
+    ],
+    "final_momentum_B": [
+      [
+        4.8,
+        3.1
+      ]
+    ],
+    "max_parameter_abs_difference": 0.0,
+    "all_states_exact_after_step": true,
+    "analytic_expected_A": [
+      [
+        0.9319999999999999,
+        -2.021
+      ]
+    ],
+    "analytic_expected_B": [
+      [
+        0.9319999999999999,
+        -2.021
+      ]
+    ],
+    "analytic_parameter_difference_B_minus_A": [
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "analytic_max_error": 0.0
+  }
+}

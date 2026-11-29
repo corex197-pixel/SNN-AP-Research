@@ -1,0 +1,19 @@
+{
+  "execution_status": "COMPLETED",
+  "scope": "CPU_ENGINEERING_DIAGNOSIS_ONLY",
+  "engineering_checks": "PASSED",
+  "EXP-029": "PARTIAL / INVALID_EVIDENCE",
+  "EXP-030": "PREFLIGHT_FAILED / BLOCKED",
+  "PD_TKD": "SUSPENDED_PENDING_ENGINEERING_REVIEW",
+  "H-030": "UNTESTED",
+  "H-031": "UNTESTED",
+  "H-032": "UNTESTED",
+  "gpu_root_cause": "UNCONFIRMED",
+  "candidate_training_admission_lock": "NOT_CREATED",
+  "formal_training_started": false,
+  "formal_validation_read": false,
+  "official_test_read": false,
+  "GPU_seconds": 0,
+  "cpu_measured_lower_bound_seconds": 16.20314,
+  "cpu_accounting_incomplete": true
+}

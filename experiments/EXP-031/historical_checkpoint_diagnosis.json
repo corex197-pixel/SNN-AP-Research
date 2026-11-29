@@ -1,0 +1,148 @@
+{
+  "groups": [
+    {
+      "group": "K0",
+      "checkpoint_sha256_verified": true,
+      "tensors": [
+        {
+          "parameter": "fc2.weight",
+          "original_restored_momentum_equal": true,
+          "continuous_resumed_momentum_equal": true,
+          "final_momentum_max_abs_difference": 0.0,
+          "final_parameter_max_abs_difference": 1.996755599975586e-05,
+          "parameter_difference_vs_momentum_formula_max_error": 1.996755599975586e-05,
+          "starting_parameter_equal": true,
+          "lr": 0.01
+        },
+        {
+          "parameter": "fc2.bias",
+          "original_restored_momentum_equal": true,
+          "continuous_resumed_momentum_equal": true,
+          "final_momentum_max_abs_difference": 0.0,
+          "final_parameter_max_abs_difference": 2.568960189819336e-05,
+          "parameter_difference_vs_momentum_formula_max_error": 2.568960189819336e-05,
+          "starting_parameter_equal": true,
+          "lr": 0.01
+        }
+      ],
+      "actual_next_gradient_recorded": false,
+      "original_gradient_is_next_gradient": null
+    },
+    {
+      "group": "K1",
+      "checkpoint_sha256_verified": true,
+      "tensors": [
+        {
+          "parameter": "fc2.weight",
+          "original_restored_momentum_equal": true,
+          "continuous_resumed_momentum_equal": true,
+          "final_momentum_max_abs_difference": 0.0,
+          "final_parameter_max_abs_difference": 5.1915645599365234e-05,
+          "parameter_difference_vs_momentum_formula_max_error": 5.1915645599365234e-05,
+          "starting_parameter_equal": true,
+          "lr": 0.01
+        },
+        {
+          "parameter": "fc2.bias",
+          "original_restored_momentum_equal": true,
+          "continuous_resumed_momentum_equal": true,
+          "final_momentum_max_abs_difference": 0.0,
+          "final_parameter_max_abs_difference": 3.8176774978637695e-05,
+          "parameter_difference_vs_momentum_formula_max_error": 3.8176774978637695e-05,
+          "starting_parameter_equal": true,
+          "lr": 0.01
+        }
+      ],
+      "actual_next_gradient_recorded": false,
+      "original_gradient_is_next_gradient": null
+    },
+    {
+      "group": "K2",
+      "checkpoint_sha256_verified": true,
+      "tensors": [
+        {
+          "parameter": "fc2.weight",
+          "original_restored_momentum_equal": true,
+          "continuous_resumed_momentum_equal": true,
+          "final_momentum_max_abs_difference": 0.0,
+          "final_parameter_max_abs_difference": 4.8667192459106445e-05,
+          "parameter_difference_vs_momentum_formula_max_error": 4.8667192459106445e-05,
+          "starting_parameter_equal": true,
+          "lr": 0.01
+        },
+        {
+          "parameter": "fc2.bias",
+          "original_restored_momentum_equal": true,
+          "continuous_resumed_momentum_equal": true,
+          "final_momentum_max_abs_difference": 0.0,
+          "final_parameter_max_abs_difference": 3.84598970413208e-05,
+          "parameter_difference_vs_momentum_formula_max_error": 3.84598970413208e-05,
+          "starting_parameter_equal": true,
+          "lr": 0.01
+        }
+      ],
+      "actual_next_gradient_recorded": false,
+      "original_gradient_is_next_gradient": null
+    },
+    {
+      "group": "K3",
+      "checkpoint_sha256_verified": true,
+      "tensors": [
+        {
+          "parameter": "fc2.weight",
+          "original_restored_momentum_equal": true,
+          "continuous_resumed_momentum_equal": true,
+          "final_momentum_max_abs_difference": 0.0,
+          "final_parameter_max_abs_difference": 4.582107067108154e-05,
+          "parameter_difference_vs_momentum_formula_max_error": 4.582107067108154e-05,
+          "starting_parameter_equal": true,
+          "lr": 0.01
+        },
+        {
+          "parameter": "fc2.bias",
+          "original_restored_momentum_equal": true,
+          "continuous_resumed_momentum_equal": true,
+          "final_momentum_max_abs_difference": 0.0,
+          "final_parameter_max_abs_difference": 3.7904828786849976e-05,
+          "parameter_difference_vs_momentum_formula_max_error": 3.7904828786849976e-05,
+          "starting_parameter_equal": true,
+          "lr": 0.01
+        }
+      ],
+      "actual_next_gradient_recorded": false,
+      "original_gradient_is_next_gradient": null
+    },
+    {
+      "group": "M6",
+      "checkpoint_sha256_verified": true,
+      "tensors": [
+        {
+          "parameter": "fc2.weight",
+          "original_restored_momentum_equal": true,
+          "continuous_resumed_momentum_equal": true,
+          "final_momentum_max_abs_difference": 0.0,
+          "final_parameter_max_abs_difference": 5.438178777694702e-05,
+          "parameter_difference_vs_momentum_formula_max_error": 5.438178777694702e-05,
+          "starting_parameter_equal": true,
+          "lr": 0.01
+        },
+        {
+          "parameter": "fc2.bias",
+          "original_restored_momentum_equal": true,
+          "continuous_resumed_momentum_equal": true,
+          "final_momentum_max_abs_difference": 0.0,
+          "final_parameter_max_abs_difference": 4.0277838706970215e-05,
+          "parameter_difference_vs_momentum_formula_max_error": 4.0277838706970215e-05,
+          "starting_parameter_equal": true,
+          "lr": 0.01
+        }
+      ],
+      "actual_next_gradient_recorded": false,
+      "original_gradient_is_next_gradient": null
+    }
+  ],
+  "GPU_alias_root_cause": "UNCONFIRMED",
+  "storage_address_on_original_GPU": "NOT_RECORDED",
+  "next_update_gradient": "NOT_RECORDED; initial stored gradient not substituted",
+  "scope": "read-only CPU analysis"
+}

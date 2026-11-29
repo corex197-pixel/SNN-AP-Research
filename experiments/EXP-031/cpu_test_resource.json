@@ -1,0 +1,7 @@
+{
+  "wall_seconds_after_import": 5.953709029126912,
+  "self_cpu_seconds_after_import": 2.5818470000000002,
+  "child_cpu_seconds": 3.351035,
+  "gpu_seconds": 0,
+  "accounting_scope": "import and preparation outside this timer excluded"
+}

@@ -1,0 +1,70 @@
+{
+  "formula_v_next": "mu*v+g",
+  "formula_theta_next": "theta-lr*v_next",
+  "shared_B_minus_A": "-lr*mu*((mu-1)*v+g)",
+  "mode_results": {
+    "direct": {
+      "analytic_expected_A": [
+        [
+          0.9319999999999999,
+          -2.021
+        ]
+      ],
+      "analytic_expected_B": [
+        [
+          0.9067999999999999,
+          -2.0579
+        ]
+      ],
+      "analytic_parameter_difference_B_minus_A": [
+        [
+          -0.0252,
+          -0.0369
+        ]
+      ],
+      "analytic_max_error": 1.5265566588595902e-16
+    },
+    "deepcopy": {
+      "analytic_expected_A": [
+        [
+          0.9319999999999999,
+          -2.021
+        ]
+      ],
+      "analytic_expected_B": [
+        [
+          0.9319999999999999,
+          -2.021
+        ]
+      ],
+      "analytic_parameter_difference_B_minus_A": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "analytic_max_error": 0.0
+    },
+    "disk": {
+      "analytic_expected_A": [
+        [
+          0.9319999999999999,
+          -2.021
+        ]
+      ],
+      "analytic_expected_B": [
+        [
+          0.9319999999999999,
+          -2.021
+        ]
+      ],
+      "analytic_parameter_difference_B_minus_A": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "analytic_max_error": 0.0
+    }
+  }
+}
