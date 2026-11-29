@@ -8,6 +8,7 @@ def authorize():
  if not sys.stdin.isatty():raise PermissionError('formal training requires an interactive human approval')
  manifest=json.loads((BASE/'source_identity_manifest.json').read_text());commit=os.environ.get('ROUND031_REVIEW_COMMIT','');cfg=sha(BASE/'config.json');identity=sha(BASE/'source_identity_manifest.json');smoke=json.loads((BASE/'actual_training_entry_tests.json').read_text())
  if len(commit)!=40 or any(c not in '0123456789abcdef' for c in commit):raise PermissionError('reviewed full commit SHA required')
+ if subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()!=commit:raise PermissionError('local HEAD differs from reviewed commit')
  if smoke.get('status')!='PASSED':raise PermissionError('five-group integration test not passed')
  if (BASE/'training_authorization_record.json').exists() or (BASE/'training_status.json').exists():raise PermissionError('no automatic retry or resume allowed')
  if os.environ.get('CUDA_VISIBLE_DEVICES','').startswith('GPU-') is False:raise PermissionError('single GPU UUID required')
