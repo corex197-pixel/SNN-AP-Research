@@ -1,0 +1,33 @@
+{
+  "experiment": "EXP-035",
+  "independent_contract": "ROUND-035 fixed before tests",
+  "stage_A_cpu_required": [
+    "fixed_parent_sha_and_historical_manifests",
+    "split_hash_and_disjoint_union",
+    "source_batch_identity",
+    "per_sample_original_byte_label_and_disk_reload",
+    "storage_limit",
+    "data_loader_raw_eval_and_fixed_rng_augmentation_equivalence",
+    "A1_U0_effective_L1_stable_tie_and_indices",
+    "A1_B1_physical_shapes_parameter_counts_and_unchanged_state",
+    "historical_output_path_protection",
+    "OS_actual_access_isolation"
+  ],
+  "cpu_synthetic_required": [
+    "training_entry_fail_closed",
+    "evaluation_entry_fail_closed",
+    "sampler_and_tail_policy",
+    "optimizer_scope_static_no_optimizer_update"
+  ],
+  "future_gpu_required": [
+    "actual_compact_vs_gated_forward_A1_B1",
+    "real_optimizer_scope_and_frozen_state",
+    "AMP_forward_backward_and_no_manual_update",
+    "real_disk_restore_next_update",
+    "actual_train_entry_negative_tests",
+    "endpoint_checkpoints_and_eval_lock",
+    "strict_fp32_tail_and_model_protection",
+    "real_evaluation_entry_negative_tests"
+  ],
+  "rules": "Synthetic tests do not replace real object tests. Phase A cannot authorize training or evaluation. OS isolation failure BLOCKS formal stage preparation. No real forward/backward/optimizer update, GPU or official test."
+}
