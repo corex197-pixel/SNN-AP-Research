@@ -1,0 +1,8 @@
+{
+  "experiment":"EXP-035","stage":"A_ONLY_BLOCKED_FORMAL_ENTRIES","theory_version":"v0.3.3",
+  "groups":{"A0":"U0 epoch300","A1":"U0 effective-L1 compact 50%","A2":"A1 fc2 CE 5 epochs","B0":"U2 epoch300","B1":"U2 50-R1","B2":"B1 fc2 CE 5 epochs","B3":"B1 full-model CE 5 epochs"},
+  "hidden":1024,"parameters":19839844,"T":4,"seed":12450,"epochs_per_trained_group":5,"lr":0.01,"momentum":0.9,"weight_decay":0,"scheduler":"CosineAnnealingLR T_max=5 eta_min=0 per epoch","batch_size":256,"workers":4,"amp":true,"train_batches":175,"drop_last":true,"train_samples_per_epoch":44800,"manual_sparse_updates":0,
+  "evaluation":{"precision":"FP32 AMP off TF32 off","batch_size":64,"workers":4,"shuffle":false,"drop_last":false,"bootstrap":2000,"seed":20261128},
+  "future_inference_timing_proposed":{"authorization":"separate required","batch":"first 64 fixed validation IDs identical across seven models","mode":"strict FP32 eval no_grad reset","warmup":5,"repetitions":30,"cuda_synchronize":"before and after each measured forward","includes":"model forward only, inputs preloaded on GPU; exclude data loading/reset and metric computation","memory":"reset peak stats before timed section; report allocated and reserved","shared_gpu_load":"record at start/end; stop if resource competition violates future protocol"},
+  "formal_train_authorized":false,"formal_eval_authorized":false,"data_prep_cpu_limit":600,"other_cpu_limit":1800,"gpu_budget":0,"data_storage_limit":1073741824
+}
