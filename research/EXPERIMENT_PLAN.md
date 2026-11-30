@@ -100,3 +100,8 @@ Prespecified seven fixed models and 4500 validation IDs; exploratory only with d
 ## ROUND-032 阶段 B 交付
 
 ROUND-032 / EXP-034 阶段 B 已由用户交互授权执行一次；固定七组及配对统计完成，后续不自动增加训练或评价。
+
+
+## ROUND-033 结项（无新增实验）
+
+DEC-033 STOP + REASSESS，停止当前固定 PD-TKD 候选推进，原门槛不变。仅归档现有结果及事后描述性 CPU 数值核查；不新增实验编号、GPU、前向或训练。未来计划须由理论研究员另行设计并由负责人授权。

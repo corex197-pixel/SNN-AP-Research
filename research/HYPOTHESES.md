@@ -80,3 +80,8 @@ H-028 PARTIALLY_SUPPORTED scoped: positive F1 recovery but >=1pp joint gate fail
 
 ## ROUND-028
 H-030/H-031/H-032 remain UNTESTED; EXP-029 remains PARTIAL / INVALID_EVIDENCE. Stage A assesses engineering admission only and cannot resolve scientific performance hypotheses.
+
+
+## ROUND-033 理论研究员结项判定
+
+H-030、H-031、H-032 均为 CURRENT_EVIDENCE_AGAINST；在 AGENTS.md 枚举下对应限定范围 CONTRADICTED，仅针对 EXP-034 的固定模型、单训练种子、固定配置与预注册准确率预测。证据为披露训练数据访问偏差后的探索性证据，不作普遍证伪。H-032 的 KL/CE 改善不替代主要准确率预测。完整依据见 [PD-TKD-CLOSURE.md](PD-TKD-CLOSURE.md)。此前 UNTESTED 记录为当时状态，予以保留。

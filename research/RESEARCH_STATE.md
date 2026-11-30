@@ -170,3 +170,8 @@ ROUND-032 DEC-032: user acknowledges and accepts EXP-033 historical physical val
 ## ROUND-032 阶段 B 交付
 
 EXP-034 阶段 B 七组固定模型完成探索性评价，原训练物理数据访问偏差保留，原严格协议 NOT_ESTABLISHED。H-030/H-031/H-032 数值门槛均未达到，科学状态仍 UNTESTED，待理论研究员独立判断。
+
+
+## ROUND-033 DEC-033：STOP + REASSESS
+
+停止当前固定 PD-TKD 性能推进，保留 UniSparse Controlled Baseline、EXP-028 F0/EXP-033 K0 对照及全部历史失败。H-030/H-031/H-032 为理论研究员限定范围 CURRENT_EVIDENCE_AGAINST（枚举映射 CONTRADICTED）。EXP-034 COMPLETED，证据为 EXPLORATORY_WITH_DISCLOSED_TRAINING_ACCESS_DEVIATION；EXP-033 原严格协议 NOT_ESTABLISHED。下一方向等待理论研究员和科研负责人决定。见 [PD-TKD-CLOSURE.md](PD-TKD-CLOSURE.md)。
