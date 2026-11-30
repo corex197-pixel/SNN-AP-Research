@@ -1,0 +1,8 @@
+{
+  "first_real_context_query": "REMOTE-REAL-001 git ls-remote timeout after 30 seconds; failed safely and preserved",
+  "first_diagnostic": "Permission denied because diagnostic override omitted repository configured SSH identity; this diagnostic failure is not evidence of lost GitHub rights",
+  "corrected_diagnostic": "Using configured /home/hym/32561090 identity with noninteractive options returned the expected remote commit",
+  "second_real_context_query": "REMOTE-REAL-002 passed full remote and local identity checks",
+  "actual_entry_no_authorization": "REMOTE-REAL-003 denied before validation loader and evaluation",
+  "all_GPU_seconds": 0
+}

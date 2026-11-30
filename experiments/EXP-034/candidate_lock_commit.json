@@ -1,0 +1,20 @@
+{
+  "run_id": "REMOTE-REAL-002",
+  "remote_branch": "research/round-032-pdtkd-fixed-evaluation",
+  "review_commit": "e683fdd04ae66bcfd5765958ee75c5a09b2b179a",
+  "actual_remote_query": true,
+  "actual_local_fixed_models_and_recovery_verified": true,
+  "actual_source_files_verified": true,
+  "actual_parent_evidence_verified": true,
+  "actual_guard_errors": [],
+  "human_authorization_missing_and_denied": true,
+  "validation_loader_constructions": 0,
+  "actual_evaluation_calls": 0,
+  "candidate_lock_sha256": "4b2d81e8f41368a95f49a1552f9770fcc6c043ae6f3e13818100fd59d3576702",
+  "source_manifest_sha256": "b2b5d8915461e8069e2ae16e5e92d0ce5d1558398abaa7f86bdf7baaaeffd045",
+  "config_sha256": "8d4a791796ddf81b04eda43166e35b3c01d6c973d88159c29c5f808a4e876b58",
+  "CPU_self_seconds": 0.965641,
+  "wall_seconds": 6.870138339931145,
+  "GPU_seconds": 0,
+  "prior_REMOTE_REAL_001_timeout_preserved": true
+}

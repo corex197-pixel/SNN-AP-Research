@@ -1,0 +1,13 @@
+{
+  "run_id": "REMOTE-REAL-003",
+  "review_commit": "e683fdd04ae66bcfd5765958ee75c5a09b2b179a",
+  "actual_entry_called": true,
+  "real_remote_and_fixed_identities_verified": true,
+  "rejected": true,
+  "reason": "DENIED:human_evaluation_authorization",
+  "validation_loader_constructions": 0,
+  "actual_evaluation_calls": 0,
+  "gpu_seconds": 0,
+  "cpu_self_seconds": 0.958655,
+  "wall_seconds": 6.680794524028897
+}

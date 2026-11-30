@@ -1,2 +1,3 @@
 stage,GPU_seconds,measured_CPU_seconds,scope
 phase_A_partial_measured,0,12.834599,"parent model/hash audit, four negative test runs, two history hash snapshots; other preparation excluded"
+remote_success_cpu_checks,0,1.924296,self CPU for REMOTE-REAL-002 and REMOTE-REAL-003; subprocess and imports excluded

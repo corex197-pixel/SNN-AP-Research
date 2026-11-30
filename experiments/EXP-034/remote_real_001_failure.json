@@ -1,0 +1,11 @@
+{
+  "run_id": "REMOTE-REAL-001",
+  "status": "FAILED",
+  "error": "subprocess.TimeoutExpired: git ls-remote origin refs/heads/research/round-032-pdtkd-fixed-evaluation after 30 seconds",
+  "phase": "RealContext.snapshot before human approval or validation loader construction",
+  "validation_loader_constructions": 0,
+  "actual_evaluation_calls": 0,
+  "gpu_seconds": 0,
+  "candidate_commit": "e683fdd04ae66bcfd5765958ee75c5a09b2b179a",
+  "action": "fail closed; diagnosis only"
+}
