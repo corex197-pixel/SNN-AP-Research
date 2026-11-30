@@ -116,3 +116,8 @@ DEC-032 阶段 A 独立审核通过由用户报告，固定身份见 EXP-034/ind
 ## DEC-033 — STOP + REASSESS
 
 理论研究员独立审查结论由用户报告：固定单种子 EXP-034 的三项预注册准确率门槛失败，M6 的 KL/CE 改善不能替代准确率目标。停止该固定 PD-TKD 候选性能推进；保留 UniSparse、F0/K0 及历史偏差和负面证据。H-030/H-031/H-032 为限定范围 CURRENT_EVIDENCE_AGAINST（枚举 CONTRADICTED）。不授权重训、KD 参数搜索、新变体或下一实验。
+
+
+## ROUND-034 阶段 A
+
+ROUND-034 提议 DEC-034 REASSESS + IMPLEMENT STRONG BASELINE，状态 PROPOSED / NOT_APPROVED；仅静态审查与方案，未正式改变 DEC-033 或授权实现、数据准备和训练。保留全部历史失败和 PD-TKD STOP。

@@ -175,3 +175,8 @@ EXP-034 阶段 B 七组固定模型完成探索性评价，原训练物理数据
 ## ROUND-033 DEC-033：STOP + REASSESS
 
 停止当前固定 PD-TKD 性能推进，保留 UniSparse Controlled Baseline、EXP-028 F0/EXP-033 K0 对照及全部历史失败。H-030/H-031/H-032 为理论研究员限定范围 CURRENT_EVIDENCE_AGAINST（枚举映射 CONTRADICTED）。EXP-034 COMPLETED，证据为 EXPLORATORY_WITH_DISCLOSED_TRAINING_ACCESS_DEVIATION；EXP-033 原严格协议 NOT_ESTABLISHED。下一方向等待理论研究员和科研负责人决定。见 [PD-TKD-CLOSURE.md](PD-TKD-CLOSURE.md)。
+
+
+## ROUND-034 阶段 A
+
+ROUND-034 阶段 A 静态审查完成；DEC-034 为拟议、尚未由科研负责人批准，DEC-033 继续有效。U0/U2 与 25/50/75 固定模型哈希匹配；下一轮矩阵、物理隔离和资源仅为待审核提案。无新实验、GPU 或训练。见 STRUCTURED-COMPRESSION-REASSESSMENT.md。

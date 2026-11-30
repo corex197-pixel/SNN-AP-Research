@@ -13,3 +13,8 @@ SCA 已证明活动引导的结构化通道剪枝属于已有研究；本轮无�
 ## ROUND-014 补充
 - [C-DPSS](https://github.com/JunLi0514/C-DPSS)，固定提交 `ea3a3b3dbef8746e030292fe03a276df18bbef22` 已克隆静态读取，包含 models、sparselearning、utils、main、datasets；未运行，不能确认全部路径完整可运行。树中无 LICENSE，许可 UNKNOWN。README 给 VGG16SNN/CIFAR100、300 epochs、channel/filter 动态稀疏、global magnitude death 和 global gradients growth 的示例；requirements 为 torch 2.5.1+cu121 / torchvision 0.20.1+cu121，现环境为 cu118，兼容 UNKNOWN。论文 DOI https://doi.org/10.1016/j.neucom.2026.134101 未成功打开，论文特定完整训练配置和权重 UNKNOWN。
 - [SBC 预印本](https://arxiv.org/abs/2506.03996) 的当前 arXiv v3 标题为 *Spiking Brain Compression: Post-Training Second-order Compression for Spiking Neural Networks*；作者文本提到补充文件 `osbc_prune.py` 等，但本轮未核实公开仓库及其完整可用性，标记 UNKNOWN。二阶剪枝属于已有研究，不重命名为新创新。
+
+
+## ROUND-034 阶段 A
+
+ROUND-034：UniSparse + 有效 L1 隐层真实结构删除 + CE 轻量恢复作为已有技术组合接受静态重新审查，不宣称原创或正式选择新算法。U0/U2 epoch300 与 U2 的 25/50/75 固定模型身份及适配限制见 STRUCTURED-COMPRESSION-REASSESSMENT.md；DEC-034 尚待批准。
