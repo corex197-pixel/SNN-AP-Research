@@ -1,5 +1,5 @@
 """Restricted actual train-only loader and fork inheritance, no model forward."""
-import os,sys,json,ctypes,time,traceback
+import os,sys,json,ctypes,time,traceback,encodings.cp437
 from pathlib import Path
 os.environ['CUDA_VISIBLE_DEVICES']='';os.environ['OMP_NUM_THREADS']='1';os.environ['OPENBLAS_NUM_THREADS']='1'
 R=Path(__file__).resolve().parents[2];sys.path[:0]=[str(R/'vendor/UniSparse'),str(R/'experiments/ROUND-014'),str(R/'experiments/ROUND-035')]
