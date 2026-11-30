@@ -26,6 +26,19 @@ for name in cases:
  why=None
  try:entry.run_entry(c)
  except PermissionError as e:why=str(e)
- out.append({'scenario':name,'rejected':bool(why),'reason':why,'validation_loader_constructions':c.loader,'actual_evaluation_calls':c.calls});assert why and c.loader==c.calls==0,name
+ subcases=[]
+ def sub(label,mutate):
+  z=Fixture(base);mutate(z.x);error=None
+  try:entry.run_entry(z)
+  except PermissionError as ex:error=str(ex)
+  subcases.append({'case':label,'rejected':bool(error),'validation_loader_constructions':z.loader,'actual_evaluation_calls':z.calls,'reason':error});assert error and z.loader==z.calls==0,label
+ if name=='missing_endpoint':
+  for g in entry.GROUPS:sub(g,lambda q,g=g:q.update(endpoint_tests=[v for v in q['endpoint_tests'] if v['id']!='endpoint_'+g]))
+ if name=='missing_forward':
+  for g in entry.GROUPS:sub(g,lambda q,g=g:q.update(endpoint_tests=[v for v in q['endpoint_tests'] if v['id']!='forward_reload_'+g]))
+ if name=='checkpoint_changed':sub('inference_model_hash',lambda q:q['actual_models'].update(K0='changed'))
+ if name=='model_data_config_mismatch':
+  sub('model_hash',lambda q:q['actual_models'].update(M6='changed'));sub('configuration_hash',lambda q:q.update(config_sha='changed'));sub('split_hash',lambda q:q.update(split_sha='changed'))
+ out.append({'scenario':name,'rejected':bool(why),'reason':why,'validation_loader_constructions':c.loader,'actual_evaluation_calls':c.calls,'subcases':subcases});assert why and c.loader==c.calls==0,name
 IO.dump('entry_negative_tests.json',{'status':'PASSED','tests':out,'positive_control':{'synthetic_fixture_accepted':True,'loader_spy':pos.loader,'evaluation_spy':pos.calls},'scope':'actual entry.run_entry with explicitly synthetic providers; no real validation images, labels, loaders or model evaluation; fixture cannot authorize production'})
 print('TEN_ACTUAL_ENTRY_NEGATIVES_PASSED',flush=True)
