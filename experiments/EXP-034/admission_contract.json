@@ -1,0 +1,68 @@
+{
+  "experiment": "EXP-034",
+  "protocol": "ROUND-032",
+  "parent": "EXP-033",
+  "parent_result_commit": "9346e6573807ab690dbdd7e39003af11b23a1610",
+  "old_lock_sha256": "d6a765d91f47d780fa8357c538fc169adff8bbbf3faf40414b16d8b6589da821",
+  "required_tests": [
+    "endpoint_K0",
+    "endpoint_K1",
+    "endpoint_K2",
+    "endpoint_K3",
+    "endpoint_M6",
+    "entry_negative_tests",
+    "forward_reload_K0",
+    "forward_reload_K1",
+    "forward_reload_K2",
+    "forward_reload_K3",
+    "forward_reload_M6",
+    "training_complete"
+  ],
+  "inherited_tests": [
+    "endpoint_K0",
+    "endpoint_K1",
+    "endpoint_K2",
+    "endpoint_K3",
+    "endpoint_M6",
+    "forward_reload_K0",
+    "forward_reload_K1",
+    "forward_reload_K2",
+    "forward_reload_K3",
+    "forward_reload_M6",
+    "training_complete"
+  ],
+  "negative_scenarios": [
+    "missing_endpoint",
+    "missing_forward",
+    "checkpoint_changed",
+    "training_incomplete",
+    "remote_lock_unsynced",
+    "missing_user_authorization",
+    "model_data_config_mismatch",
+    "source_changed",
+    "old_incomplete_lock",
+    "missing_deviation_acceptance"
+  ],
+  "expected_counts": {
+    "endpoint_K0": 512,
+    "endpoint_K1": 512,
+    "endpoint_K2": 512,
+    "endpoint_K3": 512,
+    "endpoint_M6": 512,
+    "forward_reload_K0": 32,
+    "forward_reload_K1": 32,
+    "forward_reload_K2": 32,
+    "forward_reload_K3": 32,
+    "forward_reload_M6": 32,
+    "training_complete": 0,
+    "entry_negative_tests": 0
+  },
+  "required_on_rejection": {
+    "validation_loader_constructions": 0,
+    "actual_evaluation_calls": 0
+  },
+  "deviation_explicitly_accepted_by_user": true,
+  "stageA_real_validation_images_labels_read": false,
+  "failure_action": "DENY before validation loader construction and formal evaluation",
+  "formal_evaluation_authorized": false
+}
