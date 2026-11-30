@@ -1,5 +1,5 @@
 {
-  "code_commit": "cf3f49dfefebfa31880178729725069f111d5938",
+  "code_commit": "3e5d1414365e8e5d0c1c0c2a69b0e2e19588064a",
   "sources": [
     {
       "path": "experiments/EXP-016/compatibility_patch.diff",
@@ -267,8 +267,8 @@
     },
     {
       "path": "experiments/ROUND-032/entry.py",
-      "sha256": "fa9fb0ee94134e1624262f5b81020d0b708b8a920cca385b1d1450d5e5a4a276",
-      "git_blob": "bf3d2ff0bce058190ae1b73136cf7d6fb7c089e6",
+      "sha256": "05ccd18e2221e3f52316c2074a7c1914c1a805d1522d55c7dffb7428f1cf11ae",
+      "git_blob": "2e939206b4640a02b74e6cd1ab2db99bc9ef3760",
       "tracked": true
     },
     {
@@ -285,8 +285,8 @@
     },
     {
       "path": "experiments/ROUND-032/negative_tests.py",
-      "sha256": "d308f141c3ae4957fd9dd418cc4f6e0102e4fea0f74b5ba2567b928c1d36261f",
-      "git_blob": "a75cdda34d47b78081f0f5074c907000eaa7745f",
+      "sha256": "61ea5563a775ad555d447627b5861d8bcafd29497c1c8b658586cc65eac7bf2f",
+      "git_blob": "43e399abf4fe98b11fbbc3db71bce51e232cddf9",
       "tracked": true
     },
     {
@@ -304,5 +304,6 @@
     "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_5"
   ],
   "validation_data_identity": "stored separately, copied from previously fixed EXP-033 manifest and checked only after human authorization",
-  "scope": "fixed source plus scientific configuration dependencies"
+  "scope": "fixed source plus scientific configuration dependencies",
+  "change_since_initial_tests": "stronger inherited-evidence checks and expanded negative subcases; initial test evidence retained"
 }
