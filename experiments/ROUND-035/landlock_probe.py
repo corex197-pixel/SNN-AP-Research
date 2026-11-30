@@ -10,7 +10,7 @@ def sc(n,*args):
  if r<0:raise OSError(ctypes.get_errno(),os.strerror(ctypes.get_errno()))
  return r
 def run():
- abi=sc(444,0,0,1);rule=Ruleset(READ_FILE|READ_DIR);fd=sc(444,ctypes.byref(rule),ctypes.sizeof(rule),0);itemfd=os.open(DATA/'train.npz',os.O_PATH|os.O_CLOEXEC);path=PathRule(READ_FILE,itemfd);sc(445,fd,1,ctypes.byref(path),0)
+ abi=sc(444,0,0,1);rule=Ruleset(READ_FILE|READ_DIR);fd=sc(444,ctypes.byref(rule),ctypes.sizeof(rule),0);itemfd=os.open(DATA/'train.npz',getattr(os,'O_PATH',0o10000000)|os.O_CLOEXEC);path=PathRule(READ_FILE,itemfd);sc(445,fd,1,ctypes.byref(path),0)
  if lib.prctl(38,1,0,0,0)!=0:raise OSError(ctypes.get_errno(),'PR_SET_NO_NEW_PRIVS')
  sc(446,fd,0);os.close(fd);os.close(itemfd);observed={}
  for name,p in [('train',DATA/'train.npz'),('validation',DATA/'validation.npz'),('diagnostic',DATA/'diagnostic.npz'),('raw_mixed',raw)]:

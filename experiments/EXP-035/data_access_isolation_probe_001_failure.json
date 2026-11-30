@@ -1,0 +1,6 @@
+{
+  "error": "AttributeError(\"module 'os' has no attribute 'O_PATH'\")",
+  "kernel_enforced_probe_passed": false,
+  "child_exit_status": 0,
+  "parent_cpu_seconds": 0.00048821599999999965
+}
