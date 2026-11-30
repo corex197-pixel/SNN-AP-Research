@@ -1,0 +1,9 @@
+{
+  "gpu_budget_seconds": 300,
+  "cpu_budget_seconds": 1800,
+  "gpu_wall_seconds": 0.0,
+  "measured_cpu_seconds": 12.834599,
+  "unmeasured_preparation_cpu_reserve_seconds": 120.0,
+  "stages": [],
+  "accounting_limitations": "measured portions are incomplete; reserve is conservative accounting, not a measurement; no GPU process in phase A"
+}

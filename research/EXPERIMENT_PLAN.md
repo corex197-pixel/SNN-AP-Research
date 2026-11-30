@@ -92,3 +92,6 @@ DEC-030 fixed 95-check contract migration and one GPU engineering preflight; no 
 
 ## ROUND-031 EXP-033
 Fixed five groups five epochs followed by endpoint admission only, no validation. Human confirmation after final source and config identities is required. See ROUND-031-TASK.md.
+
+## ROUND-032 EXP-034
+Prespecified seven fixed models and 4500 validation IDs; exploratory only with disclosed training data-access deviation. Phase A prepares a new 12-check candidate evaluation lock; phase B requires independent review and separate human authorization. See ROUND-032-TASK.md.

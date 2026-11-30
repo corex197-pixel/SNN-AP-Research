@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/home/hym/keyan1/experiments/ROUND-032/entry.py", line 76, in <module>
+    if __name__=='__main__':run_entry(RealContext())
+                            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hym/keyan1/experiments/ROUND-032/entry.py", line 44, in run_entry
+    snapshot=ctx.snapshot();errors=inspect(snapshot)
+             ^^^^^^^^^^^^^^
+  File "/home/hym/keyan1/experiments/ROUND-032/entry.py", line 51, in snapshot
+    if len(commit)!=40 or any(c not in '0123456789abcdef' for c in commit) or not uuid.startswith('GPU-') or ',' in uuid:raise PermissionError('reviewed commit and single GPU UUID required')
+                                                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: reviewed commit and single GPU UUID required

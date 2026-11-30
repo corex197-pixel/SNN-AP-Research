@@ -1,0 +1,9 @@
+{
+  "actual_local_model_parent_source_and_contract_checks": "PASSED",
+  "remote_unsynced_denied": true,
+  "synthetic_remote_but_missing_human_denied": true,
+  "validation_loader_constructions": 0,
+  "actual_evaluation_calls": 0,
+  "real_remote_identity": "PENDING_PUBLICATION",
+  "scope": "real local evidence, controlled remote provider only for pre-publication fail-closed tests; no real validation data"
+}

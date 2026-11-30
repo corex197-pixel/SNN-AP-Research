@@ -1,0 +1,13 @@
+{
+  "before_count": 542,
+  "after_count": 542,
+  "changes": {
+    "added": [],
+    "removed": [],
+    "modified": []
+  },
+  "unchanged": true,
+  "cpu_seconds": 5.465405,
+  "wall_seconds": 5.46582774980925,
+  "scope": "snapshot after initial CPU tests through final stage-A assembly; original parent fixed identities independently verified earlier"
+}

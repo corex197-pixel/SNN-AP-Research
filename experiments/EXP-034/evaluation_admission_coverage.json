@@ -1,0 +1,83 @@
+{
+  "status": "PENDING_INDEPENDENT_REVIEW",
+  "required_tests": [
+    "endpoint_K0",
+    "endpoint_K1",
+    "endpoint_K2",
+    "endpoint_K3",
+    "endpoint_M6",
+    "entry_negative_tests",
+    "forward_reload_K0",
+    "forward_reload_K1",
+    "forward_reload_K2",
+    "forward_reload_K3",
+    "forward_reload_M6",
+    "training_complete"
+  ],
+  "inherited_evidence": {
+    "forward_reload_K0": {
+      "status": "PASSED",
+      "count": 32,
+      "input_ids_sha256": "3a51477124325fad4635926ee847693c92212b3df454712cd1636d455dfeb05f"
+    },
+    "endpoint_K0": {
+      "status": "PASSED",
+      "count": 512,
+      "input_ids_sha256": "93c4c834c3fd3c8b92a64caa88da8a671e27be23dc2df11999c8e5f3dfbe47d8"
+    },
+    "forward_reload_K1": {
+      "status": "PASSED",
+      "count": 32,
+      "input_ids_sha256": "3a51477124325fad4635926ee847693c92212b3df454712cd1636d455dfeb05f"
+    },
+    "endpoint_K1": {
+      "status": "PASSED",
+      "count": 512,
+      "input_ids_sha256": "93c4c834c3fd3c8b92a64caa88da8a671e27be23dc2df11999c8e5f3dfbe47d8"
+    },
+    "forward_reload_K2": {
+      "status": "PASSED",
+      "count": 32,
+      "input_ids_sha256": "3a51477124325fad4635926ee847693c92212b3df454712cd1636d455dfeb05f"
+    },
+    "endpoint_K2": {
+      "status": "PASSED",
+      "count": 512,
+      "input_ids_sha256": "93c4c834c3fd3c8b92a64caa88da8a671e27be23dc2df11999c8e5f3dfbe47d8"
+    },
+    "forward_reload_K3": {
+      "status": "PASSED",
+      "count": 32,
+      "input_ids_sha256": "3a51477124325fad4635926ee847693c92212b3df454712cd1636d455dfeb05f"
+    },
+    "endpoint_K3": {
+      "status": "PASSED",
+      "count": 512,
+      "input_ids_sha256": "93c4c834c3fd3c8b92a64caa88da8a671e27be23dc2df11999c8e5f3dfbe47d8"
+    },
+    "forward_reload_M6": {
+      "status": "PASSED",
+      "count": 32,
+      "input_ids_sha256": "3a51477124325fad4635926ee847693c92212b3df454712cd1636d455dfeb05f"
+    },
+    "endpoint_M6": {
+      "status": "PASSED",
+      "count": 512,
+      "input_ids_sha256": "93c4c834c3fd3c8b92a64caa88da8a671e27be23dc2df11999c8e5f3dfbe47d8"
+    },
+    "training_complete": {
+      "status": "PASSED",
+      "count": 0,
+      "input_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  },
+  "new_actual_entry_negative_tests": {
+    "scenarios": 10,
+    "subcases": 14,
+    "negative_loader_calls": 0,
+    "negative_evaluation_calls": 0,
+    "source_sha256": "6c50d2f922d50671bfde2f5d5252bffc198782947fd80754f1c328c005f0a91f"
+  },
+  "original_lock_unchanged": true,
+  "formal_evaluation_authorized": false
+}

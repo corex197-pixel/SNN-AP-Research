@@ -1,0 +1,11 @@
+{
+  "phaseA_real_validation_images_labels_read": false,
+  "phaseA_official_test_read": false,
+  "phaseA_validation_loader_constructed": false,
+  "split_index_count": 4500,
+  "split_index_sha256": "ec9aa14c29932fab4aa6ad3bc14fe15824800c93375616c8486c281e9c033629",
+  "actual_CIFAR_batch_files_opened_for_hash_or_read_during_phaseA": false,
+  "future_phaseB": "after human approval, verify original batches and retain only fixed selected validation samples; official test excluded",
+  "historical_training_physical_access_deviation": "DISCLOSED_AND_ACCEPTED_FOR_EXPLORATORY_EVALUATION",
+  "original_strict_training_validity": "NOT_ESTABLISHED"
+}

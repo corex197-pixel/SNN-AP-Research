@@ -1,0 +1,7 @@
+- EXP-033 training physically loaded held-out validation records into memory. User accepted this deviation for a later exploratory evaluation; original strict protocol validity remains NOT_ESTABLISHED.
+- Stage A contains no real validation image/label reads, no real validation loader, and no model performance evaluation. All negative-entry tests use controlled synthetic contexts and spies.
+- Evaluation source has not been run against the fixed 4500 validation images; real output, performance, statistical results and budget adequacy remain unknown.
+- Source checks deliberately omit opening CIFAR data batch files in phase A; their preexisting fixed hashes are rechecked only after the separate human evaluation authorization.
+- CPU accounting is incomplete; the preparation reserve is not measured CPU time. Historical snapshot comparison covers the period stated in its audit, not the whole conversation.
+- Candidate lock awaits independent review and human start authorization; it must not be mistaken for an already granted evaluation approval.
+- The protocol evaluates a single training seed; paired sample bootstrap is not evidence of cross-seed stability. SOP is theoretical operation count, not measured energy.

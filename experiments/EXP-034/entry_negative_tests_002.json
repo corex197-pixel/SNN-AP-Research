@@ -1,0 +1,193 @@
+{
+  "status": "PASSED",
+  "tests": [
+    {
+      "scenario": "missing_endpoint",
+      "rejected": true,
+      "reason": "DENIED:inherited_evidence_missing",
+      "validation_loader_constructions": 0,
+      "actual_evaluation_calls": 0,
+      "subcases": [
+        {
+          "case": "K0",
+          "rejected": true,
+          "validation_loader_constructions": 0,
+          "actual_evaluation_calls": 0,
+          "reason": "DENIED:inherited_evidence_missing"
+        },
+        {
+          "case": "K1",
+          "rejected": true,
+          "validation_loader_constructions": 0,
+          "actual_evaluation_calls": 0,
+          "reason": "DENIED:inherited_evidence_missing"
+        },
+        {
+          "case": "K2",
+          "rejected": true,
+          "validation_loader_constructions": 0,
+          "actual_evaluation_calls": 0,
+          "reason": "DENIED:inherited_evidence_missing"
+        },
+        {
+          "case": "K3",
+          "rejected": true,
+          "validation_loader_constructions": 0,
+          "actual_evaluation_calls": 0,
+          "reason": "DENIED:inherited_evidence_missing"
+        },
+        {
+          "case": "M6",
+          "rejected": true,
+          "validation_loader_constructions": 0,
+          "actual_evaluation_calls": 0,
+          "reason": "DENIED:inherited_evidence_missing"
+        }
+      ]
+    },
+    {
+      "scenario": "missing_forward",
+      "rejected": true,
+      "reason": "DENIED:inherited_evidence_missing",
+      "validation_loader_constructions": 0,
+      "actual_evaluation_calls": 0,
+      "subcases": [
+        {
+          "case": "K0",
+          "rejected": true,
+          "validation_loader_constructions": 0,
+          "actual_evaluation_calls": 0,
+          "reason": "DENIED:inherited_evidence_missing"
+        },
+        {
+          "case": "K1",
+          "rejected": true,
+          "validation_loader_constructions": 0,
+          "actual_evaluation_calls": 0,
+          "reason": "DENIED:inherited_evidence_missing"
+        },
+        {
+          "case": "K2",
+          "rejected": true,
+          "validation_loader_constructions": 0,
+          "actual_evaluation_calls": 0,
+          "reason": "DENIED:inherited_evidence_missing"
+        },
+        {
+          "case": "K3",
+          "rejected": true,
+          "validation_loader_constructions": 0,
+          "actual_evaluation_calls": 0,
+          "reason": "DENIED:inherited_evidence_missing"
+        },
+        {
+          "case": "M6",
+          "rejected": true,
+          "validation_loader_constructions": 0,
+          "actual_evaluation_calls": 0,
+          "reason": "DENIED:inherited_evidence_missing"
+        }
+      ]
+    },
+    {
+      "scenario": "checkpoint_changed",
+      "rejected": true,
+      "reason": "DENIED:recovery_checkpoint_identity",
+      "validation_loader_constructions": 0,
+      "actual_evaluation_calls": 0,
+      "subcases": [
+        {
+          "case": "inference_model_hash",
+          "rejected": true,
+          "validation_loader_constructions": 0,
+          "actual_evaluation_calls": 0,
+          "reason": "DENIED:model_identity"
+        }
+      ]
+    },
+    {
+      "scenario": "training_incomplete",
+      "rejected": true,
+      "reason": "DENIED:training_incomplete",
+      "validation_loader_constructions": 0,
+      "actual_evaluation_calls": 0,
+      "subcases": []
+    },
+    {
+      "scenario": "remote_lock_unsynced",
+      "rejected": true,
+      "reason": "DENIED:remote_lock_identity",
+      "validation_loader_constructions": 0,
+      "actual_evaluation_calls": 0,
+      "subcases": []
+    },
+    {
+      "scenario": "missing_user_authorization",
+      "rejected": true,
+      "reason": "DENIED:human_evaluation_authorization",
+      "validation_loader_constructions": 0,
+      "actual_evaluation_calls": 0,
+      "subcases": []
+    },
+    {
+      "scenario": "model_data_config_mismatch",
+      "rejected": true,
+      "reason": "DENIED:data_identity",
+      "validation_loader_constructions": 0,
+      "actual_evaluation_calls": 0,
+      "subcases": [
+        {
+          "case": "model_hash",
+          "rejected": true,
+          "validation_loader_constructions": 0,
+          "actual_evaluation_calls": 0,
+          "reason": "DENIED:model_identity"
+        },
+        {
+          "case": "configuration_hash",
+          "rejected": true,
+          "validation_loader_constructions": 0,
+          "actual_evaluation_calls": 0,
+          "reason": "DENIED:evaluation_config"
+        },
+        {
+          "case": "split_hash",
+          "rejected": true,
+          "validation_loader_constructions": 0,
+          "actual_evaluation_calls": 0,
+          "reason": "DENIED:data_identity"
+        }
+      ]
+    },
+    {
+      "scenario": "source_changed",
+      "rejected": true,
+      "reason": "DENIED:source_identity",
+      "validation_loader_constructions": 0,
+      "actual_evaluation_calls": 0,
+      "subcases": []
+    },
+    {
+      "scenario": "old_incomplete_lock",
+      "rejected": true,
+      "reason": "DENIED:wrong_or_incomplete_lock,parent_lock_identity,model_identity,data_identity,evaluation_config,validation_file_identity,performance_gates,source_identity,deviation_not_accepted,entry_negative_tests",
+      "validation_loader_constructions": 0,
+      "actual_evaluation_calls": 0,
+      "subcases": []
+    },
+    {
+      "scenario": "missing_deviation_acceptance",
+      "rejected": true,
+      "reason": "DENIED:deviation_not_accepted",
+      "validation_loader_constructions": 0,
+      "actual_evaluation_calls": 0,
+      "subcases": []
+    }
+  ],
+  "positive_control": {
+    "synthetic_fixture_accepted": true,
+    "loader_spy": 1,
+    "evaluation_spy": 1
+  },
+  "scope": "actual entry.run_entry with explicitly synthetic providers; no real validation images, labels, loaders or model evaluation; fixture cannot authorize production"
+}

@@ -104,3 +104,5 @@ DEC-031 IMPLEMENT + FINAL BOUNDED VALIDATION: accept independent review of EXP-0
 EXP-033 delivery audit: preserve actual five-group training and candidate lock; original evaluation entry_negative_tests is absent from ROUND-031 candidate lock required set. Do not retrospectively change the original lock or represent endpoint protocol coverage as complete. Formal evaluation remains blocked pending theory review and a separately authorized solution.
 
 EXP-033 data isolation deviation: the shared loader preloads held-out validation records while training and endpoint consume train-only indices. Preserve evidence and defer protocol-validity assessment to the researcher; no validation evaluation or automatic further experiment.
+
+DEC-032 EVALUATE WITH DISCLOSED DEVIATION: preserve EXP-033 models, original 11-check candidate lock and physical-access deviation; permit fixed exploratory evaluation only after new entry negative tests, lock, independent review and explicit human start. No retraining or official test.
