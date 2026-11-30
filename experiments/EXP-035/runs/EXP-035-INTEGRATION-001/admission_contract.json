@@ -1,0 +1,34 @@
+{
+  "run": "EXP-035-INTEGRATION-001",
+  "parent_contract": "experiments/EXP-035/admission_contract.json",
+  "difference": "Extends unchanged ROUND-035 contract with actual confined training DataLoader and integrated entry tests; retains all GPU checks PENDING.",
+  "required_cpu": [
+    "parent_and_train_data_sha",
+    "landlock_clean_process_main_denials",
+    "four_real_dataloader_workers_inherited_denials",
+    "fixed_sampler_175_and_tail",
+    "entry_missing_object_evidence",
+    "entry_model_config_source_mismatch",
+    "entry_remote_mismatch",
+    "entry_missing_human",
+    "entry_isolation_failure",
+    "entry_missing_required_checks",
+    "entry_train_validation_denied",
+    "entry_missing_endpoint",
+    "entry_budget_exhausted",
+    "entry_synthetic_positive"
+  ],
+  "future_gpu": [
+    "actual_A1_B1_forward_equivalence",
+    "actual_AMP_and_optimization",
+    "frozen_state_threshold_and_BN_behavior",
+    "actual_checkpoint_restore_next_update",
+    "real_train_entry_and_remote_identity",
+    "real_endpoint_identity",
+    "real_evaluation_entry_and_remote_identity",
+    "strict_fp32_tail_and_metrics",
+    "runtime_cuda_whitelist_and_budget"
+  ],
+  "data": "train.npz only; do not open validation, diagnostic, raw mixed or test; blocked open probes must close without reading if unexpectedly allowed",
+  "no_gpu_forward_backward_optimizer_step": true
+}
