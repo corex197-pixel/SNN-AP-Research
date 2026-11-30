@@ -1,0 +1,10 @@
+{
+  "actual_train_dataset_constructed": true,
+  "sample_count": 45000,
+  "validation_open_in_forked_worker": "errno_13",
+  "worker_inherited_denial": true,
+  "no_image_transform_or_model_forward": true,
+  "scope": "isolated loader probe after imports; not real training entry or verified torch DataLoader workers",
+  "child_exit_status": 0,
+  "parent_cpu_only": 0.009439183000000018
+}

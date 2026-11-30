@@ -121,3 +121,8 @@ DEC-032 阶段 A 独立审核通过由用户报告，固定身份见 EXP-034/ind
 ## ROUND-034 阶段 A
 
 ROUND-034 提议 DEC-034 REASSESS + IMPLEMENT STRONG BASELINE，状态 PROPOSED / NOT_APPROVED；仅静态审查与方案，未正式改变 DEC-033 或授权实现、数据准备和训练。保留全部历史失败和 PD-TKD STOP。
+
+
+## ROUND-035 阶段 A
+
+DEC-034 先前批准由本轮用户提供的任务文本报告，旧 PROPOSED / NOT_APPROVED 记录保留；本轮用户明确批准 DEC-035 IMPLEMENT STRONG BASELINE，仅阶段 A 独立数据准备、CPU A1 和工程测试（数据 CPU≤600 s，其他 CPU≤1800 s，新数据≤1 GiB）。不授权 GPU、前向、反向、更新、训练及性能评价。正式阶段真实隔离及入口未完成，BLOCKED。

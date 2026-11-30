@@ -1,0 +1,7 @@
+{
+  "cpu_seconds_after_imports": 4.892471791,
+  "wall_seconds_after_imports": 4.954112918116152,
+  "cpu_limit_seconds": 600,
+  "limitations": "imports and process launch before timer excluded; no subprocesses",
+  "gpu_used": false
+}

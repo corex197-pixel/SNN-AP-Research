@@ -1,0 +1,93 @@
+{
+  "source_files": [
+    {
+      "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_1",
+      "sha256": "54636561a3ce25bd3e19253c6b0d8538147b0ae398331ac4a2d86c6d987368cd"
+    },
+    {
+      "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_2",
+      "sha256": "766b2cef9fbc745cf056b3152224f7cf77163b330ea9a15f9392beb8b89bc5a8"
+    },
+    {
+      "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_3",
+      "sha256": "0f00d98ebfb30b3ec0ad19f9756dc2630b89003e10525f5e148445e82aa6a1f9"
+    },
+    {
+      "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_4",
+      "sha256": "3f7bb240661948b8f4d53e36ec720d8306f5668bd0071dcb4e6c947f78e9682b"
+    },
+    {
+      "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_5",
+      "sha256": "d91802434d8376bbaeeadf58a737e3a1b12ac839077e931237e0dcd43adcb154"
+    }
+  ],
+  "split_sha256": "69dccfe992236766aea575a0a66495802ca889ca329d61f51e8de3c1ab7f3165",
+  "counts_unique_disjoint_union": true,
+  "per_record_byte_label_id_checks": {
+    "train": {
+      "all_image_bytes_labels_and_ids_match_original": true,
+      "count": 45000,
+      "unique": 45000,
+      "shape": [
+        45000,
+        3,
+        32,
+        32
+      ],
+      "dtype": "uint8"
+    },
+    "validation": {
+      "all_image_bytes_labels_and_ids_match_original": true,
+      "count": 4500,
+      "unique": 4500,
+      "shape": [
+        4500,
+        3,
+        32,
+        32
+      ],
+      "dtype": "uint8"
+    },
+    "diagnostic": {
+      "all_image_bytes_labels_and_ids_match_original": true,
+      "count": 500,
+      "unique": 500,
+      "shape": [
+        500,
+        3,
+        32,
+        32
+      ],
+      "dtype": "uint8"
+    }
+  },
+  "post_disk_reload": true,
+  "transform_checks": {
+    "train_deterministic_eval": {
+      "samples": 3,
+      "tensor_exact": true
+    },
+    "train_train_rng": {
+      "samples": 3,
+      "tensor_exact": true
+    },
+    "validation_deterministic_eval": {
+      "samples": 3,
+      "tensor_exact": true
+    },
+    "validation_train_rng": {
+      "samples": 3,
+      "tensor_exact": true
+    },
+    "diagnostic_deterministic_eval": {
+      "samples": 3,
+      "tensor_exact": true
+    },
+    "diagnostic_train_rng": {
+      "samples": 3,
+      "tensor_exact": true
+    }
+  },
+  "official_test_access": false,
+  "stage": "authorized preparation only"
+}

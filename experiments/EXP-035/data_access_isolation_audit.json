@@ -1,0 +1,16 @@
+{
+  "landlock_abi": 4,
+  "child_uid": 1000,
+  "open_results": {
+    "train": "open_allowed",
+    "validation": "errno_13",
+    "diagnostic": "errno_13",
+    "raw_mixed": "errno_13"
+  },
+  "kernel_enforced_probe_passed": true,
+  "scope": "probe child after irreversible restriction; no actual training process or entire runtime policy tested",
+  "same_uid_unrestricted_parent_can_read_all": true,
+  "full_training_entry_isolation": "PENDING",
+  "child_exit_status": 0,
+  "parent_cpu_seconds": 0.0005268210000000106
+}

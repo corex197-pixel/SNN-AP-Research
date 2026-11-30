@@ -12,3 +12,8 @@
 ## ROUND-034 阶段 A
 
 ROUND-034 阶段 A 已完成静态正面证据及可行性审查；DEC-034 仅提议，DEC-033 仍有效。U0/U2 epoch300 和历史 25/50/75 对象哈希匹配；尚未找到已锁定的 50% U0 A1 候选清单。现有 TrainFileOnly 物理读取混合验证记录，分割方案与新入口必须在另行授权后实现和验证。下一步等待理论研究员审查及负责人批准，不自动实验。见 STRUCTURED-COMPRESSION-REASSESSMENT.md 和 ROUND-034-NEXT-STAGE-PROPOSAL.md。
+
+
+## ROUND-035 阶段 A
+
+ROUND-035：EXP-035 三个隔离数据文件与 CPU A1 已生成，文件身份见 experiments/EXP-035；独立 Landlock 子进程试验可限制读取，但真实训练进程和工作线程尚未受验证，训练/评价入口目前仅拒绝占位，正式运行准备 BLOCKED。五组历史状态不变，新 H-033/034/035 UNTESTED；后续需完成真实入口/权限设计、独立审核和新授权。

@@ -1,0 +1,19 @@
+{
+  "A1": {
+    "parameter_count": 19839844,
+    "fc1_in": 16384,
+    "fc1_out": 1024,
+    "fc2_in": 1024,
+    "fc2_out": 100,
+    "state_tensors_checked": 68,
+    "all_state_equal_to_expected_slices": true,
+    "activation_next_convs_verified": true,
+    "real_forward_or_gpu_admission": "PENDING"
+  },
+  "B1": {
+    "historical_manifest_verified": true,
+    "object_forward_admission": "PENDING"
+  },
+  "cpu_seconds_after_imports": 3.7129773850000003,
+  "wall_seconds_after_imports": 3.2039542868733406
+}

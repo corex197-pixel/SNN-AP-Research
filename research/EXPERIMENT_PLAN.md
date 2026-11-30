@@ -110,3 +110,8 @@ DEC-033 STOP + REASSESS，停止当前固定 PD-TKD 候选推进，原门槛不�
 ## ROUND-034 阶段 A
 
 ROUND-034 静态候选矩阵 A0/A1/A2/B0/B1/B2/B3 见 ROUND-034-NEXT-STAGE-PROPOSAL.md；拟议 3×5 轮尚未授权，当前零 GPU、零前向、零训练。无新增实验注册。
+
+
+## ROUND-035 阶段 A
+
+EXP-035 七组固定矩阵与 H-033/034/035 见 ROUND-035-TASK.md。阶段 A 独立准备数据、CPU A1 及受限探针；训练/评价实现及真实隔离验证待修复并需后续授权，任何正式训练/评价仍未授权。

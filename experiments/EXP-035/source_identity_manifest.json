@@ -1,0 +1,42 @@
+{
+  "source_commit": "f2a521f6b4ce427168a90da2069962b90871b748",
+  "contract_precommit": "b1eee85",
+  "sources": [
+    {
+      "path": "experiments/EXP-035/admission_contract.json",
+      "sha256": "7dcf36f86f29038718040015f6cda5e24ff5e26a940f7964b1a2a9d7a9c4f56b"
+    },
+    {
+      "path": "experiments/EXP-035/config.json",
+      "sha256": "6a5d2ff909cb09a789d2c1a384fc4fb4356f4f59502e634d482fd2faf00c3d00"
+    },
+    {
+      "path": "experiments/ROUND-035/build_a1.py",
+      "sha256": "bbfe65a4a5a009e6f3e8d0ceff65b138de2221d3906b4e3d6a947765226f04f2"
+    },
+    {
+      "path": "experiments/ROUND-035/cpu_tests.py",
+      "sha256": "2feaa47bd14e35c1153b1a2bec1b2b28291b185e93072f0a5a817037bf04337c"
+    },
+    {
+      "path": "experiments/ROUND-035/data_prepare.py",
+      "sha256": "e26cf05b89aa4f73568bd54fd29438bac3d26269c36011db45b3655bc0f2a289"
+    },
+    {
+      "path": "experiments/ROUND-035/entry.py",
+      "sha256": "02ce8087808196112a7d79ca856eed8173e64d5cf5553ea7784281b5151acd57"
+    },
+    {
+      "path": "experiments/ROUND-035/isolated_data.py",
+      "sha256": "5adc8c1afa50ef83d0eb0c0fe75d8d8932d44b48b2300ee1568d4bd1d3be9b9e"
+    },
+    {
+      "path": "experiments/ROUND-035/landlock_loader_probe.py",
+      "sha256": "acfbfd12fe84c1b3d5919d62074150ab6e4f1d603274be261a0c843ac250aac6"
+    },
+    {
+      "path": "experiments/ROUND-035/landlock_probe.py",
+      "sha256": "1f53342365c7a2bf1587b6af24e77c63373f1a5e5381e78024dddcfc7c54dbc4"
+    }
+  ]
+}

@@ -92,3 +92,8 @@ ROUND-027 source-access audit: the arXiv Hinton paper, PMLR ICML 2025 landing pa
 ## ROUND-034 阶段 A
 
 ROUND-034 理论研究员提示的待独立核验条目：SLAMP arXiv:2603.14946；SPEAR arXiv:2507.02945（提示与 SynOps 约束结构剪枝相关）；BASC arXiv:2608.19239。本轮未检索确认标题、贡献或优先权，具体重叠须由理论研究员继续审查；UniSparse、SCA、C-DPSS 见本文件及 BASELINE_CANDIDATES.md 的既有审查。不可直接声称多粒度、层间预算分配或选择性冻结为原创。
+
+
+## ROUND-035 阶段 A
+
+ROUND-035：用户转述理论研究员已核查 SPEAR arXiv:2507.02945（RL结构搜索和SynOps目标）、SLAMP arXiv:2603.14946（时间失真/层自适应权重稀疏）、BASC arXiv:2608.19239（时序量化及边界通道相关修正）；本阶段未自行重新检索，来源归属为用户提供的理论研究员审查。既有 L1、参数/SOP 预算和冻结不宣称原创。

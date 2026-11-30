@@ -1,0 +1,26 @@
+{
+  "files": {
+    "train": {
+      "path": "/home/hym/keyan1/experiments/EXP-035/data/train.npz",
+      "sha256": "adc25cc0aa6e14ade6e1900573f96fa8e28da0cf8d9475f3f17234b0290be69d",
+      "bytes": 138645748,
+      "samples": 45000
+    },
+    "validation": {
+      "path": "/home/hym/keyan1/experiments/EXP-035/data/validation.npz",
+      "sha256": "a66be8c1c9c0b52154fa9be71bed249df4e1bac4c37d03ab5fc5fd1d2e6cb545",
+      "bytes": 13865248,
+      "samples": 4500
+    },
+    "diagnostic": {
+      "path": "/home/hym/keyan1/experiments/EXP-035/data/diagnostic.npz",
+      "sha256": "27bee7c3e87c7e0a4401552b6bc2e60bda502b9b7924b61a0f4903e13ac0e8fe",
+      "bytes": 1541248,
+      "samples": 500
+    }
+  },
+  "total_bytes": 154052244,
+  "storage_limit_bytes": 1073741824,
+  "format": "npz uncompressed; images uint8 NCHW, labels uint8, ids int64",
+  "official_test_access": false
+}

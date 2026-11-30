@@ -1,0 +1,45 @@
+{
+  "train_loader_actual_fixed_rng": {
+    "pass": true,
+    "samples": 3,
+    "global_ids_checked": true,
+    "scope": "train-only actual new loader vs original transform; data-prep audit checked all raw bytes and eval transform"
+  },
+  "B1_actual_structure": {
+    "pass": true,
+    "params": 19839844,
+    "retained_matches_historical": true,
+    "A1_vs_B1_deleted_sets_equal": false,
+    "forward": "NOT_RUN"
+  },
+  "train_actual_blocked_entry": {
+    "pass": true,
+    "exit_code": 2,
+    "stderr": "BLOCKED: training implementation, confined real entry, GPU admission and separate human authorization are absent",
+    "no_loader_import": true
+  },
+  "evaluate_actual_blocked_entry": {
+    "pass": true,
+    "exit_code": 2,
+    "stderr": "BLOCKED: evaluation implementation, endpoint lock, real entry and separate human authorization are absent",
+    "no_loader_import": true
+  },
+  "sample_tail_synthetic": {
+    "pass": true,
+    "train_batches": 175,
+    "validation_tail": 20
+  },
+  "pending": [
+    "OS confinement full real process",
+    "optimizer scope actual object",
+    "frozen state after update",
+    "real A1 B1 structure gated forward",
+    "AMP and disk next-update restore",
+    "actual training/evaluation implementation negative tests",
+    "endpoint admission",
+    "all GPU checks"
+  ],
+  "cpu_seconds_self_after_imports": 1.2691777979999999,
+  "wall_seconds": 1.0957118039950728,
+  "cpu_accounting_limitations": "imports excluded; child entry process CPU excluded"
+}

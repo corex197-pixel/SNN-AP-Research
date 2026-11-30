@@ -1,0 +1,10 @@
+{
+  "gpu_seconds": 0,
+  "data_preparation_cpu_seconds_measured_after_imports": 4.892471791,
+  "data_preparation_cpu_limit": 600,
+  "other_cpu_seconds_measured_partial": 4.982682004,
+  "other_cpu_limit": 1800,
+  "storage_bytes": 154052244,
+  "storage_limit_bytes": 1073741824,
+  "limitations": "process imports, Git and text operations, failed probe child and entry-test child CPU not fully measured; cannot claim exact cumulative CPU; file size sum excludes model checkpoint because separate new-data budget"
+}
