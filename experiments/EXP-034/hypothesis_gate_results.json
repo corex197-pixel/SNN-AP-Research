@@ -1,0 +1,37 @@
+{
+  "H030_K1_gain_ge_0_3pp": false,
+  "H031_K2_gain_ge_0_3pp": false,
+  "H032_M6_vs_K2_K3_ge_0_3pp": false,
+  "M6_vs_comparators": {
+    "K0": false,
+    "K1": false,
+    "K2": false,
+    "K3": false
+  },
+  "overall_M6_checks": {
+    "M6_gain_vs_all_ge_0_3pp": false,
+    "B0_M6_gap_le_0_5pp": false,
+    "M6_CE_le_K2": true,
+    "parameter_fixed": true,
+    "SOP_le_101pct_P0": true
+  },
+  "numeric_conditions_only": {
+    "M6_gain_vs_all_ge_0_3pp": false,
+    "B0_M6_gap_le_0_5pp": false,
+    "M6_CE_le_K2": true,
+    "parameter_fixed": true,
+    "SOP_le_101pct_P0": true
+  },
+  "original_overall_protocol_pass": false,
+  "original_protocol_deviation_status": "STRICT_PHYSICAL_ACCESS_NOT_MET",
+  "current_evaluation_admission_status": "AUTHORIZED_EXPLORATORY",
+  "original_overall_validity": "NOT_ESTABLISHED",
+  "recovery_ratio": {
+    "K0": 0.45454545454545514,
+    "K1": 0.2467532467532482,
+    "K2": 0.2467532467532482,
+    "K3": 0.2467532467532482,
+    "M6": 0.1688311688311722
+  },
+  "scientific_status": "UNTESTED_pending_theory_review"
+}

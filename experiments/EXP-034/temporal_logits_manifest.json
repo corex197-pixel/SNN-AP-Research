@@ -1,0 +1,79 @@
+{
+  "B0": {
+    "path": "/home/hym/keyan1/experiments/EXP-034/models/temporal/B0.npz",
+    "sha256": "3b24ab22445b27df5f3faa5a84f77962db161d6b9b2c10ad031fbb5537f03222",
+    "shape": [
+      4,
+      4500,
+      10
+    ],
+    "dtype": "float32",
+    "ids_sha256": "ec9aa14c29932fab4aa6ad3bc14fe15824800c93375616c8486c281e9c033629"
+  },
+  "P0": {
+    "path": "/home/hym/keyan1/experiments/EXP-034/models/temporal/P0.npz",
+    "sha256": "9a13afc7c7c2c16c004b74c3913b14c102f9e33847ab84f3d7cfee1794f218b7",
+    "shape": [
+      4,
+      4500,
+      10
+    ],
+    "dtype": "float32",
+    "ids_sha256": "ec9aa14c29932fab4aa6ad3bc14fe15824800c93375616c8486c281e9c033629"
+  },
+  "K0": {
+    "path": "/home/hym/keyan1/experiments/EXP-034/models/temporal/K0.npz",
+    "sha256": "c004251db0ac8658c96f695e5ab31c462b0c55ecc35549c2ca14571c53eb11e9",
+    "shape": [
+      4,
+      4500,
+      10
+    ],
+    "dtype": "float32",
+    "ids_sha256": "ec9aa14c29932fab4aa6ad3bc14fe15824800c93375616c8486c281e9c033629"
+  },
+  "K1": {
+    "path": "/home/hym/keyan1/experiments/EXP-034/models/temporal/K1.npz",
+    "sha256": "d7e3f6da6301d2dfc71a118374e25cccb8deb0d9b60006267140d4722df5609d",
+    "shape": [
+      4,
+      4500,
+      10
+    ],
+    "dtype": "float32",
+    "ids_sha256": "ec9aa14c29932fab4aa6ad3bc14fe15824800c93375616c8486c281e9c033629"
+  },
+  "K2": {
+    "path": "/home/hym/keyan1/experiments/EXP-034/models/temporal/K2.npz",
+    "sha256": "2208e05b1a628c910cd2944e3efe2addc4d7f755468de5000eedb7b716b3928c",
+    "shape": [
+      4,
+      4500,
+      10
+    ],
+    "dtype": "float32",
+    "ids_sha256": "ec9aa14c29932fab4aa6ad3bc14fe15824800c93375616c8486c281e9c033629"
+  },
+  "K3": {
+    "path": "/home/hym/keyan1/experiments/EXP-034/models/temporal/K3.npz",
+    "sha256": "873025dcc8c265b966853ad78698fef46893b88c6813ac1d18296bd5742c9247",
+    "shape": [
+      4,
+      4500,
+      10
+    ],
+    "dtype": "float32",
+    "ids_sha256": "ec9aa14c29932fab4aa6ad3bc14fe15824800c93375616c8486c281e9c033629"
+  },
+  "M6": {
+    "path": "/home/hym/keyan1/experiments/EXP-034/models/temporal/M6.npz",
+    "sha256": "22520e1412277da59880dbae089633daa2a5e59b1152dff50632a3e3f40cc339",
+    "shape": [
+      4,
+      4500,
+      10
+    ],
+    "dtype": "float32",
+    "ids_sha256": "ec9aa14c29932fab4aa6ad3bc14fe15824800c93375616c8486c281e9c033629"
+  }
+}

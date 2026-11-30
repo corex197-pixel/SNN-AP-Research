@@ -1,0 +1,10 @@
+{
+  "review_status": "INDEPENDENT_REVIEW_PASSED",
+  "reported_by": "user on behalf of theoretical researcher; external review itself not independently retrieved",
+  "review_commit": "5938789bd820bc813481fbd270bfa04147cb923f",
+  "code_commit": "bdda96aea03a7060a836dbe1e3541f550af72679",
+  "source_manifest_sha256": "b2b5d8915461e8069e2ae16e5e92d0ce5d1558398abaa7f86bdf7baaaeffd045",
+  "config_sha256": "8d4a791796ddf81b04eda43166e35b3c01d6c973d88159c29c5f808a4e876b58",
+  "candidate_lock_sha256": "4b2d81e8f41368a95f49a1552f9770fcc6c043ae6f3e13818100fd59d3576702",
+  "scope": "fixed seven-model exploratory evaluation with disclosed training access deviation; separate interactive human authorization required"
+}

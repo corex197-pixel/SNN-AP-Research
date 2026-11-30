@@ -1,9 +1,28 @@
 {
   "gpu_budget_seconds": 300,
   "cpu_budget_seconds": 1800,
-  "gpu_wall_seconds": 0.0,
-  "measured_cpu_seconds": 14.758895,
+  "gpu_wall_seconds": 110.06336856097914,
+  "measured_cpu_seconds": 141.741480305,
   "unmeasured_preparation_cpu_reserve_seconds": 120.0,
-  "stages": [],
-  "accounting_limitations": "measured portions include real remote success tests but exclude earlier timed-out process CPU, some preparation and process imports; reserve is not a measurement"
+  "stages": [
+    {
+      "stage": "evaluation",
+      "state": "FINISHED",
+      "exit_code": 0,
+      "timed_out": false,
+      "gpu_uuid": "GPU-7b1fc21b-f1b8-5b4e-5188-a1a4a117ffae",
+      "wall_seconds": 110.06336856097914,
+      "measured_cpu_seconds": 124.57765,
+      "cpu_limitations": "polling may miss children already reaped; preparation includes unmeasured reserve"
+    },
+    {
+      "stage": "cpu_result_audit",
+      "state": "FINISHED",
+      "gpu_seconds": 0,
+      "measured_cpu_seconds": 2.404935305,
+      "wall_seconds": 2.4050022868905216,
+      "cpu_limitations": "python process CPU only; imports and other archival operations incompletely measured"
+    }
+  ],
+  "accounting_limitations": "measured portions include real remote success tests but exclude earlier timed-out process CPU, some preparation and process imports; reserve is not a measurement; CPU result audit includes process_time after imports, other delivery operations unmeasured"
 }

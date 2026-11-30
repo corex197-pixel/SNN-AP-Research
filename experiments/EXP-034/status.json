@@ -1,12 +1,8 @@
 {
-  "execution_status": "IMPLEMENTED_NOT_RUN",
-  "phase": "A_PREPARATION_COMPLETED_PENDING_INDEPENDENT_REVIEW_AND_HUMAN_AUTHORIZATION",
-  "candidate_admission": "PENDING_INDEPENDENT_REVIEW",
-  "formal_evaluation_started": false,
-  "validation_loader_constructed": false,
-  "original_strict_training_protocol_validity": "NOT_ESTABLISHED",
+  "execution_status": "COMPLETED",
   "evidence_scope": "EXPLORATORY_WITH_DISCLOSED_TRAINING_ACCESS_DEVIATION",
-  "H-030": "UNTESTED",
-  "H-031": "UNTESTED",
-  "H-032": "UNTESTED"
+  "original_strict_training_protocol_validity": "NOT_ESTABLISHED",
+  "phase": "evaluate",
+  "stage_id": "EXP-034-EVAL-001",
+  "code_sha": "5938789bd820bc813481fbd270bfa04147cb923f"
 }

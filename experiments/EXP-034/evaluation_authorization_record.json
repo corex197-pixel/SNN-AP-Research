@@ -1,0 +1,10 @@
+{
+  "source": "interactive terminal human confirmation",
+  "scope": "EXP-034 exploratory fixed 4500-sample evaluation; no training, no official test",
+  "review_commit": "5938789bd820bc813481fbd270bfa04147cb923f",
+  "source_manifest_sha256": "b2b5d8915461e8069e2ae16e5e92d0ce5d1558398abaa7f86bdf7baaaeffd045",
+  "config_sha256": "8d4a791796ddf81b04eda43166e35b3c01d6c973d88159c29c5f808a4e876b58",
+  "candidate_lock_sha256": "4b2d81e8f41368a95f49a1552f9770fcc6c043ae6f3e13818100fd59d3576702",
+  "gpu_uuid": "GPU-7b1fc21b-f1b8-5b4e-5188-a1a4a117ffae",
+  "deviation_acknowledged": true
+}

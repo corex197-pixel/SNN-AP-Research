@@ -106,3 +106,8 @@ EXP-033 delivery audit: preserve actual five-group training and candidate lock; 
 EXP-033 data isolation deviation: the shared loader preloads held-out validation records while training and endpoint consume train-only indices. Preserve evidence and defer protocol-validity assessment to the researcher; no validation evaluation or automatic further experiment.
 
 DEC-032 EVALUATE WITH DISCLOSED DEVIATION: preserve EXP-033 models, original 11-check candidate lock and physical-access deviation; permit fixed exploratory evaluation only after new entry negative tests, lock, independent review and explicit human start. No retraining or official test.
+
+
+## ROUND-032 阶段 B 交付
+
+DEC-032 阶段 A 独立审核通过由用户报告，固定身份见 EXP-034/independent_review_record.json；阶段 B 仅作为已披露训练访问偏差的探索性证据，保留全部负面结果，等待理论研究员决策。

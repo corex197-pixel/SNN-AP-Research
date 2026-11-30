@@ -1,0 +1,8 @@
+{
+  "loader_created_after_gate": true,
+  "split_sha256": "69dccfe992236766aea575a0a66495802ca889ca329d61f51e8de3c1ab7f3165",
+  "validation_ids_sha256": "ec9aa14c29932fab4aa6ad3bc14fe15824800c93375616c8486c281e9c033629",
+  "samples": 4500,
+  "official_test_read": false,
+  "evidence_scope": "EXPLORATORY_WITH_DISCLOSED_TRAINING_ACCESS_DEVIATION"
+}

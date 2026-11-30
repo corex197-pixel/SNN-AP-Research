@@ -95,3 +95,8 @@ Fixed five groups five epochs followed by endpoint admission only, no validation
 
 ## ROUND-032 EXP-034
 Prespecified seven fixed models and 4500 validation IDs; exploratory only with disclosed training data-access deviation. Phase A prepares a new 12-check candidate evaluation lock; phase B requires independent review and separate human authorization. See ROUND-032-TASK.md.
+
+
+## ROUND-032 阶段 B 交付
+
+ROUND-032 / EXP-034 阶段 B 已由用户交互授权执行一次；固定七组及配对统计完成，后续不自动增加训练或评价。

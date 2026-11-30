@@ -1,0 +1,9 @@
+{
+  "accuracy_delta": 0.0,
+  "CE_delta": 0.0,
+  "FR_delta": 0.0,
+  "SOP_delta": 0.0,
+  "prediction_disagreement_count": 0,
+  "mechanism_attribution_status": "PENDING_REVIEW_IF_ANY_K0_F0_DISCREPANCY",
+  "scope": "same parent/config and single-seed historical rerun; not independent training-seed evidence"
+}

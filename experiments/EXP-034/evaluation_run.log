@@ -1,0 +1,12 @@
+Exploratory evaluation with disclosed training data access deviation; no training and no official test.
+Type exactly: APPROVE EXP-034 5938789bd820bc813481fbd270bfa04147cb923f b2b5d8915461e8069e2ae16e5e92d0ce5d1558398abaa7f86bdf7baaaeffd045 8d4a791796ddf81b04eda43166e35b3c01d6c973d88159c29c5f808a4e876b58 4b2d81e8f41368a95f49a1552f9770fcc6c043ae6f3e13818100fd59d3576702
+/home/heiyuming/.local/lib/python3.11/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+EVALUATED B0 0.9422222222222222 0.1727328626844618
+EVALUATED P0 0.9251111111111111 0.27720849974950157
+EVALUATED K0 0.9328888888888889 0.23999141862657336
+EVALUATED K1 0.9293333333333333 0.21327200995551215
+EVALUATED K2 0.9293333333333333 0.21174920092688668
+EVALUATED K3 0.9293333333333333 0.2123076461421119
+EVALUATED M6 0.928 0.21093538102838727
+EVALUATION_COMPLETED

@@ -165,3 +165,8 @@ ROUND-031 EXP-033: actual K0/K1/K2/K3/M6 each completed 5 epochs (875 updates an
 EXP-033 data-isolation audit: TrainFileOnly loads all 50,000 CIFAR training-file records into memory, including 4,500 held-out validation records, though training and D_grad indices are disjoint from validation and no validation evaluation was performed. Strict no-access is not met; scientific validity requires independent review. See ../experiments/EXP-033/data_isolation_delivery_audit.json.
 
 ROUND-032 DEC-032: user acknowledges and accepts EXP-033 historical physical validation-data preloading deviation for a limited exploratory fixed-model evaluation; original strict protocol validity remains NOT_ESTABLISHED. EXP-034 stage A prepared; original 11 endpoint checks and new actual-entry negative fixtures reviewed, pending independent review and separate human evaluation-start authorization. No validation images or labels read in phase A; H-030/H-031/H-032 UNTESTED.
+
+
+## ROUND-032 阶段 B 交付
+
+EXP-034 阶段 B 七组固定模型完成探索性评价，原训练物理数据访问偏差保留，原严格协议 NOT_ESTABLISHED。H-030/H-031/H-032 数值门槛均未达到，科学状态仍 UNTESTED，待理论研究员独立判断。
