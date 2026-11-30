@@ -1,5 +1,5 @@
 {
-  "code_commit": "d052b26e0db82417a664ff49467336a25b57b832",
+  "code_commit": "bdda96aea03a7060a836dbe1e3541f550af72679",
   "sources": [
     {
       "path": "experiments/EXP-016/compatibility_patch.diff",
@@ -273,8 +273,8 @@
     },
     {
       "path": "experiments/ROUND-032/evaluation.py",
-      "sha256": "77da281b7996d93752a8704cbecc6020d396cac45f0a292fe6ee01293b74a4b3",
-      "git_blob": "0a168b2c4b836656dfef13d176c5396e191b9506",
+      "sha256": "d3df5728d996e475cdeb5101b9d5a5f42b466915b9be11ee77edd0067ac8db55",
+      "git_blob": "ab6b2895c7c2a15918db93acac33056c59219ad3",
       "tracked": true
     },
     {
@@ -305,5 +305,5 @@
   ],
   "validation_data_identity": "stored separately, copied from previously fixed EXP-033 manifest and checked only after human authorization",
   "scope": "fixed source plus scientific configuration dependencies",
-  "change_since_initial_tests": "actual assertion coverage, negative subcases, and admission evidence binding; prior CPU test evidence retained"
+  "change_since_initial_tests": "strengthened inherited evidence, negative subcases, evidence binding, and derived admission status; earlier tests and provisional lock retained"
 }
