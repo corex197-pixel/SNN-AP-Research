@@ -1,0 +1,34 @@
+{
+  "code_commit": "0c672e11b2de9d541e0e95e2da91f8a67f01c40f",
+  "independent_contract_commit": "74d0c10",
+  "sources": [
+    {
+      "path": "experiments/ROUND-036/confinement.py",
+      "sha256": "4f1c941232e69901a40f431466fcb55fd5eaa003dd4e82c73246f8c9f936d547"
+    },
+    {
+      "path": "experiments/ROUND-036/cpu_synthetic.py",
+      "sha256": "5ab188382ef5c9836799eb80733c3fa555477bff0c84075e29954f84b0e96050"
+    },
+    {
+      "path": "experiments/ROUND-036/eval_engine.py",
+      "sha256": "703ba55b119f2734c2bea3987975f2db031a26d2616d4c36b89d6f69e0d942ca"
+    },
+    {
+      "path": "experiments/ROUND-036/sampling.py",
+      "sha256": "8b037d23d18dac9cb802964d627b486bc410fb5c79d1fbe71d67c160cc2cb3e0"
+    },
+    {
+      "path": "experiments/ROUND-036/statistics.py",
+      "sha256": "1cb6001ac77ac66439556cf038f9fcbd2da69129b922bfa018e624e1f9c62f44"
+    },
+    {
+      "path": "experiments/ROUND-036/train_engine.py",
+      "sha256": "baf030d34805caebea10909ee6cb1a098f89166245b1f23220621b0ad4c61754"
+    },
+    {
+      "path": "experiments/ROUND-036/worker_probe.py",
+      "sha256": "1d996e55e4ec58d0c4b66735bf3bdafdb9c7dbc26c12086e5e29b122e259e0be"
+    }
+  ]
+}

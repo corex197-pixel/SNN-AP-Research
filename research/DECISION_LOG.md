@@ -126,3 +126,8 @@ ROUND-034 提议 DEC-034 REASSESS + IMPLEMENT STRONG BASELINE，状态 PROPOSED 
 ## ROUND-035 阶段 A
 
 DEC-034 先前批准由本轮用户提供的任务文本报告，旧 PROPOSED / NOT_APPROVED 记录保留；本轮用户明确批准 DEC-035 IMPLEMENT STRONG BASELINE，仅阶段 A 独立数据准备、CPU A1 和工程测试（数据 CPU≤600 s，其他 CPU≤1800 s，新数据≤1 GiB）。不授权 GPU、前向、反向、更新、训练及性能评价。正式阶段真实隔离及入口未完成，BLOCKED。
+
+
+## ROUND-036 工程集成
+
+DEC-036 REPAIR + INTEGRATE 经用户明确批准，追加 CPU 上限 1800 秒，不重建数据、不授权 GPU、模型前向/反向/优化器更新、正式训练或验证性能评价。阶段 A 集成尚未完成；保留全部失败和 BLOCKED。

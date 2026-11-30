@@ -1,0 +1,14 @@
+{
+  "run_id": "EXP-035-INTEGRATION-001",
+  "execution_status": "PARTIAL",
+  "overall_EXP035": "BLOCKED",
+  "actual_train_entry_integration": "NOT_IMPLEMENTED",
+  "actual_eval_entry_integration": "NOT_IMPLEMENTED",
+  "training_engine": "DRAFT_STATIC_ONLY",
+  "evaluation_engine": "DRAFT_STATIC_ONLY",
+  "gpu_admission": "PENDING",
+  "data_worker_landlock_probe": "PASSED_LIMITED_SCOPE",
+  "formal_training": "NOT_AUTHORIZED",
+  "formal_evaluation": "NOT_AUTHORIZED",
+  "hypotheses": "UNTESTED"
+}

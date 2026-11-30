@@ -185,3 +185,8 @@ ROUND-034 阶段 A 静态审查完成；DEC-034 为拟议、尚未由科研负�
 ## ROUND-035 阶段 A
 
 DEC-034 历史批准由本轮用户所交任务报告；此前仓库 NOT_APPROVED 记录作为当时状态保留，本轮真实用户明确批准 DEC-035。EXP-035 阶段 A 已进行独立数据准备、A1 CPU 构建及 Landlock 子进程探针，真实训练入口级强制隔离和训练/评价实现仍缺失，正式运行准备 BLOCKED；H-033/H-034/H-035 UNTESTED。无 GPU/模型前向/训练。
+
+
+## ROUND-036 工程集成
+
+ROUND-036 EXP-035-INTEGRATION-001 为 PARTIAL；固定模型与训练文件身份通过，Landlock 四个真实 DataLoader worker 拒绝受保护文件的独立探针通过，完整四阶段入口、真实训练进程隔离集成及 GPU 对象预检仍缺失。EXP-035 保持 BLOCKED；DEC-036 经用户批准仅 CPU 工程测试。H-033/034/035 UNTESTED。

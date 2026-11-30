@@ -1,0 +1,11 @@
+{
+  "previous_round_ledger": "experiments/EXP-035/resource_ledger.json",
+  "additional_cpu_limit_seconds": 1800,
+  "measured_success_worker_self_cpu": 0.3286920000000002,
+  "measured_success_worker_reaped_child_cpu": 1.527193,
+  "measured_identity_cpu": 1.1340523089999999,
+  "measured_synthetic_cpu_after_import": 0.032867866000000134,
+  "limitations": "measured parts only; worker failure, imports, py_compile, Git and other command CPU not accounted; first failed worker was killed; no precise cumulative total",
+  "gpu_seconds": 0,
+  "new_data_storage_bytes": 0
+}

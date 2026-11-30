@@ -1,0 +1,37 @@
+{
+  "U0": {
+    "path": "/home/hym/keyan1/experiments/EXP-018/runs/EXP-018-CONTINUE-001/U0/epoch-300.pth",
+    "expected": "be8d16ba6580ee069fae964686c6989fd737fcbdb369da238c12e68deb6a013f",
+    "actual": "be8d16ba6580ee069fae964686c6989fd737fcbdb369da238c12e68deb6a013f",
+    "match": true
+  },
+  "U2": {
+    "path": "/home/hym/keyan1/experiments/EXP-018/runs/EXP-018-CONTINUE-001/U2/epoch-300.pth",
+    "expected": "19b1312cbaae49ad95a7d001270c4357d7ea23b2584d19698b0084b3da4b094f",
+    "actual": "19b1312cbaae49ad95a7d001270c4357d7ea23b2584d19698b0084b3da4b094f",
+    "match": true
+  },
+  "B1": {
+    "path": "/home/hym/keyan1/experiments/EXP-026/models/50-R1.pth",
+    "expected": "21ad97345e5e738417dd4d0d43439e4cf437c8d171fc4a7acdeec5f827200c3c",
+    "actual": "21ad97345e5e738417dd4d0d43439e4cf437c8d171fc4a7acdeec5f827200c3c",
+    "match": true
+  },
+  "A1": {
+    "path": "/home/hym/keyan1/experiments/EXP-035/models/A1.pth",
+    "expected": "5105f95524fa50e5a58b1d0b6ffbf64306ecda688ab4fed5a2a063e4642d8f92",
+    "actual": "5105f95524fa50e5a58b1d0b6ffbf64306ecda688ab4fed5a2a063e4642d8f92",
+    "match": true
+  },
+  "train": {
+    "path": "/home/hym/keyan1/experiments/EXP-035/data/train.npz",
+    "expected": "adc25cc0aa6e14ade6e1900573f96fa8e28da0cf8d9475f3f17234b0290be69d",
+    "actual": "adc25cc0aa6e14ade6e1900573f96fa8e28da0cf8d9475f3f17234b0290be69d",
+    "match": true
+  },
+  "protected_data_hashes_inherited_no_file_read": {
+    "validation": "a66be8c1c9c0b52154fa9be71bed249df4e1bac4c37d03ab5fc5fd1d2e6cb545",
+    "diagnostic": "27bee7c3e87c7e0a4401552b6bc2e60bda502b9b7924b61a0f4903e13ac0e8fe"
+  },
+  "cpu_seconds": 1.1340523089999999
+}

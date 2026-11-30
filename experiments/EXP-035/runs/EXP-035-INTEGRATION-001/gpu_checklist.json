@@ -1,0 +1,13 @@
+{
+  "status": "PENDING_NOT_AUTHORIZED",
+  "checks": [
+    "actual isolated training process and CUDA/CuPy runtime path access",
+    "A1/B1 gated-vs-compact object forwards and retained spikes",
+    "A2/B2/B3 optimizer scopes and frozen/persistent state",
+    "AMP overflow, thresholds and manual sparse-update audit",
+    "real disk restore then next update exactness",
+    "tail, reset, strict FP32, timing and SOP correctness",
+    "remote locked train and endpoint identities with interactive human authorization"
+  ],
+  "note": "requires integration completion and separate resource authorization; preflight is not permission for formal training or evaluation"
+}

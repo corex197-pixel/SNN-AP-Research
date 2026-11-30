@@ -1,0 +1,20 @@
+{
+  "synthetic_only": true,
+  "sampling": {
+    "pass": true,
+    "train_batches": 175,
+    "used": 44800,
+    "dropped": 200,
+    "sampler_seed": 12451,
+    "worker_seed": 99912451,
+    "sample_ids_not_real": true
+  },
+  "paired_bootstrap": {
+    "pass": true,
+    "pairs": 9,
+    "negative_mismatched_label_rejected": true,
+    "seed": 20261128,
+    "replicates": 2000
+  },
+  "cpu_seconds_after_imports": 0.032867866000000134
+}

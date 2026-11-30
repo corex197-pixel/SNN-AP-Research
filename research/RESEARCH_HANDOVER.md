@@ -17,3 +17,8 @@ ROUND-034 阶段 A 已完成静态正面证据及可行性审查；DEC-034 仅�
 ## ROUND-035 阶段 A
 
 ROUND-035：EXP-035 三个隔离数据文件与 CPU A1 已生成，文件身份见 experiments/EXP-035；独立 Landlock 子进程试验可限制读取，但真实训练进程和工作线程尚未受验证，训练/评价入口目前仅拒绝占位，正式运行准备 BLOCKED。五组历史状态不变，新 H-033/034/035 UNTESTED；后续需完成真实入口/权限设计、独立审核和新授权。
+
+
+## ROUND-036 工程集成
+
+ROUND-036：独立受限 DataLoader 探针 4 worker 均拒绝 8 个受保护文件；采样和合成配对统计通过。真实四阶段入口、GPU CuPy 白名单、远程/人工授权锁、资源监督仍未集成；训练/评价计算仅草稿，EXP-035 保持 BLOCKED。见 runs/EXP-035-INTEGRATION-001/REPORT.md。

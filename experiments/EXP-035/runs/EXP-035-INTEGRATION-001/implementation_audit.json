@@ -1,0 +1,23 @@
+{
+  "implemented_and_cpu_tested": [
+    "Landlock read policy in standalone fresh worker probe",
+    "four actual PyTorch DataLoader workers and training augmentation",
+    "parent and train dataset identities",
+    "synthetic paired bootstrap and fixed sampler"
+  ],
+  "draft_static_only": [
+    "train_engine.py",
+    "eval_engine.py"
+  ],
+  "not_implemented": [
+    "integrated four-stage execution entry and model loading",
+    "real train entry Landlock and GPU CuPy runtime whitelist",
+    "remote identity and interactive authorization binding",
+    "actual endpoint admission and persistent cumulative resource supervisor",
+    "complete train/evaluation entry negative and synthetic positive tests",
+    "atomic recovery and inference artifact delivery",
+    "strict validation ID and model-state protections end-to-end"
+  ],
+  "guard": "ROUND-035/entry.py remains unconditional denial; no synthetic positive claimed",
+  "GPU_object_checks": "PENDING"
+}
