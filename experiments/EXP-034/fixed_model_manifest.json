@@ -1,0 +1,47 @@
+{
+  "B0": {
+    "path": "/home/hym/keyan1/experiments/EXP-026/models/B0.pth",
+    "sha256": "cd6e151efe68ee77ef57ce474d0e83737321f271d4bace1ef8809013a66ae60d",
+    "bytes": 146922146
+  },
+  "P0": {
+    "path": "/home/hym/keyan1/experiments/EXP-026/models/75-R1.pth",
+    "sha256": "95073e1c9b3731a792fc72d596b3fa1c96b86989b328241b00bb663020c80958",
+    "bytes": 45641018
+  },
+  "K0": {
+    "path": "/home/hym/keyan1/experiments/EXP-033/models/K0/epoch-005-inference.pth",
+    "sha256": "89cc4e189ed38dcb6feaa97c1a9a4425550a8d6d05385203b54ba12fe900c656",
+    "bytes": 45644042,
+    "recovery_path": "/home/hym/keyan1/experiments/EXP-033/models/K0/epoch-005-recovery.pth",
+    "recovery_sha256": "744d45adf291cc534c7bc312544b17d2b3003357529c9e2cb4c0d7694e4b1fc1"
+  },
+  "K1": {
+    "path": "/home/hym/keyan1/experiments/EXP-033/models/K1/epoch-005-inference.pth",
+    "sha256": "3efb2688ac015abd0ee6e493bc027e57bc06a5e8ca2a5d2c679b63c3ef466843",
+    "bytes": 45644042,
+    "recovery_path": "/home/hym/keyan1/experiments/EXP-033/models/K1/epoch-005-recovery.pth",
+    "recovery_sha256": "ace7324448298264a8fa23c26ff98de33b358be03a25501595c59f5cf99ff17d"
+  },
+  "K2": {
+    "path": "/home/hym/keyan1/experiments/EXP-033/models/K2/epoch-005-inference.pth",
+    "sha256": "c52501f518634458a886dda4047fd76a1666666b2d310f704ca72075ea298138",
+    "bytes": 45644042,
+    "recovery_path": "/home/hym/keyan1/experiments/EXP-033/models/K2/epoch-005-recovery.pth",
+    "recovery_sha256": "fcf75fe0a6c086fa38b4fa60b3b0af3d5137befef5c2f31a2dea92f019ef0416"
+  },
+  "K3": {
+    "path": "/home/hym/keyan1/experiments/EXP-033/models/K3/epoch-005-inference.pth",
+    "sha256": "8afafab95aecc2f90627c05a542d88a3b4e83a40602aa40acfd533d2ac30edf5",
+    "bytes": 45644042,
+    "recovery_path": "/home/hym/keyan1/experiments/EXP-033/models/K3/epoch-005-recovery.pth",
+    "recovery_sha256": "705520b81f412c18d4e6e89621f3e7ead944a1ca64138bb2855c55fa875b909e"
+  },
+  "M6": {
+    "path": "/home/hym/keyan1/experiments/EXP-033/models/M6/epoch-005-inference.pth",
+    "sha256": "91544d648eb0f7242a3e7db889d52c7d789749c34cc99d0ef94552415fbe5261",
+    "bytes": 45644042,
+    "recovery_path": "/home/hym/keyan1/experiments/EXP-033/models/M6/epoch-005-recovery.pth",
+    "recovery_sha256": "dd48bd891ecfcd5475de60c847af68ef098e41cfd4cca71451f1debbf9133bee"
+  }
+}

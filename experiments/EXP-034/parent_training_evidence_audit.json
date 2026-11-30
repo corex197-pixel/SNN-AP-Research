@@ -1,0 +1,33 @@
+{
+  "status": "PASSED",
+  "parent_remote_commit": "9346e6573807ab690dbdd7e39003af11b23a1610",
+  "parent_github_files_sha256": {
+    "TASK.md": "217fc18648dbc8cf2498a83751414d12c4edb194cba04c3b89bdffd69573f76e",
+    "REPORT.md": "fb0bb0e97fdb0126a61984cb0e5326e18a53c27fc00748a21c1849c08541cf7f",
+    "config.json": "5e7b5def11c71e40f43fa070d7a2a3a9c47921fe90862156092cac9978d158fb",
+    "epoch_metrics.csv": "575846479fbaf5b6eae9bce3876709c8c86d38e7d0616070c62180ecfa1df7e9",
+    "training_sample_audit.csv": "080ae81bd1071b603751af39f1759d06b4ad76a2ad4a84d03e2f305755893c09",
+    "checkpoint_manifest.json": "d89b6e1ba0a98f5751907c355fc0394ebb0314bba0f5db7f7753b6ec76779d77",
+    "candidate_evaluation_admission_lock.json": "d6a765d91f47d780fa8357c538fc169adff8bbbf3faf40414b16d8b6589da821",
+    "endpoint_tests.json": "be12585f5554fd4a923c2f652f786ef5ec448ee15d72a7a8d6ee8b174d85e0af",
+    "delivery_integrity_audit.json": "6985e6dc6678f1f4baea4770f3af0e6ad76388d2801715f06b262495d78be9ec",
+    "data_isolation_delivery_audit.json": "63ec358f882d09c7d6b32a60b068d2138aa02b0ec33e22e222fe21dbc21a9f0f",
+    "endpoint_protocol_coverage_audit.json": "0523392c8073f418f17fda055d92ecd8e208e5a7086206e2ecfc16eee11bb720",
+    "source_identity_manifest.json": "24d71af2c1d2dc3679ea4f3bce77446d608bb030ba802267adbe2e4c56e1fe30"
+  },
+  "inherited_endpoint_checks": 11,
+  "old_candidate_lock_unchanged": true,
+  "scientific_and_configuration_sources_verified": 44,
+  "training_batch_data_files_not_opened": [
+    "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_1",
+    "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_2",
+    "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_3",
+    "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_4",
+    "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_5"
+  ],
+  "model_and_recovery_file_hashes_verified": 12,
+  "validation_images_labels_read": false,
+  "historical_deviation_preserved": true,
+  "stageA_cpu_seconds": 1.536309,
+  "stageA_wall_seconds": 6.688351670047268
+}
