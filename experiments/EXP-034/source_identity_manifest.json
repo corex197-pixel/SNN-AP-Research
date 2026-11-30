@@ -1,5 +1,5 @@
 {
-  "code_commit": "3e5d1414365e8e5d0c1c0c2a69b0e2e19588064a",
+  "code_commit": "d052b26e0db82417a664ff49467336a25b57b832",
   "sources": [
     {
       "path": "experiments/EXP-016/compatibility_patch.diff",
@@ -267,8 +267,8 @@
     },
     {
       "path": "experiments/ROUND-032/entry.py",
-      "sha256": "05ccd18e2221e3f52316c2074a7c1914c1a805d1522d55c7dffb7428f1cf11ae",
-      "git_blob": "2e939206b4640a02b74e6cd1ab2db99bc9ef3760",
+      "sha256": "e9f2c063e9fbef1804d0df8125ed382165d85b77f025ea615eed79d6f01bdd06",
+      "git_blob": "d336d86cc1d9ea71dcb7d274bee916b3dea92c71",
       "tracked": true
     },
     {
@@ -285,8 +285,8 @@
     },
     {
       "path": "experiments/ROUND-032/negative_tests.py",
-      "sha256": "61ea5563a775ad555d447627b5861d8bcafd29497c1c8b658586cc65eac7bf2f",
-      "git_blob": "43e399abf4fe98b11fbbc3db71bce51e232cddf9",
+      "sha256": "b549e3e7007d3d9bfc4389bebb98cb651f3f4cc83afeab1d20ee011e54f27040",
+      "git_blob": "74092e6c850365bdaee0189b046fa138683de247",
       "tracked": true
     },
     {
@@ -305,5 +305,5 @@
   ],
   "validation_data_identity": "stored separately, copied from previously fixed EXP-033 manifest and checked only after human authorization",
   "scope": "fixed source plus scientific configuration dependencies",
-  "change_since_initial_tests": "stronger inherited-evidence checks and expanded negative subcases; initial test evidence retained"
+  "change_since_initial_tests": "actual assertion coverage, negative subcases, and admission evidence binding; prior CPU test evidence retained"
 }
