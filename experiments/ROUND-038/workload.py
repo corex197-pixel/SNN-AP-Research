@@ -73,9 +73,17 @@ def run(dataset,run_id,guard,emit):
   assert seen==dataset.ids[:512].tolist() and maxdiff<=1e-5 and mismatches==0
   emit('structure_'+child,{'samples':len(seen),'ids_sha256':hashlib.sha256(json.dumps(seen,separators=(',',':')).encode()).hexdigest(),'max_abs_logits_error':maxdiff,'spike_mismatch':mismatches});del p,m;torch.cuda.empty_cache()
  emit('A1_B1_gated_forward_and_retained_spikes',{'groups':['A1','B1'],'samples_each':512})
- guard();m,_=load('A1');m=m.cuda().eval();x,y,ids=next(iter(DataLoader(Subset(det,range(3)),batch_size=3,num_workers=0)));x=x.cuda();z,_=forward(m,x);z2,_=forward(m,x[:2]);z1,_=forward(m,x[2:]);tail=float((z-torch.cat((z2,z1))).abs().max()/max(1.,float(z.abs().max())));assert tail<=1e-5;mon=SOPMonitor(m);functional.reset_net(m)
- with torch.no_grad():output=m(x)
- sop={n:sum(float(t.item()) for t in mon[n]) for n in mon.monitored_layers};mon.remove_hooks();functional.reset_net(m);assert all(np.isfinite(v) and v>=0 for v in sop.values());emit('fp32_reset_tail_and_sop',{'batch_sizes':[3,2,1],'tail_normalized_error':tail,'layers':sop,'finite':bool(torch.isfinite(output).all())});del m;torch.cuda.empty_cache()
+ guard();m,_=load('A1');m=m.cuda().eval();x,y,ids=next(iter(DataLoader(Subset(det,range(3)),batch_size=3,num_workers=0)));x=x.cuda();z,_=forward(m,x);z2,_=forward(m,x[:2]);z1,_=forward(m,x[2:]);tail=float((z-torch.cat((z2,z1))).abs().max()/max(1.,float(z.abs().max())));assert tail<=1e-5
+ def sop_batch(t):
+  mon=SOPMonitor(m);functional.reset_net(m)
+  try:
+   with torch.no_grad():out=m(t)
+   result={n:sum(float(v.item()) for v in mon[n]) for n in mon.monitored_layers}
+  finally:mon.remove_hooks();functional.reset_net(m)
+  assert bool(torch.isfinite(out).all());return result
+ sop=sop_batch(x);two=sop_batch(x[:2]);one=sop_batch(x[2:]);assert sop and set(sop)==set(two)==set(one) and all(np.isfinite(v) and v>=0 for v in sop.values()) and sum(sop.values())>0
+ sop_errors={k:abs(sop[k]-two[k]-one[k])/max(1.,abs(sop[k])) for k in sop};assert max(sop_errors.values())<=1e-5
+ emit('fp32_reset_tail_and_sop',{'batch_sizes':[3,2,1],'tail_normalized_error':tail,'layers':sop,'sop_batch_additivity_error':sop_errors,'finite':True});del m;torch.cuda.empty_cache()
  # All model updates occur only on independent in-memory copies, using a real training-only batch.
  loader=DataLoader(Subset(dataset,range(256)),batch_size=256,num_workers=4,shuffle=False,drop_last=False);x,y,ids=next(iter(loader));assert ids.tolist()==dataset.ids[:256].tolist();x=x.cuda();y=y.cuda();manual={'count':0};oldc=SparseConv2d.penalize;oldb=SparseBN.penalize
  def forbidden(*a,**k):manual['count']+=1;raise RuntimeError('manual sparse penalty forbidden')

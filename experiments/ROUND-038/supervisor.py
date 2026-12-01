@@ -41,7 +41,9 @@ class Real:
   if by['isolation'].get('protected_ancestor_rejected') is not True:raise PermissionError('protected ancestor test absent')
   w=by['worker_denials'];workers=w.get('workers',{});main=w.get('main_denials',[])
   if len(workers)!=4 or len({v.get('pid') for v in workers.values()})!=4 or len(main)!=8 or any(d.get('errno')!=13 for d in main):raise PermissionError('main/worker isolation evidence missing')
-  if any(len(v.get('denials',[]))!=8 or any(d.get('errno')!=13 for d in v['denials']) or not v.get('ids') or v.get('shape')!=[3,32,32] for v in workers.values()):raise PermissionError('invalid worker evidence')
+  expected_paths={str(ROOT/'experiments/EXP-035/data/validation.npz'),str(ROOT/'experiments/EXP-035/data/diagnostic.npz')}|{str(Path('/home/hym/dataset/cifar10/cifar-10-batches-py')/('data_batch_'+str(i))) for i in range(1,6)}|{str(Path('/home/hym/dataset/cifar10/cifar-10-batches-py/test_batch'))}
+  if {d.get('path') for d in main}!=expected_paths:raise PermissionError('protected main path coverage incomplete')
+  if any(len(v.get('denials',[]))!=8 or {d.get('path') for d in v['denials']}!=expected_paths or any(d.get('errno')!=13 for d in v['denials']) or not v.get('ids') or v.get('shape')!=[3,32,32] for v in workers.values()):raise PermissionError('invalid worker evidence')
   bd=by['gpu_boundary']
   if bd.get('synthetic_calls')!=1 or bd.get('real_model_calls')!=0 or bd.get('child_launches')!=1 or bd.get('authorization')!='SYNTHETIC_TEST_ONLY' or by['candidate_lock_absent'].get('exists') is not False:raise PermissionError('synthetic boundary invalid')
  def confirm(self,challenge):

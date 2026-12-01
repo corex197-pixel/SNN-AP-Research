@@ -1,0 +1,1 @@
+Static py_compile rejected an inline function definition after a semicolon in workload.py. No GPU or model call occurred. The declaration was moved onto its own indented line.
