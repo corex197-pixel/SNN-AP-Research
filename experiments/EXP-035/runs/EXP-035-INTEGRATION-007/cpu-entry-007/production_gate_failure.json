@@ -1,0 +1,7 @@
+{
+  "status": "EXPECTED_STOP_AFTER_DETECTED_BUG",
+  "error": "PermissionError: continuation CPU evidence incomplete or mismatched",
+  "cause": "mode name mismatch in supervisor versus v7 CPU evidence",
+  "resolved_in": "v8",
+  "gpu_calls": 0
+}

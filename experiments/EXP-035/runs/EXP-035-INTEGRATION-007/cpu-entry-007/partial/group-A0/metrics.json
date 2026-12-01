@@ -1,0 +1,11 @@
+{
+  "peak_allocated_bytes": 555,
+  "peak_reserved_bytes": 666,
+  "layer_FR": {
+    "synthetic": 0.5
+  },
+  "layer_sops": {
+    "synthetic": 7
+  },
+  "persistent_state_unchanged": true
+}

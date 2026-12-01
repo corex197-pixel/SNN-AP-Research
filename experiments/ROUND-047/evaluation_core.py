@@ -1,6 +1,6 @@
 from aggregate import aggregate
 """Evaluation calculation functions; actual stage integration and GPU validation remain pending."""
-import time,torch
+import time,torch,os,subprocess,datetime,re
 from torch.nn import functional as F
 from spikingjelly.activation_based import functional
 from models.submodules.layers import SparseNeuron,SparseConv2d
@@ -34,10 +34,24 @@ def evaluate_one(model,loader,guard,expected_ids):
  metrics=aggregate(rows,expected_ids,batch_sizes,layers,[64]*70+[20])
  return {**metrics,'FR_global':sum(spikes.values())/sum(states.values()),'layer_FR':{k:spikes[k]/states[k] for k in spikes},'layer_sops':{k:v/len(rows) for k,v in layers.items()},'parameter_count':sum(p.numel() for p in model.parameters()),'effective_nonzero':nz,'weight_total':total,'samples':rows}
 
+def gpu_snapshot():
+ uuid=os.environ.get('CUDA_VISIBLE_DEVICES','')
+ note='total device utilization includes this experiment; cannot attribute other workloads'
+ if not re.fullmatch(r'GPU-[0-9a-fA-F-]{36}',uuid):return {'status':'unavailable','reason':'single GPU UUID unavailable','interpretation':note}
+ try:
+  p=subprocess.run(['nvidia-smi','-i',uuid,'--query-gpu=uuid,utilization.gpu,memory.used,memory.free','--format=csv,noheader,nounits'],text=True,capture_output=True,timeout=10,check=True)
+  v=[x.strip() for x in p.stdout.strip().split(',')]
+  if len(v)!=4 or v[0].lower()!=uuid.lower():raise ValueError('unexpected GPU snapshot')
+  return {'status':'recorded','uuid':v[0],'utilization_percent':float(v[1]),'memory_used_mib':int(v[2]),'memory_free_mib':int(v[3]),'interpretation':note}
+ except (OSError,subprocess.SubprocessError,ValueError) as e:return {'status':'unavailable','reason':str(e),'interpretation':note}
+def utc_now():return datetime.datetime.now(datetime.timezone.utc).isoformat()
 def timing(model,first_batch,guard):
  model.eval();x=first_batch.cuda(non_blocking=True);measure=[]
  with torch.no_grad():
-  for i in range(35):
-   guard();functional.reset_net(model);torch.cuda.synchronize();start=time.monotonic();model(x);torch.cuda.synchronize();elapsed=time.monotonic()-start
-   if i>=5:measure.append(elapsed)
- functional.reset_net(model);return {'warmup':5,'repetitions':30,'seconds':measure,'scope':'forward only; reset and loading excluded; cuda synchronization included'}
+  for i in range(5):
+   guard();functional.reset_net(model);torch.cuda.synchronize();model(x);torch.cuda.synchronize()
+  before=gpu_snapshot();torch.cuda.synchronize();torch.cuda.reset_peak_memory_stats();start_utc=utc_now();stage_start=time.monotonic()
+  for i in range(30):
+   guard();functional.reset_net(model);torch.cuda.synchronize();start=time.monotonic();model(x);torch.cuda.synchronize();measure.append(time.monotonic()-start)
+  torch.cuda.synchronize();stage_elapsed=time.monotonic()-stage_start;end_utc=utc_now();allocated=torch.cuda.max_memory_allocated();reserved=torch.cuda.max_memory_reserved();after=gpu_snapshot()
+ functional.reset_net(model);return {'warmup':5,'repetitions':30,'seconds':measure,'scope':'forward only; reset and loading excluded; cuda synchronization included','timed_stage_start_utc':start_utc,'timed_stage_end_utc':end_utc,'timed_stage_wall_seconds':stage_elapsed,'timed_peak_allocated_bytes':allocated,'timed_peak_reserved_bytes':reserved,'device_load_start':before,'device_load_end':after}

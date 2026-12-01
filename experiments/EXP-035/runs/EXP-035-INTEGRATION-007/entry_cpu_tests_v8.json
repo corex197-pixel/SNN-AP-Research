@@ -1,0 +1,70 @@
+{
+  "mode": "ROUND047_FOLLOWUP_CPU_SYNTHETIC",
+  "tests": [
+    {
+      "name": "timing_boundaries",
+      "passed": true,
+      "actual": {
+        "warmups": 5,
+        "measured": 30,
+        "peak_reset_after_warmup": true,
+        "evaluation_peak_separate": true,
+        "timed_peaks_synthetic": [
+          111,
+          222
+        ],
+        "synthetic_only": true
+      }
+    },
+    {
+      "name": "partial_persistence",
+      "passed": true,
+      "actual": {
+        "completed_group_saved": true,
+        "sample_count": 4500,
+        "partial_gate_rejected": true,
+        "overwrite_rejected": true,
+        "synthetic_only": true
+      }
+    },
+    {
+      "name": "entry_rejections",
+      "passed": true,
+      "actual": {
+        "unreviewed_rejected": true,
+        "direct_worker_rejected": true,
+        "validation_loader_calls": 0,
+        "real_validation_access": 0
+      }
+    },
+    {
+      "name": "isolation_inheritance",
+      "passed": true,
+      "actual": {
+        "policy_and_worker_unchanged": true,
+        "inherited_real_landlock_worker_results": true,
+        "inherited_workers_each_stage": 4,
+        "inherited_denied_each": 8
+      }
+    }
+  ],
+  "passed": [
+    "timing_boundaries",
+    "partial_persistence",
+    "entry_rejections",
+    "isolation_inheritance"
+  ],
+  "gpu_calls": 0,
+  "real_model_forward": 0,
+  "real_validation_access": 0,
+  "fixed_identities": {
+    "source_sha256": "97908a6575ed1f30b91f81adcb1d513c96a124e70fcff0259ab6678a72f6b85d",
+    "contract_sha256": "7215195be3ea0267abef5890d6a1570bd24d4b4b6e3ccb29ad211fb5f38fa4c3",
+    "models_sha256": "b97d0050415160a42ad22e8240c73f0d43f7d03c409bb413258554f339c49871",
+    "previous_cpu_sha256": "6594474dec702fe2f9b8e15a9c5c447227ee5d6a228a8d01157685d2f27a8495"
+  },
+  "cpu_seconds_self": 0.014112999999999154,
+  "cpu_seconds_children": 20.051383000000005,
+  "wall_seconds": 3.940773180220276,
+  "limitations": "synthetic CPU tests only; no GPU instrumentation or actual validation; import and other commands partially unmeasured"
+}

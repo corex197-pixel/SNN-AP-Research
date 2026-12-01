@@ -1,0 +1,23 @@
+{
+  "cpu_budget_seconds": 1200,
+  "prior_recorded_seconds": 218.325527914,
+  "new_test_records": [
+    {
+      "version": "v7",
+      "self_seconds": 0.014242999999998673,
+      "children_seconds": 20.07548
+    },
+    {
+      "version": "v8",
+      "self_seconds": 0.014112999999999154,
+      "children_seconds": 20.051383000000005
+    }
+  ],
+  "known_recorded_cumulative_seconds": 258.480746914,
+  "limitations": "Only recorded audit and test CPU time; imports, interactive commands, Git and short/reaped descendants partially unmeasured. Exact remaining budget cannot be inferred.",
+  "gpu_seconds": 0,
+  "real_forward": 0,
+  "real_backward": 0,
+  "optimizer_updates": 0,
+  "validation_access": 0
+}

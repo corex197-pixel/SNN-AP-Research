@@ -2,7 +2,7 @@
 import os,sys,json,time,subprocess,resource,signal,threading,hashlib,re,shutil
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[2];sys.path.insert(0,str(ROOT/'experiments/ROUND-047'));from model_access import verify_files,sha,BASE,CONTRACT,MODELS
-BRANCH='research/round-047-endpoint-evaluation-preparation';SOURCE=BASE/'source_manifest_v6.json';CPU=BASE/'entry_cpu_tests_v6.json';TRAIN=ROOT/'experiments/EXP-035/runs/EXP-035-TRAIN-001';TRAIN_LEDGER=ROOT/'experiments/EXP-035/runs/EXP-035-INTEGRATION-006/training_live_ledger.json';ENDPOINT_REVIEW=BASE/'endpoint_review.json';SOURCE_REVIEW=BASE/'entry_review.json'
+BRANCH='research/round-047-endpoint-evaluation-preparation';SOURCE=BASE/'source_manifest_v8.json';CPU=BASE/'entry_cpu_tests_v8.json';PREVIOUS_CPU=BASE/'entry_cpu_tests_v6.json';PREVIOUS_SOURCE=BASE/'source_manifest_v6.json';TRAIN=ROOT/'experiments/EXP-035/runs/EXP-035-TRAIN-001';TRAIN_LEDGER=ROOT/'experiments/EXP-035/runs/EXP-035-INTEGRATION-006/training_live_ledger.json';ENDPOINT_REVIEW=BASE/'endpoint_review.json';SOURCE_REVIEW=BASE/'entry_review.json'
 def write(p,x):
  with Path(p).open('x') as f:json.dump(x,f,indent=2,allow_nan=False);f.flush();os.fsync(f.fileno())
 def output_path(stage,rid):
@@ -31,15 +31,17 @@ class Real:
  authorization='interactive exact challenge'
  def ledger(self,stage):return BASE/(stage+'_live_ledger.json')
  def verify_cpu(self):
-  d=json.loads(CPU.read_text());required={'missing_endpoint','endpoint_hash','missing_forward_evidence','incomplete_training','unreviewed_endpoint','source_config','missing_human','validation_identity','direct_worker','ledger_conflict','missing_check','synthetic_not_authorized','positive_endpoint','positive_evaluation','paired_statistics','precision_contract'}
+  d=json.loads(PREVIOUS_CPU.read_text());required={'missing_endpoint','endpoint_hash','missing_forward_evidence','incomplete_training','unreviewed_endpoint','source_config','missing_human','validation_identity','direct_worker','ledger_conflict','missing_check','synthetic_not_authorized','positive_endpoint','positive_evaluation','paired_statistics','precision_contract'}
   if d.get('mode')!='ROUND047_REAL_ENTRY_CPU_FIXTURE' or d.get('gpu_calls')!=0 or d.get('real_model_forward')!=0 or set(d.get('passed',[]))!=required or len(d.get('tests',[]))!=len(required) or any(x.get('passed') is not True for x in d['tests']):raise PermissionError('CPU entry evidence incomplete')
-  if d.get('fixed_identities')!={'source_sha256':sha(SOURCE),'contract_sha256':sha(CONTRACT),'models_sha256':sha(MODELS)}:raise PermissionError('CPU evidence bound to different source/contract/models')
+  if d.get('fixed_identities')!={'source_sha256':sha(PREVIOUS_SOURCE),'contract_sha256':sha(CONTRACT),'models_sha256':sha(MODELS)}:raise PermissionError('previous CPU evidence bound to different source/contract/models')
   by={x['name']:x['actual'] for x in d['tests']}
   for n in required-{'positive_endpoint','positive_evaluation','paired_statistics','precision_contract'}:
    if by[n].get('rejected') is not True or by[n].get('validation_loader_calls')!=0 or by[n].get('evaluation_calls')!=0:raise PermissionError('CPU negative evidence incomplete '+n)
   if not by['paired_statistics'].get('deterministic') or not by['paired_statistics'].get('unpaired_rejected') or not by['precision_contract'].get('static_checks_pass'):raise PermissionError('statistics/precision evidence incomplete')
   for n in ['positive_endpoint','positive_evaluation']:
    if by[n].get('workers')!=4 or by[n].get('denied_each')!=8 or by[n].get('real_model_calls')!=0 or by[n].get('real_validation_access')!=0 or by[n].get('candidate_lock_exists') is not False:raise PermissionError('CPU positive fixture evidence incomplete '+n)
+  fresh=json.loads(CPU.read_text());names={'timing_boundaries','partial_persistence','entry_rejections','isolation_inheritance'}
+  if fresh.get('mode')!='ROUND047_FOLLOWUP_CPU_SYNTHETIC' or fresh.get('gpu_calls')!=0 or fresh.get('real_model_forward')!=0 or fresh.get('real_validation_access')!=0 or set(fresh.get('passed',[]))!=names or len(fresh.get('tests',[]))!=len(names) or any(x.get('passed') is not True for x in fresh['tests']) or fresh.get('fixed_identities')!={'source_sha256':sha(SOURCE),'contract_sha256':sha(CONTRACT),'models_sha256':sha(MODELS),'previous_cpu_sha256':sha(PREVIOUS_CPU)}:raise PermissionError('continuation CPU evidence incomplete or mismatched')
  def remote(self,commit,paths):
   if not re.fullmatch('[0-9a-f]{40}',commit):raise PermissionError('review commit invalid')
   if subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()!=commit:raise PermissionError('local review commit mismatch')
@@ -54,7 +56,7 @@ class Real:
   if not SOURCE_REVIEW.exists():raise PermissionError('independent source review missing')
   sr=json.loads(SOURCE_REVIEW.read_text())
   if sr.get('status')!='INDEPENDENT_REVIEW_PASSED' or not sr.get('reviewer_statement') or not sr.get('review_date_utc') or sr.get('source_sha256')!=ids['source_sha256'] or sr.get('contract_sha256')!=ids['contract_sha256'] or sr.get('cpu_sha256')!=ids['cpu_sha256']:raise PermissionError('independent source review mismatch')
-  files=[SOURCE_REVIEW,SOURCE,CONTRACT,MODELS,CPU,BASE/'training_audit.json',BASE/'endpoint_state_audit.json',BASE/'training_raw_manifest.json']
+  files=[SOURCE_REVIEW,SOURCE,CONTRACT,MODELS,CPU,PREVIOUS_SOURCE,PREVIOUS_CPU,BASE/'training_audit.json',BASE/'endpoint_state_audit.json',BASE/'training_raw_manifest.json']
   if stage=='evaluate':
    ep=ROOT/'experiments/EXP-035/runs/EXP-035-ENDPOINT-001';lock=ep/'candidate_evaluation_admission_lock.json';result=ep/'worker_result.json';budget=ep/'budget_finished.json';ledger=self.ledger('endpoint')
    ids.update(check_endpoint_evidence(lock,result,budget,ledger,ENDPOINT_REVIEW,ids['contract_sha256']));files.extend([lock,result,budget,ledger,ENDPOINT_REVIEW,ep/'authorization.json'])
