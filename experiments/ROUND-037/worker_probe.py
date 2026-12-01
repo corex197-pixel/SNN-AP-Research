@@ -23,10 +23,10 @@ class Probe(Dataset):
   x,y,id=self.ds[i];return x,y,id,wi.id,os.getpid(),json.dumps(deny_tests())
 def worker_seed(id):
  seed=torch.initial_seed()%2**32;random.seed(seed);np.random.seed(seed)
-def main():
+def main(existing_policy=None):
  start=time.monotonic();cpu=resource.getrusage(resource.RUSAGE_SELF);children=resource.getrusage(resource.RUSAGE_CHILDREN)
  # This is a fresh interpreter launched with close_fds: no data or validation state preloaded.
- assert TRAIN.exists();policy=isolate_training();main_denials=deny_tests();ds=TrainDataset();dl=DataLoader(Probe(ds),batch_size=4,shuffle=False,num_workers=4,timeout=30,worker_init_fn=worker_seed,generator=torch.Generator().manual_seed(99912451));records={}
+ assert TRAIN.exists();policy=existing_policy if existing_policy is not None else isolate_training();main_denials=deny_tests();ds=TrainDataset();dl=DataLoader(Probe(ds),batch_size=4,shuffle=False,num_workers=4,timeout=30,worker_init_fn=worker_seed,generator=torch.Generator().manual_seed(99912451));records={}
  for x,y,ids,wids,pids,denials in dl:
   for j in range(len(ids)):
    wid=int(wids[j]);records.setdefault(wid,{'pid':int(pids[j]),'sample_ids':[],'denials':json.loads(denials[j]),'tensor_shape':list(x[j].shape),'label_tensor_scalar':True})['sample_ids'].append(int(ids[j]))
