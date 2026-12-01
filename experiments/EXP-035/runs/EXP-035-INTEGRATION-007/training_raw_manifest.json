@@ -1,0 +1,28 @@
+{
+  "files": {
+    "experiments/EXP-035/runs/EXP-035-TRAIN-001/training_authorization.json": {
+      "sha256": "25b7b16ea1aebf9d1e6eb70e9927946245f59c299c53fda8ada3653ea815a1ad",
+      "bytes": 838
+    },
+    "experiments/EXP-035/runs/EXP-035-TRAIN-001/training_manifest.json": {
+      "sha256": "498be642c58f6db623e1e94d6724306f0a62fec3d55f57a117748813db4a3dbc",
+      "bytes": 83694
+    },
+    "experiments/EXP-035/runs/EXP-035-TRAIN-001/training.log": {
+      "sha256": "5e1641e4b455c25a6a5e54bb5876fc70e3053f626bb104be6871c10dc4db8877",
+      "bytes": 281
+    },
+    "experiments/EXP-035/runs/EXP-035-TRAIN-001/worker_isolation.json": {
+      "sha256": "e11f3a9ba881ae76d87f4ca37ba103cfffbb273d986b056db3237b9730e76e64",
+      "bytes": 8537
+    },
+    "experiments/EXP-035/runs/EXP-035-TRAIN-001/budget_finished.json": {
+      "sha256": "e7ecf826f066d002b9ce7c56a380e2184e8146849deb67ff387c5b66879d9821",
+      "bytes": 279
+    },
+    "experiments/EXP-035/runs/EXP-035-INTEGRATION-006/training_live_ledger.json": {
+      "sha256": "c6d4640ac549b0b83265ed2184ca270b86881f1a5aff05cf3d7c239d2ac5d8ea",
+      "bytes": 335
+    }
+  }
+}

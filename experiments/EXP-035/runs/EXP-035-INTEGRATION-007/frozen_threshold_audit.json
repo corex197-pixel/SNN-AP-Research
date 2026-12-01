@@ -1,0 +1,133 @@
+{
+  "A2": [
+    {
+      "epoch": 1,
+      "changed_threshold": [],
+      "changed_frozen": [],
+      "BN_running_mean_changed": []
+    },
+    {
+      "epoch": 2,
+      "changed_threshold": [],
+      "changed_frozen": [],
+      "BN_running_mean_changed": []
+    },
+    {
+      "epoch": 3,
+      "changed_threshold": [],
+      "changed_frozen": [],
+      "BN_running_mean_changed": []
+    },
+    {
+      "epoch": 4,
+      "changed_threshold": [],
+      "changed_frozen": [],
+      "BN_running_mean_changed": []
+    },
+    {
+      "epoch": 5,
+      "changed_threshold": [],
+      "changed_frozen": [],
+      "BN_running_mean_changed": []
+    }
+  ],
+  "B2": [
+    {
+      "epoch": 1,
+      "changed_threshold": [],
+      "changed_frozen": [],
+      "BN_running_mean_changed": []
+    },
+    {
+      "epoch": 2,
+      "changed_threshold": [],
+      "changed_frozen": [],
+      "BN_running_mean_changed": []
+    },
+    {
+      "epoch": 3,
+      "changed_threshold": [],
+      "changed_frozen": [],
+      "BN_running_mean_changed": []
+    },
+    {
+      "epoch": 4,
+      "changed_threshold": [],
+      "changed_frozen": [],
+      "BN_running_mean_changed": []
+    },
+    {
+      "epoch": 5,
+      "changed_threshold": [],
+      "changed_frozen": [],
+      "BN_running_mean_changed": []
+    }
+  ],
+  "B3": [
+    {
+      "epoch": 1,
+      "changed_threshold": [],
+      "changed_frozen": [],
+      "BN_running_mean_changed": [
+        "static_conv.norm.running_mean",
+        "conv1.norm.running_mean",
+        "bn2.running_mean",
+        "conv3.norm.running_mean",
+        "conv4.norm.running_mean",
+        "bn5.running_mean"
+      ]
+    },
+    {
+      "epoch": 2,
+      "changed_threshold": [],
+      "changed_frozen": [],
+      "BN_running_mean_changed": [
+        "static_conv.norm.running_mean",
+        "conv1.norm.running_mean",
+        "bn2.running_mean",
+        "conv3.norm.running_mean",
+        "conv4.norm.running_mean",
+        "bn5.running_mean"
+      ]
+    },
+    {
+      "epoch": 3,
+      "changed_threshold": [],
+      "changed_frozen": [],
+      "BN_running_mean_changed": [
+        "static_conv.norm.running_mean",
+        "conv1.norm.running_mean",
+        "bn2.running_mean",
+        "conv3.norm.running_mean",
+        "conv4.norm.running_mean",
+        "bn5.running_mean"
+      ]
+    },
+    {
+      "epoch": 4,
+      "changed_threshold": [],
+      "changed_frozen": [],
+      "BN_running_mean_changed": [
+        "static_conv.norm.running_mean",
+        "conv1.norm.running_mean",
+        "bn2.running_mean",
+        "conv3.norm.running_mean",
+        "conv4.norm.running_mean",
+        "bn5.running_mean"
+      ]
+    },
+    {
+      "epoch": 5,
+      "changed_threshold": [],
+      "changed_frozen": [],
+      "BN_running_mean_changed": [
+        "static_conv.norm.running_mean",
+        "conv1.norm.running_mean",
+        "bn2.running_mean",
+        "conv3.norm.running_mean",
+        "conv4.norm.running_mean",
+        "bn5.running_mean"
+      ]
+    }
+  ]
+}

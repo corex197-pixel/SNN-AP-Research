@@ -1,0 +1,167 @@
+{
+  "files": [
+    {
+      "group": "A2",
+      "kind": "recovery",
+      "epoch": 1,
+      "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/A2/epoch-001-recovery.pth",
+      "bytes": 79832254,
+      "sha256": "8439d1638cf99e63221414541d3a5f82b9000ba75b27ebc724f739a96bd6705f",
+      "status": "MATCH"
+    },
+    {
+      "group": "A2",
+      "kind": "recovery",
+      "epoch": 2,
+      "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/A2/epoch-002-recovery.pth",
+      "bytes": 79833022,
+      "sha256": "304a54c2128b5945cf74ad96523615d4f655e3f15e35071954fa7501389283f5",
+      "status": "MATCH"
+    },
+    {
+      "group": "A2",
+      "kind": "recovery",
+      "epoch": 3,
+      "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/A2/epoch-003-recovery.pth",
+      "bytes": 79833790,
+      "sha256": "b231686a48dac45c99525cb4481cb17ceb1dfdab2cee9d7b37453465338b1d1f",
+      "status": "MATCH"
+    },
+    {
+      "group": "A2",
+      "kind": "recovery",
+      "epoch": 4,
+      "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/A2/epoch-004-recovery.pth",
+      "bytes": 79834558,
+      "sha256": "26f1db55932b552f2481aa33daa2d22f668c347ce2f9886d00d239a3ef7bcafb",
+      "status": "MATCH"
+    },
+    {
+      "group": "A2",
+      "kind": "recovery",
+      "epoch": 5,
+      "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/A2/epoch-005-recovery.pth",
+      "bytes": 79835326,
+      "sha256": "617094220bd0a86c454b0602524039f796140a73de650df733065480d85e23ab",
+      "status": "MATCH"
+    },
+    {
+      "group": "A2",
+      "kind": "inference",
+      "epoch": 5,
+      "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/A2/epoch-005-inference.pth",
+      "bytes": 79403530,
+      "sha256": "fa9df3492d4057af3087481a53010df2aeef9b24fe7671cf88ca1035522b546a",
+      "status": "MATCH"
+    },
+    {
+      "group": "B2",
+      "kind": "recovery",
+      "epoch": 1,
+      "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/B2/epoch-001-recovery.pth",
+      "bytes": 79832254,
+      "sha256": "64b9cfbb806e4d06eaae06ec371f5d02a5fd550d6b37bb1464bce2158b137f60",
+      "status": "MATCH"
+    },
+    {
+      "group": "B2",
+      "kind": "recovery",
+      "epoch": 2,
+      "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/B2/epoch-002-recovery.pth",
+      "bytes": 79833022,
+      "sha256": "d52cb1da4aacff0717acdd35099b623eff43118de3a8a8530c2ca5d47414253d",
+      "status": "MATCH"
+    },
+    {
+      "group": "B2",
+      "kind": "recovery",
+      "epoch": 3,
+      "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/B2/epoch-003-recovery.pth",
+      "bytes": 79833790,
+      "sha256": "c45a081134fcb31551a93fc8d7c46b2bc492149a04e94bde819828e000228bc0",
+      "status": "MATCH"
+    },
+    {
+      "group": "B2",
+      "kind": "recovery",
+      "epoch": 4,
+      "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/B2/epoch-004-recovery.pth",
+      "bytes": 79834558,
+      "sha256": "3cbc9517a8d188d39e26d0a1a54ce92759bf106904a87563e5c6df71399ab9b3",
+      "status": "MATCH"
+    },
+    {
+      "group": "B2",
+      "kind": "recovery",
+      "epoch": 5,
+      "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/B2/epoch-005-recovery.pth",
+      "bytes": 79835326,
+      "sha256": "954d2c2bf2e45a4fd1b427c6f967177194bd2489d6591c3ef12c9d025fbd4485",
+      "status": "MATCH"
+    },
+    {
+      "group": "B2",
+      "kind": "inference",
+      "epoch": 5,
+      "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/B2/epoch-005-inference.pth",
+      "bytes": 79403530,
+      "sha256": "f2786fe5c54dda5f8deeb32fdd2e93c93ab2e96621421ef3d107e80c9b62782a",
+      "status": "MATCH"
+    },
+    {
+      "group": "B3",
+      "kind": "recovery",
+      "epoch": 1,
+      "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/B3/epoch-001-recovery.pth",
+      "bytes": 158787522,
+      "sha256": "f77b5e3257c46afd0da0dae37dd8868c56f31f6a0c9711da0fc50d28605b19a3",
+      "status": "MATCH"
+    },
+    {
+      "group": "B3",
+      "kind": "recovery",
+      "epoch": 2,
+      "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/B3/epoch-002-recovery.pth",
+      "bytes": 158788290,
+      "sha256": "d780eaa664894302cdeb81a96dee2a385aa40a0e5112ae08d6dddf0359393f9c",
+      "status": "MATCH"
+    },
+    {
+      "group": "B3",
+      "kind": "recovery",
+      "epoch": 3,
+      "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/B3/epoch-003-recovery.pth",
+      "bytes": 158789122,
+      "sha256": "1f77d79b025ec6f5e38b4029923b1b969706509eda8cc53ef2fd6db19c7e9818",
+      "status": "MATCH"
+    },
+    {
+      "group": "B3",
+      "kind": "recovery",
+      "epoch": 4,
+      "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/B3/epoch-004-recovery.pth",
+      "bytes": 158789954,
+      "sha256": "c827b31435ae3672e397b9e10d3c4ff8170f7ee4977ce2519d04dd7b65726a61",
+      "status": "MATCH"
+    },
+    {
+      "group": "B3",
+      "kind": "recovery",
+      "epoch": 5,
+      "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/B3/epoch-005-recovery.pth",
+      "bytes": 158790722,
+      "sha256": "b917b715278010bbee2049e51e117c7e511df0cfec863b1b42503adac8ebd096",
+      "status": "MATCH"
+    },
+    {
+      "group": "B3",
+      "kind": "inference",
+      "epoch": 5,
+      "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/B3/epoch-005-inference.pth",
+      "bytes": 79403530,
+      "sha256": "4972a6870da8f6ea3b59d2e1ec3cf94d1a8ca50a13eedecbd83eecd62b94428d",
+      "status": "MATCH"
+    }
+  ],
+  "no_weight_files_committed": true
+}

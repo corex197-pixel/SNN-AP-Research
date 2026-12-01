@@ -1,0 +1,15 @@
+{
+  "authorization": "interactive exact challenge",
+  "scope": "EXP-035 A2 B2 B3 formal training only",
+  "review_commit": "3eddece8aad5f4674b9f4c17e31ea6c57256be1b",
+  "config_sha256": "6a5d2ff909cb09a789d2c1a384fc4fb4356f4f59502e634d482fd2faf00c3d00",
+  "source_sha256": "ad838763ef575f364861d6d7d3a65a57432aa5f8bf56eff33287d140b57e0649",
+  "candidate_sha256": "9170eb99829aeed0f43aad9d1563144c3cb104d426cc051d4ea14e324ff5e522",
+  "review_sha256": "b707e0af82ee69b4aef6a44c6d170999e66b584a665e227bd54f5ec02e6da6f1",
+  "cpu_evidence_sha256": "09c2b7b44722d7a84a115fd0fbc45847308467059f631f10af8002a23efa3de1",
+  "gpu_uuid": "GPU-1118b368-bc7d-543a-1b80-f79a13730e24",
+  "gpu_cap": 1800,
+  "cpu_cap": 5400,
+  "disk_free_bytes": 30424535629824,
+  "control_token_sha256": "ef204914bc76bd6a6afcd13ab88c9c1f28213bdc545f14b50d6afcdde6de23d0"
+}

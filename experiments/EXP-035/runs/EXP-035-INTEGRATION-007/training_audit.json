@@ -1,0 +1,37 @@
+{
+  "execution_status": "TRAINING_COMPLETED",
+  "errors": [],
+  "candidate_models": {
+    "A2": "fa9df3492d4057af3087481a53010df2aeef9b24fe7671cf88ca1035522b546a",
+    "B2": "f2786fe5c54dda5f8deeb32fdd2e93c93ab2e96621421ef3d107e80c9b62782a",
+    "B3": "4972a6870da8f6ea3b59d2e1ec3cf94d1a8ca50a13eedecbd83eecd62b94428d"
+  },
+  "checksums_verified": 18,
+  "budget": {
+    "exit_code": 0,
+    "timeout": null,
+    "gpu_wall_seconds": 300.9523675069213,
+    "measured_cpu_seconds": 766.0628690000001,
+    "scope": "process wall includes GPU availability check and supervision; CPU polling can miss short/reaped grandchildren",
+    "formal_evaluation": false
+  },
+  "fixed_model_sha_before_after": {
+    "A0": "be8d16ba6580ee069fae964686c6989fd737fcbdb369da238c12e68deb6a013f",
+    "B0": "19b1312cbaae49ad95a7d001270c4357d7ea23b2584d19698b0084b3da4b094f",
+    "A1": "5105f95524fa50e5a58b1d0b6ffbf64306ecda688ab4fed5a2a063e4642d8f92",
+    "B1": "21ad97345e5e738417dd4d0d43439e4cf437c8d171fc4a7acdeec5f827200c3c"
+  },
+  "runtime": {
+    "cpu_threads": 2,
+    "cudnn_allow_tf32": false,
+    "matmul_allow_tf32": false,
+    "cudnn_benchmark": false,
+    "training_amp_enabled": true,
+    "autocast_active_at_setup": false,
+    "training_precision": "FP32 parameters with CUDA autocast"
+  },
+  "isolation_workers": 4,
+  "cpu_seconds_after_import": 7.000262356,
+  "no_gpu_or_forward": true,
+  "limitations": "training order hashes not actual per-sample list; no pre/post runtime tracing beyond saved records"
+}

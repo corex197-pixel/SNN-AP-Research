@@ -1,0 +1,2 @@
+comparison,value,threshold,scope
+R_time_B2_B3,0.5320242741146449,0.3,single seed sequential; complete group training time

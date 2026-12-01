@@ -1,0 +1,105 @@
+{
+  "groups": [
+    {
+      "group": "A2",
+      "train_seconds": 73.12296321894974,
+      "data_wait_seconds": 1.2700544320978224,
+      "training_compute_seconds": 68.19094469677657,
+      "checkpoint_write_seconds": 2.6666268510743976,
+      "other_in_group_seconds": 0.9953372390009463,
+      "allocated_peak": 2773376000,
+      "reserved_peak": 4963958784,
+      "group_start": {
+        "utc": "2026-12-01T13:28:01.309596+00:00",
+        "device_load": {
+          "status": "recorded",
+          "uuid": "GPU-1118b368-bc7d-543a-1b80-f79a13730e24",
+          "utilization_percent": 2.0,
+          "memory_used_mib": 488,
+          "memory_free_mib": 23723,
+          "interpretation": "total device utilization; includes this experiment and cannot attribute other workloads"
+        }
+      },
+      "group_end": {
+        "utc": "2026-12-01T13:29:14.614575+00:00",
+        "device_load": {
+          "status": "recorded",
+          "uuid": "GPU-1118b368-bc7d-543a-1b80-f79a13730e24",
+          "utilization_percent": 0.0,
+          "memory_used_mib": 5212,
+          "memory_free_mib": 18999,
+          "interpretation": "total device utilization; includes this experiment and cannot attribute other workloads"
+        }
+      },
+      "timing_scope": "same synchronized boundary all groups; data wait, computation, checkpoint and other separately recorded; includes synchronization overhead"
+    },
+    {
+      "group": "B2",
+      "train_seconds": 68.74469429673627,
+      "data_wait_seconds": 1.2590658557601273,
+      "training_compute_seconds": 63.980367618612945,
+      "checkpoint_write_seconds": 2.483646903652698,
+      "other_in_group_seconds": 1.0216139187105,
+      "allocated_peak": 2773376000,
+      "reserved_peak": 4427087872,
+      "group_start": {
+        "utc": "2026-12-01T13:29:16.278693+00:00",
+        "device_load": {
+          "status": "recorded",
+          "uuid": "GPU-1118b368-bc7d-543a-1b80-f79a13730e24",
+          "utilization_percent": 0.0,
+          "memory_used_mib": 564,
+          "memory_free_mib": 23647,
+          "interpretation": "total device utilization; includes this experiment and cannot attribute other workloads"
+        }
+      },
+      "group_end": {
+        "utc": "2026-12-01T13:30:25.207035+00:00",
+        "device_load": {
+          "status": "recorded",
+          "uuid": "GPU-1118b368-bc7d-543a-1b80-f79a13730e24",
+          "utilization_percent": 0.0,
+          "memory_used_mib": 4700,
+          "memory_free_mib": 19511,
+          "interpretation": "total device utilization; includes this experiment and cannot attribute other workloads"
+        }
+      },
+      "timing_scope": "same synchronized boundary all groups; data wait, computation, checkpoint and other separately recorded; includes synchronization overhead"
+    },
+    {
+      "group": "B3",
+      "train_seconds": 146.89799169963226,
+      "data_wait_seconds": 1.312103321775794,
+      "training_compute_seconds": 139.87666137935594,
+      "checkpoint_write_seconds": 5.115799278020859,
+      "other_in_group_seconds": 0.5934277204796672,
+      "allocated_peak": 12029085696,
+      "reserved_peak": 13520338944,
+      "group_start": {
+        "utc": "2026-12-01T13:30:26.740669+00:00",
+        "device_load": {
+          "status": "recorded",
+          "uuid": "GPU-1118b368-bc7d-543a-1b80-f79a13730e24",
+          "utilization_percent": 0.0,
+          "memory_used_mib": 564,
+          "memory_free_mib": 23647,
+          "interpretation": "total device utilization; includes this experiment and cannot attribute other workloads"
+        }
+      },
+      "group_end": {
+        "utc": "2026-12-01T13:32:53.822884+00:00",
+        "device_load": {
+          "status": "recorded",
+          "uuid": "GPU-1118b368-bc7d-543a-1b80-f79a13730e24",
+          "utilization_percent": 0.0,
+          "memory_used_mib": 13374,
+          "memory_free_mib": 10837,
+          "interpretation": "total device utilization; includes this experiment and cannot attribute other workloads"
+        }
+      },
+      "timing_scope": "same synchronized boundary all groups; data wait, computation, checkpoint and other separately recorded; includes synchronization overhead"
+    }
+  ],
+  "R_time": 0.5320242741146449,
+  "limitations": "sequential groups; one seed; GPU total utilization includes this experiment; do not attribute to other users"
+}

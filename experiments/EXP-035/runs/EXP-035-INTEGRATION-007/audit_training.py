@@ -1,0 +1,49 @@
+"""CPU-only read-only audit of EXP-035 actual artifacts; no model forward."""
+import os,sys,json,csv,hashlib,time,resource,math,gc
+from pathlib import Path
+import torch
+R=Path(__file__).resolve().parents[4];P=R/'experiments/EXP-035/runs/EXP-035-TRAIN-001';O=Path(__file__).parent;start=time.process_time();errors=[]
+torch.set_num_threads(2)
+def sha(p):
+ h=hashlib.sha256()
+ with Path(p).open('rb') as f:
+  for b in iter(lambda:f.read(8*1024*1024),b''):h.update(b)
+ return h.hexdigest()
+def read(p):return json.loads(Path(p).read_text())
+def must(v,n):
+ if not v:errors.append(n)
+def dump(name,x):
+ with (O/name).open('x') as f:json.dump(x,f,indent=2,ensure_ascii=False,allow_nan=False)
+manifest=read(P/'training_manifest.json');auth=read(P/'training_authorization.json');budget=read(P/'budget_finished.json');ledger=read(R/'experiments/EXP-035/runs/EXP-035-INTEGRATION-006/training_live_ledger.json');iso=read(P/'worker_isolation.json');review=R/'experiments/EXP-035/runs/EXP-035-INTEGRATION-006/independent_training_review.json';cfg=R/'experiments/EXP-035/config.json';src=R/'experiments/EXP-035/runs/EXP-035-INTEGRATION-006/training_source_manifest_v9.json';cpu=R/'experiments/EXP-035/runs/EXP-035-INTEGRATION-006/training_entry_cpu_tests_v9.json'
+for k,p in [('source_sha256',src),('config_sha256',cfg),('review_sha256',review),('cpu_evidence_sha256',cpu)]:must(sha(p)==auth[k],'authorization identity '+k)
+must(auth['review_commit']=='3eddece8aad5f4674b9f4c17e31ea6c57256be1b' and auth['authorization']=='interactive exact challenge' and auth['gpu_uuid']=='GPU-1118b368-bc7d-543a-1b80-f79a13730e24' and auth['scope']=='EXP-035 A2 B2 B3 formal training only','authorization')
+must(budget['exit_code']==0 and budget['timeout'] is None and budget['formal_evaluation'] is False and budget['gpu_wall_seconds']<=auth['gpu_cap'] and budget['measured_cpu_seconds']<=auth['cpu_cap'],'budget');must(ledger['state']=='FINISHED' and ledger['run_id']=='EXP-035-TRAIN-001' and all(ledger[k]==budget[k] for k in ['exit_code','timeout','gpu_wall_seconds','measured_cpu_seconds']),'supervisor ledger')
+must(manifest['manual_calls']==0 and manifest['parent_sha_before']==manifest['parent_sha_after'],'manual/parent')
+files={g:Path(manifest['groups'][g]['parent']['path']) for g in ['A2','B2','B3']};parents={}
+for g,p in files.items():
+ digest=sha(p);must(digest==manifest['groups'][g]['parent']['sha256'],'parent sha '+g)
+ if str(p) not in parents:parents[str(p)]=torch.load(p,map_location='cpu',weights_only=False)['state_dict']
+for k,name in [('A0','experiments/EXP-018/runs/EXP-018-CONTINUE-001/U0/epoch-300.pth'),('B0','experiments/EXP-018/runs/EXP-018-CONTINUE-001/U2/epoch-300.pth'),('A1','experiments/EXP-035/models/A1.pth'),('B1','experiments/EXP-026/models/50-R1.pth')]:must(sha(R/name)==manifest['parent_sha_before'][k],'fixed file '+k)
+must(len(iso['main_denials'])==8 and all(x['errno']==13 for x in iso['main_denials']) and len(iso['workers'])==4 and all(len(w['denials'])==8 and all(x['errno']==13 for x in w['denials']) for w in iso['workers'].values()),'isolation')
+rt=iso['runtime_configuration'];must(rt['cpu_threads']==2 and rt['cudnn_allow_tf32'] is False and rt['matmul_allow_tf32'] is False and rt['cudnn_benchmark'] is False and rt['training_amp_enabled'] is True,'runtime')
+records=[];epochs=[];frozen={};cost=[];sample={};group_models={};cols=['group','epoch','lr','CE','accuracy','samples','batches','success_cumulative','AMP_skips_cumulative','order_sha256','sampler_seed','worker_seed','thresholds_unchanged','non_target_frozen']
+for g in ['A2','B2','B3']:
+ v=manifest['groups'][g];m=v['result'];parent=parents[str(files[g])];es=m['epochs'];must(len(es)==5 and [x['epoch'] for x in es]==list(range(1,6)) and len(v['recovery'])==5,'five epochs '+g);must(v['parent']['group']==('A1' if g=='A2' else 'B1') and v['parent']['parameters']==19839844,'parent '+g);must(m['allowed_parameters']==(['fc2.bias','fc2.weight'] if g!='B3' else sorted(m['allowed_parameters'])),'optimizer scope '+g)
+ sample[g]=[];pergroup=[]
+ for e in es:
+  must(e['samples']==44800 and e['batches']==175 and e['success_cumulative']==175*e['epoch'] and e['AMP_skips_cumulative']==0 and len(e['dropped_ids'])==200 and e['thresholds_unchanged'] is True,'epoch '+g+str(e['epoch']));sample[g].append({'epoch':e['epoch'],'order_sha256':e['order_sha256'],'dropped_ids':e['dropped_ids'],'sampler_seed':e['sampler_seed'],'worker_seed':e['worker_seed']});epochs.append({k:e[k] for k in cols})
+ for j,rec in enumerate(v['recovery'],1):
+  path=Path(rec['path']);digest=sha(path);must(path.exists() and digest==rec['sha256'],'checkpoint hash '+g+str(j));x=torch.load(path,map_location='cpu',weights_only=False);needed=['model','optimizer','scheduler','scaler','rng_python','rng_numpy','rng_torch','rng_cuda','summaries'];must(all(k in x for k in needed) and x['group']==g and x['epoch']==j and x['parent_sha256']==v['parent']['sha256'] and x['config_sha256']==auth['config_sha256'] and x['code_sha']==auth['review_commit'],'checkpoint contents '+g+str(j));must(len(x['summaries'])==j and x['summaries']==es[:j] and x['scheduler']['last_epoch']==j and len(x['rng_cuda'])==1 and len(x['scaler'])>0,'recovery state '+g+str(j))
+  state=x['model'];must(set(state)==set(parent),'state keys '+g+str(j));threshold=[k for k in parent if k.endswith('.threshold')];changed_threshold=[k for k in threshold if not torch.equal(state[k],parent[k])];changed_frozen=[k for k in parent if k not in ('fc2.weight','fc2.bias') and not torch.equal(state[k],parent[k])] if g!='B3' else [];bn_changed=[k for k in parent if k.endswith('running_mean') and not torch.equal(state[k],parent[k])] if g=='B3' else [];must(not changed_threshold and not changed_frozen,'frozen/threshold '+g+str(j));pergroup.append({'epoch':j,'changed_threshold':changed_threshold,'changed_frozen':changed_frozen,'BN_running_mean_changed':bn_changed});records.append({'group':g,'kind':'recovery','epoch':j,'path':str(path),'bytes':path.stat().st_size,'sha256':digest,'status':'MATCH'});del x,state;gc.collect()
+ inf=Path(v['inference']['path']);ih=sha(inf);must(ih==v['inference']['sha256'],'inference hash '+g);x=torch.load(inf,map_location='cpu',weights_only=False);last=torch.load(v['recovery'][-1]['path'],map_location='cpu',weights_only=False);must(x['group']==g and x['epoch']==5 and x['parent_sha256']==v['parent']['sha256'] and x['config_sha256']==auth['config_sha256'] and x['code_sha']==auth['review_commit'],'inference identity '+g);must(set(x['model'])==set(last['model']) and all(torch.equal(x['model'][k],last['model'][k]) for k in x['model']),'inference tensor equality '+g);must(tuple(x['model']['fc1.weight'].shape)==(1024,16384,1,1) and tuple(x['model']['fc2.weight'].shape)==(100,1024,1,1),'compact dimensions '+g);must(g!='B3' or any(y['BN_running_mean_changed'] for y in pergroup),'B3 BN adapts');records.append({'group':g,'kind':'inference','epoch':5,'path':str(inf),'bytes':inf.stat().st_size,'sha256':ih,'status':'MATCH'});group_models[g]=ih;frozen[g]=pergroup;del x,last;gc.collect()
+ cost.append({'group':g,'train_seconds':m['train_seconds'],**m['timing'],'allocated_peak':m['allocated_peak'],'reserved_peak':m['reserved_peak'],'group_start':v['group_start'],'group_end':v['group_end'],'timing_scope':m['timing_scope']})
+for j in range(5):must(sample['A2'][j]==sample['B2'][j]==sample['B3'][j],'same sampling '+str(j+1))
+raw={str(f.relative_to(R)):{'sha256':sha(f),'bytes':f.stat().st_size} for f in P.iterdir() if f.is_file()};lpath=R/'experiments/EXP-035/runs/EXP-035-INTEGRATION-006/training_live_ledger.json';raw[str(lpath.relative_to(R))]={'sha256':sha(lpath),'bytes':lpath.stat().st_size}
+with (O/'epoch_metrics.csv').open('x',newline='') as f:w=csv.DictWriter(f,fieldnames=cols,lineterminator='\n');w.writeheader();w.writerows(epochs)
+with (O/'training_timing_breakdown.csv').open('x',newline='') as f:
+ keys=['group','train_seconds','data_wait_seconds','training_compute_seconds','checkpoint_write_seconds','other_in_group_seconds','allocated_peak','reserved_peak'];w=csv.DictWriter(f,fieldnames=keys,lineterminator='\n',extrasaction='ignore');w.writeheader();w.writerows(cost)
+with (O/'training_cost_summary.csv').open('x',newline='') as f:
+ w=csv.writer(f,lineterminator='\n');w.writerow(['comparison','value','threshold','scope']);w.writerow(['R_time_B2_B3',1-cost[1]['train_seconds']/cost[2]['train_seconds'],0.30,'single seed sequential; complete group training time'])
+dump('training_sample_order_audit.json',{'groups':sample,'identical_per_epoch':all(sample['A2'][j]==sample['B2'][j]==sample['B3'][j] for j in range(5)),'limitation':'observed order hash and dropped IDs saved; full seen IDs and worker RNG draws not persisted; not reconstructed'})
+dump('checkpoint_manifest.json',{'files':records,'no_weight_files_committed':True});dump('frozen_threshold_audit.json',frozen);dump('training_raw_manifest.json',{'files':raw});dump('training_costs.json',{'groups':cost,'R_time':1-cost[1]['train_seconds']/cost[2]['train_seconds'],'limitations':'sequential groups; one seed; GPU total utilization includes this experiment; do not attribute to other users'})
+result={'execution_status':'TRAINING_COMPLETED' if not errors else 'TRAINING_AUDIT_FAILED','errors':errors,'candidate_models':group_models,'checksums_verified':len(records),'budget':budget,'fixed_model_sha_before_after':manifest['parent_sha_before'],'runtime':rt,'isolation_workers':len(iso['workers']),'cpu_seconds_after_import':time.process_time()-start,'no_gpu_or_forward':True,'limitations':'training order hashes not actual per-sample list; no pre/post runtime tracing beyond saved records'};dump('training_audit.json',result);print(json.dumps({'errors':errors,'count':len(records),'models':group_models,'cpu_seconds':result['cpu_seconds_after_import'],'R_time':1-cost[1]['train_seconds']/cost[2]['train_seconds']}));raise SystemExit(bool(errors))

@@ -1,0 +1,102 @@
+{
+  "errors": [],
+  "groups": [
+    {
+      "group": "A2",
+      "checks": {
+        "state_keys_exact": true,
+        "all_tensors_exact": true,
+        "parameter_scope_matches_preflight": true,
+        "optimizer_parameter_count": true,
+        "sgd_momentum": true,
+        "scheduler_tmax_5": true,
+        "scheduler_epoch_5": true,
+        "scaler_nonempty": true,
+        "all_rng_fields": true,
+        "five_summaries": true,
+        "epoch_5": true,
+        "parent_match": true
+      },
+      "tensor_count": 68,
+      "different_names": [],
+      "missing_names": [],
+      "optimizer_state_entries": 2,
+      "parameter_scope": [
+        "fc2.bias",
+        "fc2.weight"
+      ]
+    },
+    {
+      "group": "B2",
+      "checks": {
+        "state_keys_exact": true,
+        "all_tensors_exact": true,
+        "parameter_scope_matches_preflight": true,
+        "optimizer_parameter_count": true,
+        "sgd_momentum": true,
+        "scheduler_tmax_5": true,
+        "scheduler_epoch_5": true,
+        "scaler_nonempty": true,
+        "all_rng_fields": true,
+        "five_summaries": true,
+        "epoch_5": true,
+        "parent_match": true
+      },
+      "tensor_count": 68,
+      "different_names": [],
+      "missing_names": [],
+      "optimizer_state_entries": 2,
+      "parameter_scope": [
+        "fc2.bias",
+        "fc2.weight"
+      ]
+    },
+    {
+      "group": "B3",
+      "checks": {
+        "state_keys_exact": true,
+        "all_tensors_exact": true,
+        "parameter_scope_matches_preflight": true,
+        "optimizer_parameter_count": true,
+        "sgd_momentum": true,
+        "scheduler_tmax_5": true,
+        "scheduler_epoch_5": true,
+        "scaler_nonempty": true,
+        "all_rng_fields": true,
+        "five_summaries": true,
+        "epoch_5": true,
+        "parent_match": true
+      },
+      "tensor_count": 68,
+      "different_names": [],
+      "missing_names": [],
+      "optimizer_state_entries": 22,
+      "parameter_scope": [
+        "bn2.bias",
+        "bn2.weight",
+        "bn5.bias",
+        "bn5.weight",
+        "conv1.conv.weight",
+        "conv1.norm.bias",
+        "conv1.norm.weight",
+        "conv2.weight",
+        "conv3.conv.weight",
+        "conv3.norm.bias",
+        "conv3.norm.weight",
+        "conv4.conv.weight",
+        "conv4.norm.bias",
+        "conv4.norm.weight",
+        "conv5.weight",
+        "fc1.bias",
+        "fc1.weight",
+        "fc2.bias",
+        "fc2.weight",
+        "static_conv.conv.weight",
+        "static_conv.norm.bias",
+        "static_conv.norm.weight"
+      ]
+    }
+  ],
+  "cpu_seconds": 0.7115122989999998,
+  "no_model_forward": true
+}

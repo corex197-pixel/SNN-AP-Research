@@ -1,0 +1,52 @@
+{
+  "A0": {
+    "path": "/home/hym/keyan1/experiments/EXP-018/runs/EXP-018-CONTINUE-001/U0/epoch-300.pth",
+    "sha256": "be8d16ba6580ee069fae964686c6989fd737fcbdb369da238c12e68deb6a013f",
+    "params": 36720484
+  },
+  "A1": {
+    "path": "/home/hym/keyan1/experiments/EXP-035/models/A1.pth",
+    "sha256": "5105f95524fa50e5a58b1d0b6ffbf64306ecda688ab4fed5a2a063e4642d8f92",
+    "params": 19839844
+  },
+  "A2": {
+    "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/A2/epoch-005-inference.pth",
+    "sha256": "fa9df3492d4057af3087481a53010df2aeef9b24fe7671cf88ca1035522b546a",
+    "recovery": {
+      "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/A2/epoch-005-recovery.pth",
+      "sha256": "617094220bd0a86c454b0602524039f796140a73de650df733065480d85e23ab"
+    },
+    "parent": "A1",
+    "params": 19839844
+  },
+  "B0": {
+    "path": "/home/hym/keyan1/experiments/EXP-018/runs/EXP-018-CONTINUE-001/U2/epoch-300.pth",
+    "sha256": "19b1312cbaae49ad95a7d001270c4357d7ea23b2584d19698b0084b3da4b094f",
+    "params": 36720484
+  },
+  "B1": {
+    "path": "/home/hym/keyan1/experiments/EXP-026/models/50-R1.pth",
+    "sha256": "21ad97345e5e738417dd4d0d43439e4cf437c8d171fc4a7acdeec5f827200c3c",
+    "params": 19839844
+  },
+  "B2": {
+    "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/B2/epoch-005-inference.pth",
+    "sha256": "f2786fe5c54dda5f8deeb32fdd2e93c93ab2e96621421ef3d107e80c9b62782a",
+    "recovery": {
+      "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/B2/epoch-005-recovery.pth",
+      "sha256": "954d2c2bf2e45a4fd1b427c6f967177194bd2489d6591c3ef12c9d025fbd4485"
+    },
+    "parent": "B1",
+    "params": 19839844
+  },
+  "B3": {
+    "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/B3/epoch-005-inference.pth",
+    "sha256": "4972a6870da8f6ea3b59d2e1ec3cf94d1a8ca50a13eedecbd83eecd62b94428d",
+    "recovery": {
+      "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/B3/epoch-005-recovery.pth",
+      "sha256": "b917b715278010bbee2049e51e117c7e511df0cfec863b1b42503adac8ebd096"
+    },
+    "parent": "B1",
+    "params": 19839844
+  }
+}
