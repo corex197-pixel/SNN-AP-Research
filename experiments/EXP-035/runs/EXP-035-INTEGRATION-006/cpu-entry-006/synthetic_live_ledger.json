@@ -1,0 +1,10 @@
+{
+  "state": "FINISHED",
+  "run_id": "EXP-035-TRAIN-997",
+  "exit_code": 0,
+  "timeout": null,
+  "gpu_wall_seconds": 4.225406268145889,
+  "measured_cpu_seconds": 7.445563000000001,
+  "scope": "process wall includes GPU availability check and supervision; CPU polling can miss short/reaped grandchildren",
+  "formal_evaluation": false
+}

@@ -57,3 +57,8 @@ EXP-035-BATCH-DIAG-001 COMPLETED：首个已观察差异 conv3.conv，conv4.acti
 ## ROUND-043 续执行交接
 
 保留原 PARTIAL 记录；现已完成预检生产链 CPU 集成及 17 项回归和附加拒绝测试，见 EXP-035-INTEGRATION-005/continuation-007/REPORT.md。真实 GPU 尚未运行，EXP-035 BLOCKED。人工批准、独立审查和预算均不能由 CPU 结果替代。
+
+
+## ROUND-045 交接
+
+PRE-002 原始证据及对象级审核见 EXP-035-INTEGRATION-006/PREFLIGHT_AUDIT.md；训练入口和 CPU 证据见 TRAINING_ENTRY_REPORT.md。独立训练审核文件尚不存在，原候选锁未改；训练需理论研究员审核和新资源授权，EXP-035 BLOCKED。

@@ -1,0 +1,8 @@
+{
+  "exit_code": 0,
+  "timeout": null,
+  "gpu_wall_seconds": 4.216141983866692,
+  "measured_cpu_seconds": 7.60342,
+  "scope": "process wall includes GPU availability check and supervision; CPU polling can miss short/reaped grandchildren",
+  "formal_evaluation": false
+}

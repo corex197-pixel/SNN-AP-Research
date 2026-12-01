@@ -225,3 +225,8 @@ DEC-043 已批准。新合同及合成加权、SOP、有限性和历史绑定原
 ## ROUND-043 续执行：预检入口 CPU 完成，等待审查
 
 EXP-035-INTEGRATION-005 的新监督器、受限 worker、工作负载、16 项合同和候选绑定已接线，最终 CPU 17 项及附加拒绝检查通过：CPU_PREFLIGHT_ENTRY_READY_PENDING_REVIEW。真实 GPU 检查全部 PENDING；EXP-035 BLOCKED，H-033/034/035 UNTESTED，PD-TKD STOPPED。旧 PARTIAL 记录继续保留。
+
+
+## ROUND-045 第二次预检归档与训练入口
+
+EXP-035-PREFLIGHT-002 实际 16 项合同记录完成、CPU 审计通过；候选锁原始字段仍待审核/同步，正式训练尚未授权。A2/B2/B3 训练生产入口及 CPU 边界回归已准备，真实训练与终点评价均未执行；EXP-035 BLOCKED，H-033/034/035 UNTESTED，v0.3.3 及 PD-TKD STOPPED。见 EXP-035-INTEGRATION-006 报告。

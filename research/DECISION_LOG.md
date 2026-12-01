@@ -164,3 +164,8 @@ DEC-039 REPAIR — TARGETED COVERAGE PATCH 经用户批准，追加 CPU 上限 6
 
 
 ROUND-043 续执行沿用已批准 DEC-043，无新决策；新合同生产链已 CPU 集成，所有真实 GPU 条件仍 PENDING，等待独立审核和单独授权。
+
+
+## DEC-045 — ARCHIVE + IMPLEMENT TRAINING
+
+负责人批准归档实际第二次 GPU 预检及仅 CPU 训练入口集成；预检完成不构成独立审查或正式训练批准。旧失败和原候选锁保留，正式训练需真实独立审核和新授权。

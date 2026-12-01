@@ -1,0 +1,48 @@
+{
+  "cpu_budget_seconds": 1200,
+  "audit_cpu_seconds_after_start": 1.419253266,
+  "tests": [
+    {
+      "path": "experiments/EXP-035/runs/EXP-035-INTEGRATION-006/training_entry_cpu_tests.json",
+      "cpu_seconds_self": 13.211860000000001,
+      "cpu_seconds_children": 9.067352999999999
+    },
+    {
+      "path": "experiments/EXP-035/runs/EXP-035-INTEGRATION-006/training_entry_cpu_tests_v2.json",
+      "cpu_seconds_self": 14.879126999999999,
+      "cpu_seconds_children": 9.132392
+    },
+    {
+      "path": "experiments/EXP-035/runs/EXP-035-INTEGRATION-006/training_entry_cpu_tests_v3.json",
+      "cpu_seconds_self": 14.824777,
+      "cpu_seconds_children": 9.195031
+    },
+    {
+      "path": "experiments/EXP-035/runs/EXP-035-INTEGRATION-006/training_entry_cpu_tests_v4.json",
+      "cpu_seconds_self": 14.967196,
+      "cpu_seconds_children": 9.186929
+    },
+    {
+      "path": "experiments/EXP-035/runs/EXP-035-INTEGRATION-006/training_entry_cpu_tests_v5.json",
+      "cpu_seconds_self": 15.137737000000001,
+      "cpu_seconds_children": 12.790787
+    },
+    {
+      "path": "experiments/EXP-035/runs/EXP-035-INTEGRATION-006/training_entry_cpu_tests_v6.json",
+      "cpu_seconds_self": 14.855424000000001,
+      "cpu_seconds_children": 12.556922
+    },
+    {
+      "path": "experiments/EXP-035/runs/EXP-035-INTEGRATION-006/training_entry_cpu_tests_v7.json",
+      "cpu_seconds_self": 15.014169,
+      "cpu_seconds_children": 12.760404
+    }
+  ],
+  "known_test_cpu_seconds": 177.58010800000002,
+  "limitations": "excludes some imports, standalone identity audits, command overhead and possibly reaped grandchildren",
+  "gpu_calls": 0,
+  "real_model_forward": 0,
+  "backward": 0,
+  "optimizer_steps": 0,
+  "training_epochs": 0
+}

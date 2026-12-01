@@ -1,0 +1,113 @@
+{
+  "mode": "round045_cpu_training_entry",
+  "tests": [
+    {
+      "name": "preflight_tamper",
+      "passed": true,
+      "observed": {
+        "tampered_rejected": true,
+        "missing_rejected": true,
+        "real_model_calls": 0
+      }
+    },
+    {
+      "name": "review_missing",
+      "passed": true,
+      "observed": {
+        "rejected": true,
+        "error": "independent training review is missing",
+        "real_model_calls": 0
+      }
+    },
+    {
+      "name": "no_human",
+      "passed": true,
+      "observed": {
+        "rejected": true,
+        "error": "training human authorization missing",
+        "real_model_calls": 0
+      }
+    },
+    {
+      "name": "source_config_tamper",
+      "passed": true,
+      "observed": {
+        "config_rejected": true,
+        "source_rejected": true,
+        "real_model_calls": 0
+      }
+    },
+    {
+      "name": "model_data_tamper",
+      "passed": true,
+      "observed": {
+        "model_rejected": true,
+        "train_data_rejected": true,
+        "real_model_calls": 0
+      }
+    },
+    {
+      "name": "isolation_failure",
+      "passed": true,
+      "observed": {
+        "rejected": true,
+        "error": "whitelist would cover protected file: /home/hym/keyan1/experiments/EXP-035/data/validation.npz",
+        "real_model_calls": 0
+      }
+    },
+    {
+      "name": "direct_worker",
+      "passed": true,
+      "observed": {
+        "rejected": true,
+        "exit_code": 1
+      }
+    },
+    {
+      "name": "budget_history",
+      "passed": true,
+      "observed": {
+        "budget_rejected": true,
+        "ledger_rejected": true
+      }
+    },
+    {
+      "name": "synthetic_boundary",
+      "passed": true,
+      "observed": {
+        "worker_count": 4,
+        "main_denials": 8,
+        "actual_child_launches": 1,
+        "real_model_calls": 0,
+        "synthetic_output": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-992"
+      }
+    },
+    {
+      "name": "no_real_training_lock",
+      "passed": true,
+      "observed": {
+        "training_manifest_exists": false,
+        "lock_exists": false
+      }
+    }
+  ],
+  "passed": [
+    "preflight_tamper",
+    "review_missing",
+    "no_human",
+    "source_config_tamper",
+    "model_data_tamper",
+    "isolation_failure",
+    "direct_worker",
+    "budget_history",
+    "synthetic_boundary",
+    "no_real_training_lock"
+  ],
+  "gpu_calls": 0,
+  "real_model_forward": 0,
+  "optimizer_updates": 0,
+  "cpu_seconds_self": 14.879126999999999,
+  "cpu_seconds_children": 9.132392,
+  "wall_seconds": 22.420115266926587,
+  "limitations": "fixture substitutes external review, human and GPU boundary only; no actual training; short/reaped descendants may be undercounted"
+}

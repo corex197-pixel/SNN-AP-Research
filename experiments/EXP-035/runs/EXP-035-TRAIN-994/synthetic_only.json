@@ -1,0 +1,9 @@
+{
+  "real_model_calls": 0,
+  "formal_training": false,
+  "result": {
+    "boundary": "synthetic only",
+    "real_model_calls": 0,
+    "training_epochs": 0
+  }
+}

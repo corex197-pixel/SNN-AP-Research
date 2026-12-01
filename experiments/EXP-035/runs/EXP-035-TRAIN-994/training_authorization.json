@@ -1,0 +1,14 @@
+{
+  "authorization": "SYNTHETIC_TEST_ONLY",
+  "scope": "EXP-035 A2 B2 B3 formal training only",
+  "review_commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "config_sha256": "6a5d2ff909cb09a789d2c1a384fc4fb4356f4f59502e634d482fd2faf00c3d00",
+  "source_sha256": "3ff74c3508d11ab44e4dc93ad719b565d7610628d148a91d5b58a39fe7629dde",
+  "candidate_sha256": "9170eb99829aeed0f43aad9d1563144c3cb104d426cc051d4ea14e324ff5e522",
+  "review_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "cpu_evidence_sha256": "d8688b61af8138d796374d7c462d13185a2de47eebf04bfa1914a35a2f60ebcb",
+  "gpu_uuid": "GPU-000000000000000000000000000000000000",
+  "gpu_cap": 100,
+  "cpu_cap": 600,
+  "control_token_sha256": "9a6026ab40121ca2ccb777cbbb96df499c839e8eb4c03c93885b7b9f413e5e92"
+}

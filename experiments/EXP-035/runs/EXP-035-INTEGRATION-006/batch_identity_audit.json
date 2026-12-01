@@ -1,0 +1,8 @@
+{
+  "errors": [],
+  "four_models_first84_ids_match_fixed_order": true,
+  "four_models_input_batch_hashes_identical": true,
+  "all_SOP_reference_per_sample_sums_match": true,
+  "three_groups_first256_input_identical": true,
+  "no_model_execution": true
+}
