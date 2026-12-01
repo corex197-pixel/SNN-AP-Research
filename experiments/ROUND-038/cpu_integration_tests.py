@@ -3,10 +3,10 @@ import os,sys,json,time,hashlib,subprocess,resource,copy
 from pathlib import Path
 import supervisor as S
 from policy import allowed_policy,PROTECTED
-ROOT=S.ROOT;RUN=S.RUN;TESTS=[];RUNID='EXP-035-PREFLIGHT-920';snapshot={p:p.read_bytes() for p in (S.CONFIG,S.CONTRACT,S.MANIFEST)}
+ROOT=S.ROOT;RUN=S.RUN;TESTS=[];RUNID='EXP-035-PREFLIGHT-940';snapshot={p:p.read_bytes() for p in (S.CONFIG,S.CONTRACT,S.MANIFEST)}
 class Fixture(S.Real):
  authorization_source='SYNTHETIC_TEST_ONLY'
- def ledger_path(self):return RUN/'cpu_fixture_ledger_020.json'
+ def ledger_path(self):return RUN/'cpu_fixture_ledger_040.json'
  def __init__(self):self.remote_mismatch=False;self.approve=True;self.child_calls=0;self.gpu_calls=0;self.remote_calls=0
  def remote(self,commit,paths):
   self.remote_calls+=1
@@ -54,21 +54,21 @@ f=Fixture();f.remote_mismatch=True;must_deny('remote_mismatch',lambda:S.run(f,RU
 f=Fixture();f.approve=False;must_deny('missing_human',lambda:S.run(f,RUNID,'a'*40,'GPU-'+'0'*36,600,1200),f)
 f=Fixture();must_deny('budget',lambda:S.run(f,RUNID,'a'*40,'GPU-'+'0'*36,601,1200),f)
 class SlowFixture(Fixture):
- def ledger_path(self):return RUN/'cpu_fixture_watchdog_020.json'
+ def ledger_path(self):return RUN/'cpu_fixture_watchdog_040.json'
  def child(self,out,run_id,env,control_fd):
   self.child_calls+=1
   return subprocess.Popen([sys.executable,'-c','import os,time; f=int(os.environ["ROUND038_CONTROL_FD"]); os.read(f,32); os.close(f); time.sleep(10)'],cwd=ROOT,env=env,close_fds=True,pass_fds=(control_fd,),start_new_session=True,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,bufsize=1)
 slow=SlowFixture()
-try:S.run(slow,'EXP-035-PREFLIGHT-921','a'*40,'GPU-'+'0'*36,1,1200);raise AssertionError('watchdog failed to stop')
+try:S.run(slow,'EXP-035-PREFLIGHT-941','a'*40,'GPU-'+'0'*36,1,1200);raise AssertionError('watchdog failed to stop')
 except RuntimeError:
- slow_out=S.safe_output('EXP-035-PREFLIGHT-921');record=json.loads((slow_out/'budget_finished.json').read_text());save('watchdog_stop',record['timeout']=='gpu_wall' and not (slow_out/'candidate_training_admission_lock.json').exists(),{'timeout':record['timeout'],'exit_code':record['exit_code'],'candidate_lock_exists':(slow_out/'candidate_training_admission_lock.json').exists()})
+ slow_out=S.safe_output('EXP-035-PREFLIGHT-941');record=json.loads((slow_out/'budget_finished.json').read_text());save('watchdog_stop',record['timeout']=='gpu_wall' and not (slow_out/'candidate_training_admission_lock.json').exists(),{'timeout':record['timeout'],'exit_code':record['exit_code'],'candidate_lock_exists':(slow_out/'candidate_training_admission_lock.json').exists()})
 env=os.environ.copy();env.pop('ROUND038_CONTROL_FD',None);env['CUDA_VISIBLE_DEVICES']=''
 direct=subprocess.run([sys.executable,str(ROOT/'experiments/ROUND-038/worker.py'),'/tmp/nonexistent-exp035','EXP-035-PREFLIGHT-999'],env=env,capture_output=True,text=True,timeout=30)
 save('direct_worker_denied',direct.returncode!=0 and 'supervisor authorization channel required' in direct.stderr,{'exit_code':direct.returncode,'protected_read_calls':0,'stderr':direct.stderr[-500:]})
 try:allowed_policy([], [ROOT/'experiments']);raise AssertionError('protected ancestor accepted')
 except PermissionError as e:save('isolation',True,{'protected_ancestor_rejected':True,'error':str(e)})
 f=Fixture();result=S.run(f,RUNID,'a'*40,'GPU-'+'0'*36,600,1200);out=Path(result['output']);iso=json.loads((out/'worker_isolation.json').read_text());worker=json.loads((out/'worker_result.json').read_text());auth=json.loads((out/'preflight_authorization.json').read_text())
-passed=len(iso['workers'])==4 and all(len(v['denials'])==8 and all(x['errno']==13 for x in v['denials']) for v in iso['workers'].values()) and all(x['errno']==13 for x in iso['main_denials']);save('worker_denials',passed,{'workers':iso['workers'],'main_denials':iso['main_denials'],'samples':iso['samples']})
+passed=len(iso['workers'])==4 and all(len(v['denials'])==8 and all(x['errno']==13 for x in v['denials']) for v in iso['workers'].values()) and all(x['errno']==13 for x in iso['main_denials']);save('worker_denials',passed,{'workers':iso['workers'],'main_denials':iso['main_denials'],'samples':iso['samples'],'process_before':iso['process_before'],'process_after':iso['process_after']})
 sc=[x for x in worker['records'] if x['name']=='synthetic_gpu_boundary'];save('gpu_boundary',len(sc)==1 and sc[0]['actual']['real_model_calls']==0 and f.child_calls==1 and auth['authorization']=='SYNTHETIC_TEST_ONLY',{'synthetic_calls':len(sc),'real_model_calls':0,'child_launches':f.child_calls,'authorization':auth['authorization']})
 save('candidate_lock_absent',not (out/'candidate_training_admission_lock.json').exists(),{'exists':(out/'candidate_training_admission_lock.json').exists()})
 required=['identity','source_tamper','model_tamper','config_tamper','contract_tamper','remote_mismatch','missing_human','budget','missing_cpu_evidence','invalid_cpu_content','ledger_already_active','watchdog_stop','direct_worker_denied','isolation','worker_denials','gpu_boundary','candidate_lock_absent'];assert {x['name'] for x in TESTS}==set(required)

@@ -1,7 +1,7 @@
 """One-shot EXP-035 GPU preflight supervisor; no test mode in production CLI."""
 import os,sys,json,time,hashlib,subprocess,resource,signal,threading,re
 from pathlib import Path
-ROOT=Path(__file__).resolve().parents[2];RUN=ROOT/'experiments/EXP-035/runs/EXP-035-INTEGRATION-004';CONFIG=ROOT/'experiments/EXP-035/config.json';CONTRACT=RUN/'preflight_contract.json';MANIFEST=RUN/'source_identity_manifest.json';CPU=RUN/'cpu_entry_tests.json';BRANCH='research/round-039-preflight-coverage'
+ROOT=Path(__file__).resolve().parents[2];RUN=ROOT/'experiments/EXP-035/runs/EXP-035-INTEGRATION-004';CONFIG=ROOT/'experiments/EXP-035/config.json';CONTRACT=RUN/'preflight_contract.json';MANIFEST=RUN/'source_identity_manifest.json';CPU=RUN/'cpu_entry_tests.json';TARGETED=RUN/'targeted_cpu_tests.json';BRANCH='research/round-039-preflight-coverage'
 def sha(p):
  h=hashlib.sha256()
  with Path(p).open('rb') as f:
@@ -41,12 +41,18 @@ class Real:
   if by['invalid_cpu_content'].get('invalid_evidence_rejected') is not True:raise PermissionError('invalid CPU evidence was not rejected')
   if by['isolation'].get('protected_ancestor_rejected') is not True:raise PermissionError('protected ancestor test absent')
   w=by['worker_denials'];workers=w.get('workers',{});main=w.get('main_denials',[])
+  if any(w.get(k,{}).get('threads')!=1 or w.get(k,{}).get('protected_open_descriptors')!=[] for k in ['process_before','process_after']):raise PermissionError('process thread or inherited descriptor evidence missing')
   if len(workers)!=4 or len({v.get('pid') for v in workers.values()})!=4 or len(main)!=8 or any(d.get('errno')!=13 for d in main):raise PermissionError('main/worker isolation evidence missing')
   expected_paths={str(ROOT/'experiments/EXP-035/data/validation.npz'),str(ROOT/'experiments/EXP-035/data/diagnostic.npz')}|{str(Path('/home/hym/dataset/cifar10/cifar-10-batches-py')/('data_batch_'+str(i))) for i in range(1,6)}|{str(Path('/home/hym/dataset/cifar10/cifar-10-batches-py/test_batch'))}
   if {d.get('path') for d in main}!=expected_paths:raise PermissionError('protected main path coverage incomplete')
   if any(len(v.get('denials',[]))!=8 or {d.get('path') for d in v['denials']}!=expected_paths or any(d.get('errno')!=13 for d in v['denials']) or not v.get('ids') or v.get('shape')!=[3,32,32] for v in workers.values()):raise PermissionError('invalid worker evidence')
   bd=by['gpu_boundary']
   if bd.get('synthetic_calls')!=1 or bd.get('real_model_calls')!=0 or bd.get('child_launches')!=1 or bd.get('authorization')!='SYNTHETIC_TEST_ONLY' or by['candidate_lock_absent'].get('exists') is not False:raise PermissionError('synthetic boundary invalid')
+ def verify_targeted(self,e):
+  t=e.get('tests',{})
+  if e.get('mode')!='targeted_synthetic_CPU_only' or e.get('gpu_calls')!=0 or e.get('model_forward_calls')!=0 or e.get('optimizer_step_calls')!=0 or set(t)!={'disk_rng','scheduler','amp_overflow','freeze','candidate'} or any(v.get('passed') is not True for v in t.values()):raise PermissionError('targeted CPU evidence incomplete')
+  if not t['disk_rng'].get('disk_state_exact') or not t['disk_rng'].get('next_draw_exact') or t['scheduler'].get('saved_epoch')!=1 or t['scheduler'].get('continued_epoch')!=2 or t['scheduler'].get('optimizer_step_calls')!=0:raise PermissionError('RNG or scheduler CPU evidence invalid')
+  if not t['amp_overflow'].get('bad_scale_rejected') or not t['freeze'].get('non_target_mutation_rejected') or not t['freeze'].get('B3_threshold_mutation_rejected') or not t['candidate'].get('failed_exit_timeout_overrun_missing_check_rejected') or t['candidate'].get('real_training_authorization_created') is not False:raise PermissionError('targeted negative evidence invalid')
  def confirm(self,challenge):
   if not sys.stdin.isatty():return False
   print('Type exactly: '+challenge,flush=True);return input().strip()==challenge
@@ -78,8 +84,8 @@ def run(service,run_id,commit,uuid,gpu_cap,cpu_cap):
  out=safe_output(run_id);persistent=service.ledger_path()
  if persistent.exists():raise PermissionError('prior preflight ledger exists; audit and explicit new authorization required')
  if out.exists():raise FileExistsError('preflight attempt already exists; no automatic retry')
- ident=verify_identity();service.remote(commit,[CONFIG,CONTRACT,MANIFEST,CPU]);cpu_evidence=json.loads(CPU.read_text());service.verify_cpu(cpu_evidence);ident['cpu_evidence_sha256']=sha(CPU)
- challenge='APPROVE EXP-035 PREFLIGHT '+commit+' '+ident['source_sha256']+' '+ident['config_sha256']+' '+ident['contract_sha256']+' '+ident['cpu_evidence_sha256']+' '+uuid+' '+str(gpu_cap)+' '+str(cpu_cap)
+ ident=verify_identity();service.remote(commit,[CONFIG,CONTRACT,MANIFEST,CPU,TARGETED]);cpu_evidence=json.loads(CPU.read_text());service.verify_cpu(cpu_evidence);service.verify_targeted(json.loads(TARGETED.read_text()));ident['cpu_evidence_sha256']=sha(CPU);ident['targeted_cpu_evidence_sha256']=sha(TARGETED)
+ challenge='APPROVE EXP-035 PREFLIGHT '+commit+' '+ident['source_sha256']+' '+ident['config_sha256']+' '+ident['contract_sha256']+' '+ident['cpu_evidence_sha256']+' '+ident['targeted_cpu_evidence_sha256']+' '+uuid+' '+str(gpu_cap)+' '+str(cpu_cap)
  if not service.confirm(challenge):raise PermissionError('human preflight authorization missing')
  if prior_cpu()>=cpu_cap:raise TimeoutError('CPU budget exhausted before GPU check')
  start=time.monotonic();service.gpu(uuid);
