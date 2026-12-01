@@ -6,7 +6,7 @@ from PIL import Image
 from torch.nn import functional as F
 from torch.utils.data import Dataset,DataLoader,Subset
 from spikingjelly.activation_based import functional
-from models.submodules.layers import SparseConv2d,SparseBN
+from models.submodules.layers import SparseConv2d,SparseBN,SparseNeuron
 from utils.utils import SOPMonitor
 from model_loader import load,FILES,ROOT,sha
 from isolated_data import TrainDataset
@@ -59,7 +59,7 @@ def run(dataset,run_id,guard,emit):
  before_files={g:sha(ROOT/p) for g,(p,h) in FILES.items()};assert all(before_files[g]==h for g,(p,h) in FILES.items())
  identity={}
  for group in ['A0','A1','B0','B1']:
-  guard();m,i=load(group);identity[group]=i;assert m.T==4;backends=sorted({str(getattr(z.activation,'backend',None)) for z in m.modules() if hasattr(z,'activation') and getattr(z,'activation',None) is not None});assert backends==['cupy'];identity[group]['neuron_backends']=backends;del m
+  guard();m,i=load(group);identity[group]=i;assert m.T==4;backends=sorted({str(getattr(z.activation,'backend',None)) for z in m.modules() if isinstance(z,SparseNeuron)});assert backends==['cupy'];identity[group]['neuron_backends']=backends;del m
  emit('four_fixed_models_and_structure',identity)
  det=FixedEval(dataset);dl=DataLoader(Subset(det,range(512)),batch_size=64,shuffle=False,num_workers=4,drop_last=False);keeps={}
  for parent,child,selpath in [('A0','A1','experiments/EXP-035/A1_selection_manifest.json'),('B0','B1','experiments/EXP-026/selected_neurons.json')]:
