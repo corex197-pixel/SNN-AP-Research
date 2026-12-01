@@ -1,0 +1,14 @@
+{
+  "status": "INDEPENDENT_REVIEW_PASSED",
+  "scope": "EXP-035 A2 B2 B3 training entry",
+  "training_source_sha256": "ad838763ef575f364861d6d7d3a65a57432aa5f8bf56eff33287d140b57e0649",
+  "config_sha256": "6a5d2ff909cb09a789d2c1a384fc4fb4356f4f59502e634d482fd2faf00c3d00",
+  "candidate_sha256": "9170eb99829aeed0f43aad9d1563144c3cb104d426cc051d4ea14e324ff5e522",
+  "audit_sha256": "e46982c7dbeee3890d7e3434e3bd8404b0ca92c80840237aeffc10c289886cdf",
+  "archive_manifest_sha256": "37d055eb146d5aa3c45e8df6dba7f685d85eb15ab5916809b4a998cdb7ba9120",
+  "cpu_evidence_sha256": "09c2b7b44722d7a84a115fd0fbc45847308467059f631f10af8002a23efa3de1",
+  "reviewed_source_commit": "c497b487b6fa336827a76cb834416ae5411161c5",
+  "review_date_utc": "2026-12-01",
+  "reviewer_statement": "理论研究员 ChatGPT 声明已实际访问 GitHub，独立审查固定提交、预检原始对象证据、合同、锁和归档，确认16项合同要求、20条记录及56项 SOP 比较；并审查 ROUND-045 有限修正的训练源码、v8 失败记录、v9 CPU 证据和审核字段，独立复算6个关键身份文件及10个源码文件的 SHA256。接受固定训练入口及其预检证据，审核范围限定为实际读取的 GitHub 源码、真实对象记录和 CPU 测试覆盖；未独立重新执行服务器程序或读取服务器二进制检查点，未证明正式15轮训练成功。服务器模型、数据、临时恢复检查点及源码身份须由真实训练入口重新核验。只有科研负责人批准资源并在真实交互授权与准入均满足后方可训练；不授权正式验证评价。",
+  "approval_source": "科研负责人在 ROUND-046 明确认可此独立审核并授权归档；原候选锁未修改。"
+}

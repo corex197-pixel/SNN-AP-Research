@@ -67,3 +67,8 @@ PRE-002 原始证据及对象级审核见 EXP-035-INTEGRATION-006/PREFLIGHT_AUDI
 ## ROUND-045 训练入口有限收尾
 
 训练入口已在 Landlock 后设置线程数 2、TF32 和 benchmark 关闭，每次正常更新 reset 后清理 SparseBN 临时状态；组边界记录设备总体负载，启动前磁盘至少 3 GiB。v8 测试模块遮蔽失败保留，v9 14 项通过；见 EXP-035-INTEGRATION-006/FINISHING_REPORT.md 和 REVIEW_REQUIREMENTS.md，等待真实独立审核与新授权，不启动训练。
+
+
+## ROUND-046 审核归档与启动断点
+
+EXP-035-INTEGRATION-006/independent_training_review.json 记录负责人认可的独立审核，原候选锁未改。负责人批准单共享 RTX4090、GPU 1800 秒 / CPU 5400 秒、三组各5轮，但须亲自交互启动和输入挑战；训练、终点准入与验证均未执行。审核仅覆盖所读取源码与已有证据，实际入口须重核服务器二进制身份。
