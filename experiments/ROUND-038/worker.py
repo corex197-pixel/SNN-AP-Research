@@ -22,7 +22,7 @@ def run(output_dir,run_id,backend):
  start=time.monotonic();b=resource.getrusage(resource.RUSAGE_SELF);kids=resource.getrusage(resource.RUSAGE_CHILDREN);output=Path(output_dir).resolve();base=(ROOT/'experiments/EXP-035/runs'/run_id).resolve()
  if output!=base or (ROOT/'experiments/EXP-035/runs').resolve() not in output.parents or not output.is_dir():raise ValueError('unsafe output root')
  temp=Path(os.environ['TMPDIR']).resolve(strict=True)
- files=[ROOT/p for p,h in FILES.values()]+[ROOT/'experiments/EXP-035/A1_selection_manifest.json',ROOT/'experiments/EXP-026/selected_neurons.json'];dirs=[Path(p) for p in ['/opt/conda','/usr','/lib','/lib64','/dev','/proc','/home/heiyuming/.local/lib/python3.11/site-packages'] if Path(p).exists()]+[temp,output,ROOT/'vendor/UniSparse',ROOT/'experiments/ROUND-014',ROOT/'experiments/ROUND-022',ROOT/'experiments/ROUND-035',ROOT/'experiments/ROUND-036',ROOT/'experiments/ROUND-037',ROOT/'experiments/ROUND-038']
+ files=[ROOT/p for p,h in FILES.values()]+[ROOT/'experiments/EXP-035/A1_selection_manifest.json',ROOT/'experiments/EXP-026/selected_neurons.json',ROOT/'experiments/EXP-035/runs/EXP-035-INTEGRATION-003/preflight_contract.json'];dirs=[Path(p) for p in ['/opt/conda','/usr','/lib','/lib64','/dev','/proc','/home/heiyuming/.local/lib/python3.11/site-packages'] if Path(p).exists()]+[temp,output,ROOT/'vendor/UniSparse',ROOT/'experiments/ROUND-014',ROOT/'experiments/ROUND-022',ROOT/'experiments/ROUND-035',ROOT/'experiments/ROUND-036',ROOT/'experiments/ROUND-037',ROOT/'experiments/ROUND-038']
  policy=restrict(files,dirs);denials=denied_paths();train=TrainDataset();dl=DataLoader(Probe(train),batch_size=4,shuffle=False,num_workers=4,timeout=40,generator=torch.Generator().manual_seed(99912451));workers={}
  for x,y,ids,wids,pids,denied in dl:
   for j in range(len(ids)):
@@ -34,9 +34,14 @@ def run(output_dir,run_id,backend):
  records=[]
  def emit(name,observed):
   records.append({'name':name,'status':'PASSED','exit_code':0,'actual':observed});write(output/('check-%02d.json'%len(records)),records[-1])
+ emit('train_ids_order_and_worker_isolation',{'first_ids':train.ids[:16].tolist(),'main_denials':denials,'workers':workers})
  result=backend(train,run_id,lambda:None,emit)
  a=resource.getrusage(resource.RUSAGE_SELF);c=resource.getrusage(resource.RUSAGE_CHILDREN)
  write(output/'worker_result.json',{'backend':backend.__name__,'records':records,'result':result,'wall_seconds':time.monotonic()-start,'self_cpu_seconds':a.ru_utime+a.ru_stime-b.ru_utime-b.ru_stime,'children_cpu_seconds':c.ru_utime+c.ru_stime-kids.ru_utime-kids.ru_stime})
+ if backend is workload.run:
+  contract=json.loads((ROOT/'experiments/EXP-035/runs/EXP-035-INTEGRATION-003/preflight_contract.json').read_text());required=set(contract['checks']);passed={r['name'] for r in records if r['status']=='PASSED' and r['exit_code']==0}
+  if not required.issubset(passed):raise RuntimeError('preflight checks incomplete: '+str(sorted(required-passed)))
+  write(output/'candidate_training_admission_lock.json',{'experiment':'EXP-035','source':'real_GPU_object_preflight','required_checks':sorted(required),'actual_checks':records,'formal_training_authorized':False,'independent_review':'PENDING','remote_sync':'PENDING'})
  return records
 if __name__=='__main__':
  # No environment-variable switch permits substituting the real GPU workload.

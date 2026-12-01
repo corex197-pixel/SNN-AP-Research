@@ -58,6 +58,8 @@ def step(m,opt,sc,x,y):
 def run(dataset,run_id,guard,emit):
  if torch.cuda.device_count()!=1 or '4090' not in torch.cuda.get_device_name():raise RuntimeError('exactly one RTX4090 required')
  torch.set_num_threads(2);torch.backends.cudnn.allow_tf32=False;torch.backends.cuda.matmul.allow_tf32=False
+ import cupy
+ assert cupy.cuda.runtime.getDeviceCount()==1;emit('landlock_cuda_cupy_runtime',{'torch_devices':torch.cuda.device_count(),'cupy_devices':cupy.cuda.runtime.getDeviceCount(),'policy_scope':'restricted subprocess'})
  before_files={g:sha(ROOT/p) for g,(p,h) in FILES.items()};assert all(before_files[g]==h for g,(p,h) in FILES.items())
  identity={}
  for group in ['A0','A1','B0','B1']:
