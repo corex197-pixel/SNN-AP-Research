@@ -41,7 +41,9 @@ def run(output_dir,run_id,backend):
  if backend is workload.run:
   contract=json.loads((ROOT/'experiments/EXP-035/runs/EXP-035-INTEGRATION-003/preflight_contract.json').read_text());required=set(contract['checks']);passed={r['name'] for r in records if r['status']=='PASSED' and r['exit_code']==0}
   if not required.issubset(passed):raise RuntimeError('preflight checks incomplete: '+str(sorted(required-passed)))
-  write(output/'candidate_training_admission_lock.json',{'experiment':'EXP-035','source':'real_GPU_object_preflight','required_checks':sorted(required),'actual_checks':records,'formal_training_authorized':False,'independent_review':'PENDING','remote_sync':'PENDING'})
+  auth=json.loads((output/'preflight_authorization.json').read_text())
+  if auth.get('authorization')!='interactive exact challenge' or auth.get('scope')!='GPU object preflight only; no formal training or validation':raise PermissionError('real preflight authorization record required')
+  write(output/'candidate_training_admission_lock.json',{'experiment':'EXP-035','source':'real_GPU_object_preflight','required_checks':sorted(required),'actual_checks':records,'preflight_authorization':auth,'fixed_models':{g:h for g,(p,h) in FILES.items()},'training_data_sha256':contract['train_data_sha256'],'formal_training_authorized':False,'independent_review':'PENDING','remote_sync':'PENDING'})
  return records
 if __name__=='__main__':
  # No environment-variable switch permits substituting the real GPU workload.

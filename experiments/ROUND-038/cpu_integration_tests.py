@@ -3,9 +3,10 @@ import os,sys,json,time,hashlib,subprocess,resource,copy
 from pathlib import Path
 import supervisor as S
 from policy import allowed_policy,PROTECTED
-ROOT=S.ROOT;RUN=S.RUN;TESTS=[];RUNID='EXP-035-PREFLIGHT-901';snapshot={p:p.read_bytes() for p in (S.CONFIG,S.CONTRACT,S.MANIFEST)}
+ROOT=S.ROOT;RUN=S.RUN;TESTS=[];RUNID='EXP-035-PREFLIGHT-902';snapshot={p:p.read_bytes() for p in (S.CONFIG,S.CONTRACT,S.MANIFEST)}
 class Fixture(S.Real):
  authorization_source='SYNTHETIC_TEST_ONLY'
+ def ledger_path(self):return RUN/'cpu_fixture_ledger_002.json'
  def __init__(self):self.remote_mismatch=False;self.approve=True;self.child_calls=0;self.gpu_calls=0;self.remote_calls=0
  def remote(self,commit,paths):
   self.remote_calls+=1

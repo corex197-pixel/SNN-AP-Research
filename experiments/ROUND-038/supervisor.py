@@ -16,6 +16,7 @@ def write_exclusive(p,data):
  with p.open('x') as f:json.dump(data,f,indent=2);f.flush();os.fsync(f.fileno())
 class Real:
  authorization_source='interactive exact challenge'
+ def ledger_path(self):return RUN/'preflight_live_ledger.json'
  def remote(self,commit,paths):
   if not re.fullmatch('[0-9a-f]{40}',commit):raise PermissionError('invalid reviewed commit')
   ref='refs/heads/'+BRANCH
@@ -31,6 +32,16 @@ class Real:
   for x in e.get('tests',[]):
    if x.get('name') not in required or x.get('passed') is not True or x.get('real_gpu_calls')!=0:raise PermissionError('invalid CPU test evidence')
   if {x['name'] for x in e.get('tests',[])}!=required:raise PermissionError('missing CPU test records')
+  by={x['name']:x.get('observed',{}) for x in e['tests']}
+  if by['identity']!={'source_sha256':sha(MANIFEST),'config_sha256':sha(CONFIG),'contract_sha256':sha(CONTRACT)}:raise PermissionError('CPU identity test content mismatch')
+  for name in ('source_tamper','config_tamper','contract_tamper','remote_mismatch','missing_human','budget'):
+   if by[name].get('worker_launches')!=0 or by[name].get('protected_read_calls')!=0 or not by[name].get('error'):raise PermissionError('invalid negative evidence '+name)
+  if by['isolation'].get('protected_ancestor_rejected') is not True:raise PermissionError('protected ancestor test absent')
+  w=by['worker_denials'];workers=w.get('workers',{});main=w.get('main_denials',[])
+  if len(workers)!=4 or len({v.get('pid') for v in workers.values()})!=4 or len(main)!=8 or any(d.get('errno')!=13 for d in main):raise PermissionError('main/worker isolation evidence missing')
+  if any(len(v.get('denials',[]))!=8 or any(d.get('errno')!=13 for d in v['denials']) or not v.get('ids') or v.get('shape')!=[3,32,32] for v in workers.values()):raise PermissionError('invalid worker evidence')
+  bd=by['gpu_boundary']
+  if bd.get('synthetic_calls')!=1 or bd.get('real_model_calls')!=0 or bd.get('child_launches')!=1 or bd.get('authorization')!='SYNTHETIC_TEST_ONLY' or by['candidate_lock_absent'].get('exists') is not False:raise PermissionError('synthetic boundary invalid')
  def confirm(self,challenge):
   if not sys.stdin.isatty():return False
   print('Type exactly: '+challenge,flush=True);return input().strip()==challenge
@@ -56,12 +67,13 @@ def verify_identity():
 
 def run(service,run_id,commit,uuid,gpu_cap,cpu_cap):
  if not (0<gpu_cap<=600 and 0<cpu_cap<=1200):raise PermissionError('invalid separately approved preflight budget')
- out=safe_output(run_id)
+ out=safe_output(run_id);persistent=service.ledger_path()
+ if persistent.exists():raise PermissionError('prior preflight ledger exists; audit and explicit new authorization required')
  if out.exists():raise FileExistsError('preflight attempt already exists; no automatic retry')
  ident=verify_identity();service.remote(commit,[CONFIG,CONTRACT,MANIFEST,CPU]);cpu_evidence=json.loads(CPU.read_text());service.verify_cpu(cpu_evidence);ident['cpu_evidence_sha256']=sha(CPU)
  challenge='APPROVE EXP-035 PREFLIGHT '+commit+' '+ident['source_sha256']+' '+ident['config_sha256']+' '+ident['contract_sha256']+' '+ident['cpu_evidence_sha256']+' '+uuid+' '+str(gpu_cap)+' '+str(cpu_cap)
  if not service.confirm(challenge):raise PermissionError('human preflight authorization missing')
- service.gpu(uuid);out.mkdir(exist_ok=False);write_exclusive(out/'preflight_authorization.json',{'scope':'GPU object preflight only; no formal training or validation','review_commit':commit,'identity':ident,'gpu_uuid':uuid,'gpu_cap':gpu_cap,'cpu_cap':cpu_cap,'authorization':service.authorization_source})
+ service.gpu(uuid);write_exclusive(persistent,{'state':'RUNNING','run_id':run_id,'review_commit':commit,'gpu_cap':gpu_cap,'cpu_cap':cpu_cap,'prior_ledgers':['experiments/EXP-035/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-001/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-002/resource_ledger.json'],'created_unix':time.time()});out.mkdir(exist_ok=False);write_exclusive(out/'preflight_authorization.json',{'scope':'GPU object preflight only; no formal training or validation','review_commit':commit,'identity':ident,'gpu_uuid':uuid,'gpu_cap':gpu_cap,'cpu_cap':cpu_cap,'authorization':service.authorization_source})
  # Mutable ledger is per attempt, independently bound to prior immutable audit records.
  ledger={'history_ledgers':['experiments/EXP-035/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-001/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-002/resource_ledger.json'],'stage':'RUNNING','gpu_wall_cap':gpu_cap,'cpu_cap':cpu_cap,'start_unix':time.time()};write_exclusive(out/'budget_started.json',ledger)
  temp=Path('/tmp')/('exp035-'+run_id.lower());temp.mkdir(mode=0o700,exist_ok=False);env=os.environ.copy();env.update(CUDA_VISIBLE_DEVICES=uuid,TMPDIR=str(temp),OMP_NUM_THREADS='1',OPENBLAS_NUM_THREADS='1');start=time.monotonic();before=resource.getrusage(resource.RUSAGE_CHILDREN);p=service.child(out,run_id,env);log=(out/'preflight.log').open('x')
@@ -83,6 +95,7 @@ def run(service,run_id,commit,uuid,gpu_cap,cpu_cap):
  finally:thread.join(timeout=2);log.close()
  after=resource.getrusage(resource.RUSAGE_CHILDREN);wall=time.monotonic()-start;cpu=after.ru_utime+after.ru_stime-before.ru_utime-before.ru_stime
  write_exclusive(out/'budget_finished.json',{'stage':'FINISHED','exit_code':rc,'timeout':timeout,'gpu_wall_seconds':wall,'measured_cpu_seconds':cpu,'limitations':'live polling may miss short or already reaped grandchildren; setup, identity, authorization and GPU query excluded','prior_ledgers':ledger['history_ledgers']})
+ ledger_done={'state':'FINISHED','run_id':run_id,'exit_code':rc,'timeout':timeout,'gpu_wall_used':wall,'cpu_measured':cpu,'gpu_cap':gpu_cap,'cpu_cap':cpu_cap,'prior_ledgers':ledger['history_ledgers'],'limitations':'partial CPU count; active ledger on interruption blocks retry'};tmp=persistent.with_suffix('.tmp');write_exclusive(tmp,ledger_done);os.replace(tmp,persistent)
  if rc or timeout:raise RuntimeError('preflight failed; no automatic retry')
  return {'output':str(out),'exit_code':rc,'gpu_wall_seconds':wall,'cpu_seconds_measured':cpu}
 if __name__=='__main__':
