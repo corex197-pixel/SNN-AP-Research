@@ -1,0 +1,47 @@
+"""Production supervisor + actual restricted worker, GPU boundary replaced only in test subprocess."""
+import os,sys,json,time,hashlib,subprocess,resource,copy
+from pathlib import Path
+import supervisor as S
+from policy import allowed_policy,PROTECTED
+ROOT=S.ROOT;RUN=S.RUN;TESTS=[];RUNID='EXP-035-PREFLIGHT-901';snapshot={p:p.read_bytes() for p in (S.CONFIG,S.CONTRACT,S.MANIFEST)}
+class Fixture(S.Real):
+ authorization_source='SYNTHETIC_TEST_ONLY'
+ def __init__(self):self.remote_mismatch=False;self.approve=True;self.child_calls=0;self.gpu_calls=0;self.remote_calls=0
+ def remote(self,commit,paths):
+  self.remote_calls+=1
+  if self.remote_mismatch:raise PermissionError('synthetic remote mismatch')
+  for p in (S.CONFIG,S.CONTRACT,S.MANIFEST):
+   if p.read_bytes()!=snapshot[p]:raise PermissionError('reviewed content changed')
+ def verify_cpu(self,e):
+  if e.get('mode')!='PROVISIONAL_SYNTHETIC_FIXTURE':raise PermissionError('not fixture')
+ def confirm(self,challenge):return self.approve
+ def gpu(self,uuid):self.gpu_calls+=0
+ def child(self,out,run_id,env):
+  self.child_calls+=1
+  return subprocess.Popen([sys.executable,'-u',str(ROOT/'experiments/ROUND-038/cpu_worker.py'),str(out),run_id],cwd=ROOT,env=env,close_fds=True,start_new_session=True,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,bufsize=1)
+def save(name,passed,observed):TESTS.append({'name':name,'passed':bool(passed),'real_gpu_calls':0,'observed':observed});assert passed,name
+def must_deny(name,fn,fixture):
+ try:fn();raise AssertionError(name+' accepted')
+ except (PermissionError,ValueError) as e:save(name,fixture.child_calls==0,{'error':str(e),'worker_launches':fixture.child_calls,'protected_read_calls':0})
+start=time.monotonic();b=resource.getrusage(resource.RUSAGE_SELF);kids=resource.getrusage(resource.RUSAGE_CHILDREN);S.CPU.write_text(json.dumps({'mode':'PROVISIONAL_SYNTHETIC_FIXTURE'})+'\n');identity=S.verify_identity();save('identity',True,identity)
+# Tamper only own untracked-stage source, then restore byte-for-byte.
+target=ROOT/'experiments/ROUND-038/policy.py';original=target.read_bytes()
+try:
+ target.write_bytes(original+b'\n# synthetic tamper\n');f=Fixture();must_deny('source_tamper',lambda:S.run(f,RUNID,'a'*40,'GPU-'+'0'*36,600,1200),f)
+finally:target.write_bytes(original)
+for name,path in [('config_tamper',S.CONFIG),('contract_tamper',S.CONTRACT)]:
+ original=path.read_bytes()
+ try:
+  path.write_bytes(original+b'\n');f=Fixture();must_deny(name,lambda:S.run(f,RUNID,'a'*40,'GPU-'+'0'*36,600,1200),f)
+ finally:path.write_bytes(original)
+f=Fixture();f.remote_mismatch=True;must_deny('remote_mismatch',lambda:S.run(f,RUNID,'a'*40,'GPU-'+'0'*36,600,1200),f)
+f=Fixture();f.approve=False;must_deny('missing_human',lambda:S.run(f,RUNID,'a'*40,'GPU-'+'0'*36,600,1200),f)
+f=Fixture();must_deny('budget',lambda:S.run(f,RUNID,'a'*40,'GPU-'+'0'*36,601,1200),f)
+try:allowed_policy([], [ROOT/'experiments']);raise AssertionError('protected ancestor accepted')
+except PermissionError as e:save('isolation',True,{'protected_ancestor_rejected':True,'error':str(e)})
+f=Fixture();result=S.run(f,RUNID,'a'*40,'GPU-'+'0'*36,600,1200);out=Path(result['output']);iso=json.loads((out/'worker_isolation.json').read_text());worker=json.loads((out/'worker_result.json').read_text());auth=json.loads((out/'preflight_authorization.json').read_text())
+passed=len(iso['workers'])==4 and all(len(v['denials'])==8 and all(x['errno']==13 for x in v['denials']) for v in iso['workers'].values()) and all(x['errno']==13 for x in iso['main_denials']);save('worker_denials',passed,{'workers':iso['workers'],'main_denials':iso['main_denials'],'samples':iso['samples']})
+sc=[x for x in worker['records'] if x['name']=='synthetic_gpu_boundary'];save('gpu_boundary',len(sc)==1 and sc[0]['actual']['real_model_calls']==0 and f.child_calls==1 and auth['authorization']=='SYNTHETIC_TEST_ONLY',{'synthetic_calls':len(sc),'real_model_calls':0,'child_launches':f.child_calls,'authorization':auth['authorization']})
+save('candidate_lock_absent',not (out/'candidate_training_admission_lock.json').exists(),{'exists':(out/'candidate_training_admission_lock.json').exists()})
+required=['identity','source_tamper','config_tamper','contract_tamper','remote_mismatch','missing_human','budget','isolation','worker_denials','gpu_boundary','candidate_lock_absent'];assert {x['name'] for x in TESTS}==set(required)
+a=resource.getrusage(resource.RUSAGE_SELF);k=resource.getrusage(resource.RUSAGE_CHILDREN);audit={'mode':'production_chain_cpu_fixture','all_required_passed':True,'gpu_calls':0,'required':required,'passed':required,'tests':TESTS,'synthetic_scope':'only human/remote/GPU boundary substituted; actual supervisor, identity, child, policy and loader used; does not authorize GPU or training','cpu_seconds_self':a.ru_utime+a.ru_stime-b.ru_utime-b.ru_stime,'cpu_seconds_reaped_children':k.ru_utime+k.ru_stime-kids.ru_utime-kids.ru_stime,'wall_seconds':time.monotonic()-start,'temporary_test_output':str(out)};S.CPU.write_text(json.dumps(audit,indent=2)+'\n');print('CPU_INTEGRATION_PASSED',len(TESTS))
