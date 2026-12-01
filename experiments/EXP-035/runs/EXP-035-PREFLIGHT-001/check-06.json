@@ -1,0 +1,12 @@
+{
+  "name": "A1_B1_gated_forward_and_retained_spikes",
+  "status": "PASSED",
+  "exit_code": 0,
+  "actual": {
+    "groups": [
+      "A1",
+      "B1"
+    ],
+    "samples_each": 512
+  }
+}

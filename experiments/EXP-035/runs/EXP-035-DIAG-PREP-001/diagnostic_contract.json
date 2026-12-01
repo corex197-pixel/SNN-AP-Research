@@ -1,0 +1,32 @@
+{
+  "experiment": "EXP-035",
+  "diagnostic": "BATCH_CONSISTENCY_DIAGNOSIS",
+  "contract_version": "ROUND040-1",
+  "failed_run_commit": "fe5ac60f3eaa66a04c247dd7aea9841c627e30df",
+  "failed_ledger_sha256": "438cd4c775e465abd6212ac363bb7ddca459608327414603deacf2d822a17f9d",
+  "failure_manifest_sha256": "4085e1d405ece39e4838e58a91a3e34ed13cb1487239a6faf21649446e291ecc",
+  "original_preflight_contract_sha256": "aa806e80b59458b065bfa5ccf30321e5e654266a12d7c0a5fb23107f03ffe456",
+  "sample_ids": [
+    0,
+    1,
+    2
+  ],
+  "train_sha256": "adc25cc0aa6e14ade6e1900573f96fa8e28da0cf8d9475f3f17234b0290be69d",
+  "sample_transform": "historical deterministic eval ToTensor + Normalize",
+  "model_order": [
+    "A1",
+    "A0",
+    "B0",
+    "B1"
+  ],
+  "D0": "A1 3 vs 2+1, E=max_abs(mean3-mean21)/max(1,max_abs(mean3)); preserve 1e-5",
+  "D1": "A1 identical 3 sample batch repeated after reset, report time logits and states",
+  "D2": "A1 compare pre-registered all tensor module hooks; record finite masks, errors and SparseNeuron spike flips; verify instrumentation does not alter D0 logits",
+  "D3": "A0 B0 B1 same inputs only if D0 remains >1e-5, D1 exactly repeats, D2 instrumentation is exact and no differing captured layer is localized",
+  "nonfinite": "record NaN/Inf status, store raw tensor, stop affected analysis and do not mark pass",
+  "precision": "eval no_grad strict FP32, AMP off, TF32 off; no backend changes",
+  "gpu_cap_seconds": 120,
+  "cpu_cap_seconds": 600,
+  "budget": "PROPOSED, separate future user authorization required; failed preflight budget is not transferable",
+  "not_authorized": true
+}

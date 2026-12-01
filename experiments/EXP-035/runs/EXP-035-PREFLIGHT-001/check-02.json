@@ -1,0 +1,10 @@
+{
+  "name": "landlock_cuda_cupy_runtime",
+  "status": "PASSED",
+  "exit_code": 0,
+  "actual": {
+    "torch_devices": 1,
+    "cupy_devices": 1,
+    "policy_scope": "restricted subprocess"
+  }
+}

@@ -1,0 +1,12 @@
+/home/heiyuming/.local/lib/python3.11/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+Traceback (most recent call last):
+  File "/home/hym/keyan1/experiments/ROUND-038/worker.py", line 69, in <module>
+    run(sys.argv[1],sys.argv[2],workload.run,authorization_validated=True)
+  File "/home/hym/keyan1/experiments/ROUND-038/worker.py", line 52, in run
+    result=backend(train,run_id,lambda:None,emit)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hym/keyan1/experiments/ROUND-038/workload.py", line 72, in run
+    guard();m,_=load('A1');m=m.cuda().eval();x,y,ids=next(iter(DataLoader(Subset(det,range(3)),batch_size=3,num_workers=0)));x=x.cuda();z,_=forward(m,x);z2,_=forward(m,x[:2]);z1,_=forward(m,x[2:]);tail=float((z-torch.cat((z2,z1))).abs().max()/max(1.,float(z.abs().max())));assert tail<=1e-5
+                                                                                                                                                                                                                                                                                        ^^^^^^^^^^
+AssertionError

@@ -1,0 +1,15 @@
+{
+  "stage": "FINISHED",
+  "exit_code": 1,
+  "timeout": null,
+  "gpu_wall_seconds": 21.08683266909793,
+  "measured_cpu_seconds": 47.245605,
+  "limitations": "includes supervisor, setup and waited child; polling may miss short or already reaped grandchildren",
+  "prior_ledgers": [
+    "experiments/EXP-035/resource_ledger.json",
+    "experiments/EXP-035/runs/EXP-035-INTEGRATION-001/resource_ledger.json",
+    "experiments/EXP-035/runs/EXP-035-INTEGRATION-002/resource_ledger.json",
+    "experiments/EXP-035/runs/EXP-035-INTEGRATION-003/resource_ledger.json",
+    "experiments/EXP-035/runs/EXP-035-INTEGRATION-004/resource_ledger.json"
+  ]
+}

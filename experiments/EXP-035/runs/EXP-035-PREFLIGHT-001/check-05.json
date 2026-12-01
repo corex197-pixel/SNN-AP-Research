@@ -1,0 +1,11 @@
+{
+  "name": "structure_B1",
+  "status": "PASSED",
+  "exit_code": 0,
+  "actual": {
+    "samples": 512,
+    "ids_sha256": "a20db5f227cb08ce106b055c48b6508e94fde95ed5b238c40ab7fe600fec2c28",
+    "max_abs_logits_error": 0.0,
+    "spike_mismatch": 0
+  }
+}
