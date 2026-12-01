@@ -1,0 +1,17 @@
+{
+  "state": "FINISHED",
+  "run_id": "EXP-035-PREFLIGHT-910",
+  "exit_code": 0,
+  "timeout": null,
+  "gpu_wall_used": 4.493521281983703,
+  "cpu_measured": 7.447864000000001,
+  "gpu_cap": 600,
+  "cpu_cap": 1200,
+  "prior_ledgers": [
+    "experiments/EXP-035/resource_ledger.json",
+    "experiments/EXP-035/runs/EXP-035-INTEGRATION-001/resource_ledger.json",
+    "experiments/EXP-035/runs/EXP-035-INTEGRATION-002/resource_ledger.json",
+    "experiments/EXP-035/runs/EXP-035-INTEGRATION-003/resource_ledger.json"
+  ],
+  "limitations": "partial CPU count; active ledger on interruption blocks retry"
+}

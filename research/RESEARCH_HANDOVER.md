@@ -27,3 +27,8 @@ ROUND-036：独立受限 DataLoader 探针 4 worker 均拒绝 8 个受保护文�
 ## ROUND-037 工程集成
 
 ROUND-037 交付 EXP-035-INTEGRATION-002 PARTIAL：CPU 模型加载、合成准入和四 worker 受限训练数据测试通过，但实际入口 RealContext 的隔离及执行仍明确报错，训练/评价及终点预检尚未接通；不可启动 GPU 或正式实验。见 runs/EXP-035-INTEGRATION-002/REPORT.md。
+
+
+## ROUND-038 预检入口
+
+ROUND-038 EXP-035-INTEGRATION-003：GPU 预检监督器及隔离子进程 CPU 测试通过，真实 12 项对象检查均 PENDING；源身份、合同和证据见本轮目录。待理论研究员审核和负责人独立 GPU 授权；EXP-035 整体仍 BLOCKED，禁止自动训练/评价。

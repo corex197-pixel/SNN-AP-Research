@@ -1,0 +1,10 @@
+{
+  "name": "synthetic_gpu_boundary",
+  "status": "PASSED",
+  "exit_code": 0,
+  "actual": {
+    "synthetic": true,
+    "real_model_calls": 0,
+    "actual_train_count": 45000
+  }
+}

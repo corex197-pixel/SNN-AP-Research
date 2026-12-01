@@ -1,0 +1,13 @@
+{
+  "stage": "FINISHED",
+  "exit_code": 0,
+  "timeout": null,
+  "gpu_wall_seconds": 4.469014674890786,
+  "measured_cpu_seconds": 5.488016000000001,
+  "limitations": "live polling may miss short or already reaped grandchildren; setup, identity, authorization and GPU query excluded",
+  "prior_ledgers": [
+    "experiments/EXP-035/resource_ledger.json",
+    "experiments/EXP-035/runs/EXP-035-INTEGRATION-001/resource_ledger.json",
+    "experiments/EXP-035/runs/EXP-035-INTEGRATION-002/resource_ledger.json"
+  ]
+}

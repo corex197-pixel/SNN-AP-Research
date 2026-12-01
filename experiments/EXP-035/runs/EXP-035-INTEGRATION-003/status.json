@@ -1,0 +1,10 @@
+{
+  "run_id": "EXP-035-INTEGRATION-003",
+  "status": "CPU_PREFLIGHT_ENTRY_READY_PENDING_REVIEW",
+  "scope": "only GPU preflight entry CPU integration; EXP-035 overall remains BLOCKED",
+  "gpu_object_checks": "PENDING",
+  "formal_training_and_evaluation": "NOT_AUTHORIZED",
+  "H-033": "UNTESTED",
+  "H-034": "UNTESTED",
+  "H-035": "UNTESTED"
+}

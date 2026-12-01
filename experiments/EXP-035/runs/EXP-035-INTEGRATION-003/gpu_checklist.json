@@ -1,0 +1,22 @@
+{
+  "status": "PENDING_NOT_AUTHORIZED",
+  "contract": "preflight_contract.json",
+  "checks": [
+    "landlock_cuda_cupy_runtime",
+    "four_fixed_models_and_structure",
+    "A1_B1_gated_forward_and_retained_spikes",
+    "A2_B2_fc2_optimizer_scope",
+    "B3_all_parameter_optimizer_scope",
+    "three_groups_amp_finite_gradients_and_steps",
+    "A2_B2_frozen_tensors",
+    "B3_BN_state_adapts_threshold_fixed",
+    "manual_penalty_calls_zero",
+    "disk_restore_all_optimizer_scheduler_scaler_rng_and_next_step_exact",
+    "train_ids_order_and_worker_isolation",
+    "fp32_reset_tail_and_sop"
+  ],
+  "suggested_gpu_wall_seconds": 600,
+  "suggested_cpu_seconds": 1200,
+  "budget_scope": "preflight only; subject to independent review, actual shared GPU conditions and separate user authorization",
+  "formal_training_authorized": false
+}

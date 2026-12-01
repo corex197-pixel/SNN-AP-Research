@@ -1,0 +1,83 @@
+{
+  "run_id": "EXP-035-INTEGRATION-003",
+  "round": "ROUND-038",
+  "additional_cpu_limit_seconds": 1800,
+  "measured_cpu_runs": [
+    {
+      "file": "experiments/EXP-035/runs/EXP-035-INTEGRATION-003/cpu_entry_tests_pass_001.json",
+      "cpu_self_seconds": 11.92462,
+      "cpu_reaped_children_seconds": 6.0217860000000005,
+      "wall_seconds": 20.060124979820102,
+      "tests": 11
+    },
+    {
+      "file": "experiments/EXP-035/runs/EXP-035-INTEGRATION-003/cpu_entry_tests_pass_002.json",
+      "cpu_self_seconds": 10.922861,
+      "cpu_reaped_children_seconds": 5.427300000000001,
+      "wall_seconds": 14.803590013179928,
+      "tests": 11
+    },
+    {
+      "file": "experiments/EXP-035/runs/EXP-035-INTEGRATION-003/cpu_entry_tests_pass_003.json",
+      "cpu_self_seconds": 12.458048,
+      "cpu_reaped_children_seconds": 5.5545860000000005,
+      "wall_seconds": 16.38356297602877,
+      "tests": 15
+    },
+    {
+      "file": "experiments/EXP-035/runs/EXP-035-INTEGRATION-003/cpu_entry_tests_pass_004.json",
+      "cpu_self_seconds": 12.589426,
+      "cpu_reaped_children_seconds": 5.902976,
+      "wall_seconds": 16.636385835241526,
+      "tests": 15
+    },
+    {
+      "file": "experiments/EXP-035/runs/EXP-035-INTEGRATION-003/cpu_entry_tests_pass_005.json",
+      "cpu_self_seconds": 12.343687000000001,
+      "cpu_reaped_children_seconds": 5.52875,
+      "wall_seconds": 16.202356251887977,
+      "tests": 15
+    },
+    {
+      "file": "experiments/EXP-035/runs/EXP-035-INTEGRATION-003/cpu_entry_tests_pass_006.json",
+      "cpu_self_seconds": 14.110017,
+      "cpu_reaped_children_seconds": 5.7489289999999995,
+      "wall_seconds": 19.11888177599758,
+      "tests": 16
+    },
+    {
+      "file": "experiments/EXP-035/runs/EXP-035-INTEGRATION-003/cpu_entry_tests_pass_007.json",
+      "cpu_self_seconds": 14.08344,
+      "cpu_reaped_children_seconds": 5.543312,
+      "wall_seconds": 19.00065577495843,
+      "tests": 16
+    },
+    {
+      "file": "experiments/EXP-035/runs/EXP-035-INTEGRATION-003/cpu_entry_tests_pass_008.json",
+      "cpu_self_seconds": 13.998049,
+      "cpu_reaped_children_seconds": 9.755027,
+      "wall_seconds": 23.077092146035284,
+      "tests": 17
+    },
+    {
+      "file": "experiments/EXP-035/runs/EXP-035-INTEGRATION-003/cpu_entry_tests.json",
+      "cpu_self_seconds": 14.054315,
+      "cpu_reaped_children_seconds": 9.418752,
+      "wall_seconds": 22.974861282855272,
+      "tests": 17
+    }
+  ],
+  "measured_cpu_total_partial": 175.38588099999998,
+  "unmeasured": "module imports, failed duplicate-run test, Git, shell, extra identity checks, short-lived or unreaped grandchildren; measured values are not an exact total",
+  "prior_ledger_paths": [
+    "experiments/EXP-035/resource_ledger.json",
+    "experiments/EXP-035/runs/EXP-035-INTEGRATION-001/resource_ledger.json",
+    "experiments/EXP-035/runs/EXP-035-INTEGRATION-002/resource_ledger.json"
+  ],
+  "gpu_seconds": 0,
+  "real_model_forwards": 0,
+  "real_model_backwards": 0,
+  "optimizer_updates": 0,
+  "training_epochs": 0,
+  "validation_performance_evaluations": 0
+}
