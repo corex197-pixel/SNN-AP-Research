@@ -23,13 +23,28 @@ class Fixture(S.Real):
 def save(name,passed,observed):TESTS.append({'name':name,'passed':bool(passed),'real_gpu_calls':0,'observed':observed});assert passed,name
 def must_deny(name,fn,fixture):
  try:fn();raise AssertionError(name+' accepted')
- except (PermissionError,ValueError) as e:save(name,fixture.child_calls==0,{'error':str(e),'worker_launches':fixture.child_calls,'protected_read_calls':0})
+ except (PermissionError,ValueError,FileNotFoundError) as e:save(name,fixture.child_calls==0,{'error':str(e),'worker_launches':fixture.child_calls,'protected_read_calls':0})
 start=time.monotonic();b=resource.getrusage(resource.RUSAGE_SELF);kids=resource.getrusage(resource.RUSAGE_CHILDREN);S.CPU.write_text(json.dumps({'mode':'PROVISIONAL_SYNTHETIC_FIXTURE'})+'\n');identity=S.verify_identity();save('identity',True,identity)
 # Tamper only own untracked-stage source, then restore byte-for-byte.
 target=ROOT/'experiments/ROUND-038/policy.py';original=target.read_bytes()
 try:
  target.write_bytes(original+b'\n# synthetic tamper\n');f=Fixture();must_deny('source_tamper',lambda:S.run(f,RUNID,'a'*40,'GPU-'+'0'*36,600,1200),f)
 finally:target.write_bytes(original)
+import model_loader
+old_model=model_loader.FILES['A0'];model_loader.FILES['A0']=(old_model[0],'0'*64)
+try:
+ f=Fixture();must_deny('model_tamper',lambda:S.run(f,RUNID,'a'*40,'GPU-'+'0'*36,600,1200),f)
+finally:model_loader.FILES['A0']=old_model
+old_cpu=S.CPU
+try:
+ S.CPU=RUN/'does-not-exist-cpu-evidence.json';f=Fixture();must_deny('missing_cpu_evidence',lambda:S.run(f,RUNID,'a'*40,'GPU-'+'0'*36,600,1200),f)
+finally:S.CPU=old_cpu
+try:S.Real().verify_cpu({'mode':'production_chain_cpu_fixture','all_required_passed':True,'gpu_calls':0,'required':[],'passed':[],'tests':[]});raise AssertionError('invalid CPU evidence accepted')
+except PermissionError as e:save('invalid_cpu_content',True,{'invalid_evidence_rejected':True,'error':str(e)})
+f=Fixture();testledger=f.ledger_path()
+try:
+ testledger.write_text('{"state":"RUNNING"}');must_deny('ledger_already_active',lambda:S.run(f,RUNID,'a'*40,'GPU-'+'0'*36,600,1200),f)
+finally:testledger.unlink()
 for name,path in [('config_tamper',S.CONFIG),('contract_tamper',S.CONTRACT)]:
  original=path.read_bytes()
  try:
@@ -44,5 +59,5 @@ f=Fixture();result=S.run(f,RUNID,'a'*40,'GPU-'+'0'*36,600,1200);out=Path(result[
 passed=len(iso['workers'])==4 and all(len(v['denials'])==8 and all(x['errno']==13 for x in v['denials']) for v in iso['workers'].values()) and all(x['errno']==13 for x in iso['main_denials']);save('worker_denials',passed,{'workers':iso['workers'],'main_denials':iso['main_denials'],'samples':iso['samples']})
 sc=[x for x in worker['records'] if x['name']=='synthetic_gpu_boundary'];save('gpu_boundary',len(sc)==1 and sc[0]['actual']['real_model_calls']==0 and f.child_calls==1 and auth['authorization']=='SYNTHETIC_TEST_ONLY',{'synthetic_calls':len(sc),'real_model_calls':0,'child_launches':f.child_calls,'authorization':auth['authorization']})
 save('candidate_lock_absent',not (out/'candidate_training_admission_lock.json').exists(),{'exists':(out/'candidate_training_admission_lock.json').exists()})
-required=['identity','source_tamper','config_tamper','contract_tamper','remote_mismatch','missing_human','budget','isolation','worker_denials','gpu_boundary','candidate_lock_absent'];assert {x['name'] for x in TESTS}==set(required)
+required=['identity','source_tamper','model_tamper','config_tamper','contract_tamper','remote_mismatch','missing_human','budget','missing_cpu_evidence','invalid_cpu_content','ledger_already_active','isolation','worker_denials','gpu_boundary','candidate_lock_absent'];assert {x['name'] for x in TESTS}==set(required)
 a=resource.getrusage(resource.RUSAGE_SELF);k=resource.getrusage(resource.RUSAGE_CHILDREN);audit={'mode':'production_chain_cpu_fixture','all_required_passed':True,'gpu_calls':0,'required':required,'passed':required,'tests':TESTS,'synthetic_scope':'only human/remote/GPU boundary substituted; actual supervisor, identity, child, policy and loader used; does not authorize GPU or training','cpu_seconds_self':a.ru_utime+a.ru_stime-b.ru_utime-b.ru_stime,'cpu_seconds_reaped_children':k.ru_utime+k.ru_stime-kids.ru_utime-kids.ru_stime,'wall_seconds':time.monotonic()-start,'temporary_test_output':str(out)};S.CPU.write_text(json.dumps(audit,indent=2)+'\n');print('CPU_INTEGRATION_PASSED',len(TESTS))

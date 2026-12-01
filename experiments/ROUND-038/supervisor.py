@@ -27,15 +27,16 @@ class Real:
    if subprocess.check_output(['git','show',commit+':'+rel],cwd=ROOT,timeout=20)!=p.read_bytes():raise PermissionError('reviewed content mismatch '+rel)
  def verify_cpu(self,e):
   if e.get('mode')!='production_chain_cpu_fixture' or not e.get('all_required_passed') or e.get('gpu_calls')!=0:raise PermissionError('CPU integration evidence incomplete')
-  required={'identity','source_tamper','config_tamper','contract_tamper','remote_mismatch','missing_human','budget','isolation','worker_denials','gpu_boundary','candidate_lock_absent'}
+  required={'identity','source_tamper','model_tamper','config_tamper','contract_tamper','remote_mismatch','missing_human','budget','missing_cpu_evidence','invalid_cpu_content','ledger_already_active','isolation','worker_denials','gpu_boundary','candidate_lock_absent'}
   if set(e.get('required',[]))!=required or set(e.get('passed',[]))!=required:raise PermissionError('CPU evidence coverage mismatch')
   for x in e.get('tests',[]):
    if x.get('name') not in required or x.get('passed') is not True or x.get('real_gpu_calls')!=0:raise PermissionError('invalid CPU test evidence')
   if {x['name'] for x in e.get('tests',[])}!=required:raise PermissionError('missing CPU test records')
   by={x['name']:x.get('observed',{}) for x in e['tests']}
   if by['identity']!={'source_sha256':sha(MANIFEST),'config_sha256':sha(CONFIG),'contract_sha256':sha(CONTRACT)}:raise PermissionError('CPU identity test content mismatch')
-  for name in ('source_tamper','config_tamper','contract_tamper','remote_mismatch','missing_human','budget'):
+  for name in ('source_tamper','model_tamper','config_tamper','contract_tamper','remote_mismatch','missing_human','budget','missing_cpu_evidence','ledger_already_active'):
    if by[name].get('worker_launches')!=0 or by[name].get('protected_read_calls')!=0 or not by[name].get('error'):raise PermissionError('invalid negative evidence '+name)
+  if by['invalid_cpu_content'].get('invalid_evidence_rejected') is not True:raise PermissionError('invalid CPU evidence was not rejected')
   if by['isolation'].get('protected_ancestor_rejected') is not True:raise PermissionError('protected ancestor test absent')
   w=by['worker_denials'];workers=w.get('workers',{});main=w.get('main_denials',[])
   if len(workers)!=4 or len({v.get('pid') for v in workers.values()})!=4 or len(main)!=8 or any(d.get('errno')!=13 for d in main):raise PermissionError('main/worker isolation evidence missing')
