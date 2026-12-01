@@ -1,0 +1,44 @@
+"""Restricted subprocess: the GPU backend is only injectable in tests."""
+import os,sys,json,encodings.cp437,time,resource,random
+from pathlib import Path
+import numpy as np,torch
+from torch.utils.data import DataLoader,Dataset,get_worker_info
+ROOT=Path(__file__).resolve().parents[2];sys.path[:0]=[str(ROOT/'vendor/UniSparse'),str(ROOT/'experiments/ROUND-014'),str(ROOT/'experiments/ROUND-035'),str(ROOT/'experiments/ROUND-037'),str(ROOT/'experiments/ROUND-038')]
+from isolated_data import TrainDataset
+from model_loader import FILES
+from policy import restrict,denied_paths
+import workload
+
+class Probe(Dataset):
+ def __init__(self,ds):self.ds=ds
+ def __len__(self):return len(self.ds)
+ def __getitem__(self,i):
+  x,y,sid=self.ds[i];w=get_worker_info();return x,y,sid,w.id,os.getpid(),json.dumps(denied_paths())
+def write(path,value):
+ p=Path(path);p.parent.mkdir(parents=True,exist_ok=True)
+ with p.open('x') as f:json.dump(value,f,indent=2,allow_nan=False);f.flush();os.fsync(f.fileno())
+def run(output_dir,run_id,backend):
+ # Caller is a new exec-launched subprocess with close_fds=True. No data loaded yet.
+ start=time.monotonic();b=resource.getrusage(resource.RUSAGE_SELF);kids=resource.getrusage(resource.RUSAGE_CHILDREN);output=Path(output_dir).resolve();base=(ROOT/'experiments/EXP-035/runs'/run_id).resolve()
+ if output!=base or (ROOT/'experiments/EXP-035/runs').resolve() not in output.parents or not output.is_dir():raise ValueError('unsafe output root')
+ temp=Path(os.environ['TMPDIR']).resolve(strict=True)
+ files=[ROOT/p for p,h in FILES.values()]+[ROOT/'experiments/EXP-035/A1_selection_manifest.json',ROOT/'experiments/EXP-026/selected_neurons.json'];dirs=[Path(p) for p in ['/opt/conda','/usr','/lib','/lib64','/dev','/proc','/home/heiyuming/.local/lib/python3.11/site-packages'] if Path(p).exists()]+[temp,output,ROOT/'vendor/UniSparse',ROOT/'experiments/ROUND-014',ROOT/'experiments/ROUND-022',ROOT/'experiments/ROUND-035',ROOT/'experiments/ROUND-036',ROOT/'experiments/ROUND-037',ROOT/'experiments/ROUND-038']
+ policy=restrict(files,dirs);denials=denied_paths();train=TrainDataset();dl=DataLoader(Probe(train),batch_size=4,shuffle=False,num_workers=4,timeout=40,generator=torch.Generator().manual_seed(99912451));workers={}
+ for x,y,ids,wids,pids,denied in dl:
+  for j in range(len(ids)):
+   v=workers.setdefault(str(int(wids[j])),{'pid':int(pids[j]),'ids':[],'denials':json.loads(denied[j]),'shape':list(x[j].shape)});v['ids'].append(int(ids[j]))
+  if len(workers)==4:break
+ del dl
+ assert len(workers)==4 and all(len(v['denials'])==8 and all(x['errno']==13 for x in v['denials']) for v in workers.values()) and all(x['errno']==13 for x in denials)
+ state={'policy':policy,'main_denials':denials,'workers':workers,'samples':sum(len(v['ids']) for v in workers.values())};write(output/'worker_isolation.json',state)
+ records=[]
+ def emit(name,observed):
+  records.append({'name':name,'status':'PASSED','exit_code':0,'actual':observed});write(output/('check-%02d.json'%len(records)),records[-1])
+ result=backend(train,run_id,lambda:None,emit)
+ a=resource.getrusage(resource.RUSAGE_SELF);c=resource.getrusage(resource.RUSAGE_CHILDREN)
+ write(output/'worker_result.json',{'backend':backend.__name__,'records':records,'result':result,'wall_seconds':time.monotonic()-start,'self_cpu_seconds':a.ru_utime+a.ru_stime-b.ru_utime-b.ru_stime,'children_cpu_seconds':c.ru_utime+c.ru_stime-kids.ru_utime-kids.ru_stime})
+ return records
+if __name__=='__main__':
+ # No environment-variable switch permits substituting the real GPU workload.
+ if len(sys.argv)!=3:raise SystemExit('usage: worker.py OUTPUT_DIR RUN_ID')
+ run(sys.argv[1],sys.argv[2],workload.run)
