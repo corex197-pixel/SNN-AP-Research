@@ -44,7 +44,15 @@ class RealContext:
    if ROOT not in p.parents or not p.is_file() or digest(p)!=record.get('evidence_sha256'):evidence_ok=False
   from model_loader import FILES
   fixed=all(digest(ROOT/p)==h for p,h in FILES.values())
-  return {'lock':lock,'fixed_models':fixed and evidence_ok,'config':digest(config)==lock.get('config_sha256'),'source':source_ok and digest(manifest)==lock.get('source_manifest_sha256'),'remote':True,'budget':False,'isolation':False,'endpoints':False,'commit':commit}
+  ledger=RUN/'future_resource_ledger.json';isolation=RUN/'future_isolation_evidence.json';endpoints=RUN/'future_endpoint_manifest.json'
+  budget=False;isolation_ok=False;endpoint_ok=False
+  if ledger.is_file() and digest(ledger)==lock.get('resource_ledger_sha256'):
+   l=json.loads(ledger.read_text());budget=0<float(l.get('remaining_gpu_seconds',0))<=float(l.get('approved_gpu_seconds',0)) and 0<float(l.get('remaining_cpu_seconds',0))<=float(l.get('approved_cpu_seconds',0))
+  if isolation.is_file() and digest(isolation)==lock.get('isolation_evidence_sha256'):
+   iso=json.loads(isolation.read_text());isolation_ok=iso.get('actual_stage_entry')==stage and iso.get('main_process_denials') is True and iso.get('four_worker_denials') is True and iso.get('source_manifest_sha256')==digest(manifest)
+  if endpoints.is_file() and digest(endpoints)==lock.get('endpoint_manifest_sha256'):
+   e=json.loads(endpoints.read_text());endpoint_ok=set(e.get('groups',{}))=={'A2','B2','B3'} and all(v.get('epoch')==5 and v.get('sha256') and Path(v.get('path','')).is_file() and digest(v['path'])==v['sha256'] for v in e['groups'].values())
+  return {'lock':lock,'fixed_models':fixed and evidence_ok,'config':digest(config)==lock.get('config_sha256'),'source':source_ok and digest(manifest)==lock.get('source_manifest_sha256'),'remote':True,'budget':budget,'isolation':isolation_ok,'endpoints':endpoint_ok,'commit':commit}
  def human_authorization(self,stage,snap):
   if not sys.stdin.isatty():return False
   challenge='APPROVE EXP-035 '+stage+' '+snap['commit'];print('Type exactly:',challenge,flush=True);return input().strip()==challenge
