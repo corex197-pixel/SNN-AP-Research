@@ -1,0 +1,43 @@
+{
+  "run_id": "EXP-035-INTEGRATION-004",
+  "round": "ROUND-039",
+  "new_cpu_limit_seconds": 600,
+  "measured_cpu_components": [
+    {
+      "file": "experiments/EXP-035/runs/EXP-035-INTEGRATION-004/targeted_cpu_tests_001.json",
+      "self_cpu_seconds": 0.837391182,
+      "scope": "CPU process after imports; no GPU or optimizer step"
+    },
+    {
+      "file": "experiments/EXP-035/runs/EXP-035-INTEGRATION-004/targeted_cpu_tests.json",
+      "self_cpu_seconds": 1.704586087,
+      "scope": "CPU process after imports; no GPU or optimizer step"
+    },
+    {
+      "file": "experiments/EXP-035/runs/EXP-035-INTEGRATION-004/cpu_entry_tests_001.json",
+      "self_cpu_seconds": 14.075828,
+      "children_cpu_seconds": 9.482854,
+      "scope": "CPU supervisor and waited children; may omit short-lived descendants"
+    },
+    {
+      "file": "experiments/EXP-035/runs/EXP-035-INTEGRATION-004/cpu_entry_tests.json",
+      "self_cpu_seconds": 13.662583999999999,
+      "children_cpu_seconds": 9.537163,
+      "scope": "CPU supervisor and waited children; may omit short-lived descendants"
+    }
+  ],
+  "measured_cpu_seconds_partial": 49.30040626899999,
+  "prior_resource_ledgers": [
+    "experiments/EXP-035/resource_ledger.json",
+    "experiments/EXP-035/runs/EXP-035-INTEGRATION-001/resource_ledger.json",
+    "experiments/EXP-035/runs/EXP-035-INTEGRATION-002/resource_ledger.json",
+    "experiments/EXP-035/runs/EXP-035-INTEGRATION-003/resource_ledger.json"
+  ],
+  "limitations": "imports, static checks, Git, production identity rechecks and some short-lived child processes excluded; not exact cumulative CPU",
+  "gpu_seconds": 0,
+  "real_model_forward": 0,
+  "real_model_backward": 0,
+  "optimizer_updates": 0,
+  "formal_epochs": 0,
+  "validation_performance_evaluations": 0
+}

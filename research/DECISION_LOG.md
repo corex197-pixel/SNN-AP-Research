@@ -141,3 +141,8 @@ DEC-037 REPAIR + FINALIZE 用户批准追加 CPU 1800 秒，仅 CPU 工程；无
 ## ROUND-038 预检入口
 
 DEC-038 REPAIR 已获用户批准：仅生产 GPU 预检入口及 CPU 集成，追加 CPU 上限 1800 秒；不批准 GPU、真实模型前向/反向/优化器更新、正式训练或验证性能评价。CPU 调用链测试通过并待理论审查；不解除 EXP-035 整体 BLOCKED。
+
+
+## ROUND-039 定向覆盖修复
+
+DEC-039 REPAIR — TARGETED COVERAGE PATCH 经用户批准，追加 CPU 上限 600 秒；保留 ROUND-038 架构和历史证据，不允许 GPU、真实模型前向/反向、优化器更新、训练或验证性能评价。GPU 预检和后续训练需分别授权。

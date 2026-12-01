@@ -1,0 +1,8 @@
+{
+  "run_id": "EXP-035-INTEGRATION-004",
+  "status": "CPU_TARGETED_PATCH_READY_PENDING_REVIEW",
+  "overall_exp035": "BLOCKED",
+  "real_gpu_checks": "PENDING",
+  "formal_training_authorized": false,
+  "hypotheses": "UNTESTED"
+}

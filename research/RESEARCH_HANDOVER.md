@@ -32,3 +32,8 @@ ROUND-037 交付 EXP-035-INTEGRATION-002 PARTIAL：CPU 模型加载、合成准�
 ## ROUND-038 预检入口
 
 ROUND-038 EXP-035-INTEGRATION-003：GPU 预检监督器及隔离子进程 CPU 测试通过，真实 12 项对象检查均 PENDING；源身份、合同和证据见本轮目录。待理论研究员审核和负责人独立 GPU 授权；EXP-035 整体仍 BLOCKED，禁止自动训练/评价。
+
+
+## ROUND-039 定向覆盖修复
+
+ROUND-039 EXP-035-INTEGRATION-004：定向补丁和 CPU 回归已归档；恢复分支使用磁盘 RNG，调度器从非初始状态继续，溢出和保护检查待真实 GPU 验证；候选锁保留监督进程外部退出确认和独立审核要求。下一步等待理论研究员审核和负责人 GPU 预检授权，EXP-035 整体 BLOCKED。

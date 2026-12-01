@@ -1,0 +1,16 @@
+{
+  "scope": "GPU object preflight only; no formal training or validation",
+  "review_commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "identity": {
+    "source_sha256": "47c2ef4983f65f9a088015707cfc2f6d5125e7c7a5dc61808f559b9d9bd164af",
+    "config_sha256": "6a5d2ff909cb09a789d2c1a384fc4fb4356f4f59502e634d482fd2faf00c3d00",
+    "contract_sha256": "aa806e80b59458b065bfa5ccf30321e5e654266a12d7c0a5fb23107f03ffe456",
+    "cpu_evidence_sha256": "344fac8e27033a35793098d438e5f42048182409e0a3405de4bcac8366f31820",
+    "targeted_cpu_evidence_sha256": "30a73dc85ff7120a87646a4dc9f387925e9c433a60835f56eac52cf0ee445bcd"
+  },
+  "gpu_uuid": "GPU-000000000000000000000000000000000000",
+  "gpu_cap": 1,
+  "cpu_cap": 1200,
+  "authorization": "SYNTHETIC_TEST_ONLY",
+  "control_token_sha256": "b933e0ce8240d190ef0ad13a06edc3df11a3fe9dc72084765b8000cfe2d85a65"
+}
