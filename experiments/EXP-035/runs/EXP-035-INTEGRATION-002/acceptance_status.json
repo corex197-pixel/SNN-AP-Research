@@ -1,0 +1,19 @@
+{
+  "run_id": "EXP-035-INTEGRATION-002",
+  "execution_status": "PARTIAL",
+  "experiment_status": "BLOCKED",
+  "criteria": {
+    "four_actual_stages": "NOT_COMPLETED",
+    "fixed_model_loading": "PASS_CPU_NO_FORWARD",
+    "three_group_training": "PARTIAL_NOT_CONNECTED",
+    "seven_group_evaluation": "PARTIAL_NOT_CONNECTED",
+    "actual_landlock_entry": "PARTIAL_SYNTHETIC_CONTEXT_ONLY",
+    "actual_entry_cpu_worker": "PASS_SYNTHETIC_CONTEXT_ONLY",
+    "checkpoint_save_restore": "PARTIAL_PRIMITIVES_ONLY",
+    "remote_identity_human_resource": "PARTIAL_NOT_CONNECTED",
+    "actual_entry_negative_positive": "PARTIAL_SYNTHETIC_CONTEXT_ONLY",
+    "output_scientific_gates": "NOT_COMPLETED",
+    "gpu_checks": "PENDING"
+  },
+  "explanation": "actual production RealContext.establish_isolation and execute raise; no future stage workload can run. The fixture positive is not production authorization and is not evidence of complete execution."
+}

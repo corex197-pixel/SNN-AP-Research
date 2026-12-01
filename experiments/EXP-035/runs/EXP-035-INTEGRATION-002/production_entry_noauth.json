@@ -1,0 +1,33 @@
+{
+  "checks": [
+    {
+      "stage": "preflight",
+      "exit_code": 2,
+      "stderr": "PermissionError: reviewed commit required",
+      "real_data_loader_calls": 0,
+      "model_calls": 0
+    },
+    {
+      "stage": "train",
+      "exit_code": 2,
+      "stderr": "PermissionError: reviewed commit required",
+      "real_data_loader_calls": 0,
+      "model_calls": 0
+    },
+    {
+      "stage": "endpoint",
+      "exit_code": 2,
+      "stderr": "PermissionError: reviewed commit required",
+      "real_data_loader_calls": 0,
+      "model_calls": 0
+    },
+    {
+      "stage": "evaluate",
+      "exit_code": 2,
+      "stderr": "PermissionError: reviewed commit required",
+      "real_data_loader_calls": 0,
+      "model_calls": 0
+    }
+  ],
+  "scope": "actual CLI without reviewed commit; no stage executed"
+}

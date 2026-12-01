@@ -190,3 +190,8 @@ DEC-034 历史批准由本轮用户所交任务报告；此前仓库 NOT_APPROVE
 ## ROUND-036 工程集成
 
 ROUND-036 EXP-035-INTEGRATION-001 为 PARTIAL；固定模型与训练文件身份通过，Landlock 四个真实 DataLoader worker 拒绝受保护文件的独立探针通过，完整四阶段入口、真实训练进程隔离集成及 GPU 对象预检仍缺失。EXP-035 保持 BLOCKED；DEC-036 经用户批准仅 CPU 工程测试。H-033/034/035 UNTESTED。
+
+
+## ROUND-037 工程集成
+
+ROUND-037 EXP-035-INTEGRATION-002 PARTIAL，EXP-035 仍 BLOCKED。四个实际模型 CPU 加载、检查点合成 IO、五轮采样、合成入口测试及真实四 worker 的合成授权调度隔离测试已执行；真实生产上下文隔离/执行和预检、终点、评价闭环未完成。H-033/H-034/H-035 UNTESTED，无 GPU/前向/训练。

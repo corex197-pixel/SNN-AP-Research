@@ -1,0 +1,296 @@
+{
+  "tests": [
+    {
+      "stage": "preflight",
+      "scenario": "fixed_models",
+      "rejected": true,
+      "execute_calls": 0,
+      "isolation_calls": 0,
+      "error": "DENIED:fixed_models"
+    },
+    {
+      "stage": "preflight",
+      "scenario": "config",
+      "rejected": true,
+      "execute_calls": 0,
+      "isolation_calls": 0,
+      "error": "DENIED:config"
+    },
+    {
+      "stage": "preflight",
+      "scenario": "source",
+      "rejected": true,
+      "execute_calls": 0,
+      "isolation_calls": 0,
+      "error": "DENIED:source"
+    },
+    {
+      "stage": "preflight",
+      "scenario": "remote",
+      "rejected": true,
+      "execute_calls": 0,
+      "isolation_calls": 0,
+      "error": "DENIED:remote"
+    },
+    {
+      "stage": "preflight",
+      "scenario": "budget",
+      "rejected": true,
+      "execute_calls": 0,
+      "isolation_calls": 0,
+      "error": "DENIED:budget"
+    },
+    {
+      "stage": "preflight",
+      "scenario": "isolation",
+      "rejected": true,
+      "execute_calls": 0,
+      "isolation_calls": 0,
+      "error": "DENIED:isolation"
+    },
+    {
+      "stage": "preflight",
+      "scenario": "missing_evidence",
+      "rejected": true,
+      "execute_calls": 0,
+      "isolation_calls": 0,
+      "error": "DENIED:object_evidence"
+    },
+    {
+      "stage": "preflight",
+      "scenario": "missing_authorization",
+      "rejected": true,
+      "execute_calls": 0,
+      "isolation_calls": 0,
+      "error": "DENIED:human_authorization"
+    },
+    {
+      "stage": "preflight",
+      "scenario": "positive_fixture",
+      "execution_calls": 1,
+      "isolation_calls": 1
+    },
+    {
+      "stage": "train",
+      "scenario": "fixed_models",
+      "rejected": true,
+      "execute_calls": 0,
+      "isolation_calls": 0,
+      "error": "DENIED:fixed_models"
+    },
+    {
+      "stage": "train",
+      "scenario": "config",
+      "rejected": true,
+      "execute_calls": 0,
+      "isolation_calls": 0,
+      "error": "DENIED:config"
+    },
+    {
+      "stage": "train",
+      "scenario": "source",
+      "rejected": true,
+      "execute_calls": 0,
+      "isolation_calls": 0,
+      "error": "DENIED:source"
+    },
+    {
+      "stage": "train",
+      "scenario": "remote",
+      "rejected": true,
+      "execute_calls": 0,
+      "isolation_calls": 0,
+      "error": "DENIED:remote"
+    },
+    {
+      "stage": "train",
+      "scenario": "budget",
+      "rejected": true,
+      "execute_calls": 0,
+      "isolation_calls": 0,
+      "error": "DENIED:budget"
+    },
+    {
+      "stage": "train",
+      "scenario": "isolation",
+      "rejected": true,
+      "execute_calls": 0,
+      "isolation_calls": 0,
+      "error": "DENIED:isolation"
+    },
+    {
+      "stage": "train",
+      "scenario": "missing_evidence",
+      "rejected": true,
+      "execute_calls": 0,
+      "isolation_calls": 0,
+      "error": "DENIED:object_evidence"
+    },
+    {
+      "stage": "train",
+      "scenario": "missing_authorization",
+      "rejected": true,
+      "execute_calls": 0,
+      "isolation_calls": 0,
+      "error": "DENIED:human_authorization"
+    },
+    {
+      "stage": "train",
+      "scenario": "positive_fixture",
+      "execution_calls": 1,
+      "isolation_calls": 1
+    },
+    {
+      "stage": "endpoint",
+      "scenario": "fixed_models",
+      "rejected": true,
+      "execute_calls": 0,
+      "isolation_calls": 0,
+      "error": "DENIED:fixed_models"
+    },
+    {
+      "stage": "endpoint",
+      "scenario": "config",
+      "rejected": true,
+      "execute_calls": 0,
+      "isolation_calls": 0,
+      "error": "DENIED:config"
+    },
+    {
+      "stage": "endpoint",
+      "scenario": "source",
+      "rejected": true,
+      "execute_calls": 0,
+      "isolation_calls": 0,
+      "error": "DENIED:source"
+    },
+    {
+      "stage": "endpoint",
+      "scenario": "remote",
+      "rejected": true,
+      "execute_calls": 0,
+      "isolation_calls": 0,
+      "error": "DENIED:remote"
+    },
+    {
+      "stage": "endpoint",
+      "scenario": "budget",
+      "rejected": true,
+      "execute_calls": 0,
+      "isolation_calls": 0,
+      "error": "DENIED:budget"
+    },
+    {
+      "stage": "endpoint",
+      "scenario": "isolation",
+      "rejected": true,
+      "execute_calls": 0,
+      "isolation_calls": 0,
+      "error": "DENIED:isolation"
+    },
+    {
+      "stage": "endpoint",
+      "scenario": "missing_evidence",
+      "rejected": true,
+      "execute_calls": 0,
+      "isolation_calls": 0,
+      "error": "DENIED:object_evidence"
+    },
+    {
+      "stage": "endpoint",
+      "scenario": "missing_authorization",
+      "rejected": true,
+      "execute_calls": 0,
+      "isolation_calls": 0,
+      "error": "DENIED:human_authorization"
+    },
+    {
+      "stage": "endpoint",
+      "scenario": "positive_fixture",
+      "execution_calls": 1,
+      "isolation_calls": 1
+    },
+    {
+      "stage": "evaluate",
+      "scenario": "fixed_models",
+      "rejected": true,
+      "execute_calls": 0,
+      "isolation_calls": 0,
+      "error": "DENIED:fixed_models"
+    },
+    {
+      "stage": "evaluate",
+      "scenario": "config",
+      "rejected": true,
+      "execute_calls": 0,
+      "isolation_calls": 0,
+      "error": "DENIED:config"
+    },
+    {
+      "stage": "evaluate",
+      "scenario": "source",
+      "rejected": true,
+      "execute_calls": 0,
+      "isolation_calls": 0,
+      "error": "DENIED:source"
+    },
+    {
+      "stage": "evaluate",
+      "scenario": "remote",
+      "rejected": true,
+      "execute_calls": 0,
+      "isolation_calls": 0,
+      "error": "DENIED:remote"
+    },
+    {
+      "stage": "evaluate",
+      "scenario": "budget",
+      "rejected": true,
+      "execute_calls": 0,
+      "isolation_calls": 0,
+      "error": "DENIED:budget"
+    },
+    {
+      "stage": "evaluate",
+      "scenario": "isolation",
+      "rejected": true,
+      "execute_calls": 0,
+      "isolation_calls": 0,
+      "error": "DENIED:isolation"
+    },
+    {
+      "stage": "evaluate",
+      "scenario": "missing_evidence",
+      "rejected": true,
+      "execute_calls": 0,
+      "isolation_calls": 0,
+      "error": "DENIED:object_evidence"
+    },
+    {
+      "stage": "evaluate",
+      "scenario": "missing_authorization",
+      "rejected": true,
+      "execute_calls": 0,
+      "isolation_calls": 0,
+      "error": "DENIED:human_authorization"
+    },
+    {
+      "stage": "evaluate",
+      "scenario": "missing_endpoint",
+      "rejected": true,
+      "execute_calls": 0,
+      "isolation_calls": 0,
+      "error": "DENIED:endpoints"
+    },
+    {
+      "stage": "evaluate",
+      "scenario": "positive_fixture",
+      "execution_calls": 1,
+      "isolation_calls": 1
+    }
+  ],
+  "fixture_only": true,
+  "production_entry_complete": false,
+  "negative_scenario_train_validation_access": "PENDING actual isolated entry",
+  "cpu_seconds": 0.001145493999999997
+}

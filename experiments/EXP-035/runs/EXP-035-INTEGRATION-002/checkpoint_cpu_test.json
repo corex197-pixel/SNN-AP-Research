@@ -1,0 +1,8 @@
+{
+  "synthetic": true,
+  "disk_reload_exact": true,
+  "exclusive_create": true,
+  "path_traversal_rejected": true,
+  "restore_model_optimizer_scaler_rng": "PENDING_actual_object_test",
+  "cpu_seconds_after_imports": 0.0026153810000000277
+}

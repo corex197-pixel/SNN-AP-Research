@@ -22,3 +22,8 @@ ROUND-035：EXP-035 三个隔离数据文件与 CPU A1 已生成，文件身份�
 ## ROUND-036 工程集成
 
 ROUND-036：独立受限 DataLoader 探针 4 worker 均拒绝 8 个受保护文件；采样和合成配对统计通过。真实四阶段入口、GPU CuPy 白名单、远程/人工授权锁、资源监督仍未集成；训练/评价计算仅草稿，EXP-035 保持 BLOCKED。见 runs/EXP-035-INTEGRATION-001/REPORT.md。
+
+
+## ROUND-037 工程集成
+
+ROUND-037 交付 EXP-035-INTEGRATION-002 PARTIAL：CPU 模型加载、合成准入和四 worker 受限训练数据测试通过，但实际入口 RealContext 的隔离及执行仍明确报错，训练/评价及终点预检尚未接通；不可启动 GPU 或正式实验。见 runs/EXP-035-INTEGRATION-002/REPORT.md。

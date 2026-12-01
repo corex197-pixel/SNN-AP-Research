@@ -1,0 +1,23 @@
+{
+  "run_id": "EXP-035-INTEGRATION-002",
+  "prior_ledgers": [
+    "experiments/EXP-035/resource_ledger.json",
+    "experiments/EXP-035/runs/EXP-035-INTEGRATION-001/resource_ledger.json"
+  ],
+  "additional_cpu_cap_seconds": 1800,
+  "measured_cpu_components_seconds": {
+    "model_loading": 4.488926319,
+    "sampler": 0.10890211300000008,
+    "checkpoint": 0.0026153810000000277,
+    "synthetic_dispatch": 0.001145493999999997,
+    "dispatcher_worker_parent": 0.30691999999999986,
+    "dispatcher_worker_children": 1.140347
+  },
+  "total_partial_measured_seconds": 6.048856307,
+  "limitations": "Does not count imports, shell/Git, compilation, worker probe outside dispatcher, two failed dispatcher tests or all other processes; not a complete cumulative measurement. No reset of prior ledger.",
+  "gpu_seconds": 0,
+  "model_forward": 0,
+  "model_backward": 0,
+  "optimizer_updates": 0,
+  "training_epochs": 0
+}
