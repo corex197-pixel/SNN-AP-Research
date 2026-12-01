@@ -53,11 +53,20 @@ for name,path in [('config_tamper',S.CONFIG),('contract_tamper',S.CONTRACT)]:
 f=Fixture();f.remote_mismatch=True;must_deny('remote_mismatch',lambda:S.run(f,RUNID,'a'*40,'GPU-'+'0'*36,600,1200),f)
 f=Fixture();f.approve=False;must_deny('missing_human',lambda:S.run(f,RUNID,'a'*40,'GPU-'+'0'*36,600,1200),f)
 f=Fixture();must_deny('budget',lambda:S.run(f,RUNID,'a'*40,'GPU-'+'0'*36,601,1200),f)
+class SlowFixture(Fixture):
+ def ledger_path(self):return RUN/'cpu_fixture_watchdog_006.json'
+ def child(self,out,run_id,env):
+  self.child_calls+=1
+  return subprocess.Popen([sys.executable,'-c','import time; time.sleep(10)'],cwd=ROOT,env=env,close_fds=True,start_new_session=True,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,bufsize=1)
+slow=SlowFixture()
+try:S.run(slow,'EXP-035-PREFLIGHT-907','a'*40,'GPU-'+'0'*36,1,1200);raise AssertionError('watchdog failed to stop')
+except RuntimeError:
+ slow_out=S.safe_output('EXP-035-PREFLIGHT-907');record=json.loads((slow_out/'budget_finished.json').read_text());save('watchdog_stop',record['timeout']=='gpu_wall' and not (slow_out/'candidate_training_admission_lock.json').exists(),{'timeout':record['timeout'],'exit_code':record['exit_code'],'candidate_lock_exists':(slow_out/'candidate_training_admission_lock.json').exists()})
 try:allowed_policy([], [ROOT/'experiments']);raise AssertionError('protected ancestor accepted')
 except PermissionError as e:save('isolation',True,{'protected_ancestor_rejected':True,'error':str(e)})
 f=Fixture();result=S.run(f,RUNID,'a'*40,'GPU-'+'0'*36,600,1200);out=Path(result['output']);iso=json.loads((out/'worker_isolation.json').read_text());worker=json.loads((out/'worker_result.json').read_text());auth=json.loads((out/'preflight_authorization.json').read_text())
 passed=len(iso['workers'])==4 and all(len(v['denials'])==8 and all(x['errno']==13 for x in v['denials']) for v in iso['workers'].values()) and all(x['errno']==13 for x in iso['main_denials']);save('worker_denials',passed,{'workers':iso['workers'],'main_denials':iso['main_denials'],'samples':iso['samples']})
 sc=[x for x in worker['records'] if x['name']=='synthetic_gpu_boundary'];save('gpu_boundary',len(sc)==1 and sc[0]['actual']['real_model_calls']==0 and f.child_calls==1 and auth['authorization']=='SYNTHETIC_TEST_ONLY',{'synthetic_calls':len(sc),'real_model_calls':0,'child_launches':f.child_calls,'authorization':auth['authorization']})
 save('candidate_lock_absent',not (out/'candidate_training_admission_lock.json').exists(),{'exists':(out/'candidate_training_admission_lock.json').exists()})
-required=['identity','source_tamper','model_tamper','config_tamper','contract_tamper','remote_mismatch','missing_human','budget','missing_cpu_evidence','invalid_cpu_content','ledger_already_active','isolation','worker_denials','gpu_boundary','candidate_lock_absent'];assert {x['name'] for x in TESTS}==set(required)
+required=['identity','source_tamper','model_tamper','config_tamper','contract_tamper','remote_mismatch','missing_human','budget','missing_cpu_evidence','invalid_cpu_content','ledger_already_active','watchdog_stop','isolation','worker_denials','gpu_boundary','candidate_lock_absent'];assert {x['name'] for x in TESTS}==set(required)
 a=resource.getrusage(resource.RUSAGE_SELF);k=resource.getrusage(resource.RUSAGE_CHILDREN);audit={'mode':'production_chain_cpu_fixture','all_required_passed':True,'gpu_calls':0,'required':required,'passed':required,'tests':TESTS,'synthetic_scope':'only human/remote/GPU boundary substituted; actual supervisor, identity, child, policy and loader used; does not authorize GPU or training','cpu_seconds_self':a.ru_utime+a.ru_stime-b.ru_utime-b.ru_stime,'cpu_seconds_reaped_children':k.ru_utime+k.ru_stime-kids.ru_utime-kids.ru_stime,'wall_seconds':time.monotonic()-start,'temporary_test_output':str(out)};S.CPU.write_text(json.dumps(audit,indent=2)+'\n');print('CPU_INTEGRATION_PASSED',len(TESTS))

@@ -27,7 +27,7 @@ class Real:
    if subprocess.check_output(['git','show',commit+':'+rel],cwd=ROOT,timeout=20)!=p.read_bytes():raise PermissionError('reviewed content mismatch '+rel)
  def verify_cpu(self,e):
   if e.get('mode')!='production_chain_cpu_fixture' or not e.get('all_required_passed') or e.get('gpu_calls')!=0:raise PermissionError('CPU integration evidence incomplete')
-  required={'identity','source_tamper','model_tamper','config_tamper','contract_tamper','remote_mismatch','missing_human','budget','missing_cpu_evidence','invalid_cpu_content','ledger_already_active','isolation','worker_denials','gpu_boundary','candidate_lock_absent'}
+  required={'identity','source_tamper','model_tamper','config_tamper','contract_tamper','remote_mismatch','missing_human','budget','missing_cpu_evidence','invalid_cpu_content','ledger_already_active','watchdog_stop','isolation','worker_denials','gpu_boundary','candidate_lock_absent'}
   if set(e.get('required',[]))!=required or set(e.get('passed',[]))!=required:raise PermissionError('CPU evidence coverage mismatch')
   for x in e.get('tests',[]):
    if x.get('name') not in required or x.get('passed') is not True or x.get('real_gpu_calls')!=0:raise PermissionError('invalid CPU test evidence')
@@ -36,6 +36,7 @@ class Real:
   if by['identity']!={'source_sha256':sha(MANIFEST),'config_sha256':sha(CONFIG),'contract_sha256':sha(CONTRACT)}:raise PermissionError('CPU identity test content mismatch')
   for name in ('source_tamper','model_tamper','config_tamper','contract_tamper','remote_mismatch','missing_human','budget','missing_cpu_evidence','ledger_already_active'):
    if by[name].get('worker_launches')!=0 or by[name].get('protected_read_calls')!=0 or not by[name].get('error'):raise PermissionError('invalid negative evidence '+name)
+  if by['watchdog_stop'].get('timeout')!='gpu_wall' or by['watchdog_stop'].get('candidate_lock_exists') is not False:raise PermissionError('watchdog test missing')
   if by['invalid_cpu_content'].get('invalid_evidence_rejected') is not True:raise PermissionError('invalid CPU evidence was not rejected')
   if by['isolation'].get('protected_ancestor_rejected') is not True:raise PermissionError('protected ancestor test absent')
   w=by['worker_denials'];workers=w.get('workers',{});main=w.get('main_denials',[])
@@ -80,9 +81,9 @@ def run(service,run_id,commit,uuid,gpu_cap,cpu_cap):
  if prior_cpu()>=cpu_cap:raise TimeoutError('CPU budget exhausted before GPU check')
  start=time.monotonic();service.gpu(uuid);
  if prior_cpu()>=cpu_cap or time.monotonic()-start>=gpu_cap:raise TimeoutError('budget exhausted during GPU check')
- write_exclusive(persistent,{'state':'RUNNING','run_id':run_id,'review_commit':commit,'gpu_cap':gpu_cap,'cpu_cap':cpu_cap,'prior_ledgers':['experiments/EXP-035/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-001/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-002/resource_ledger.json'],'created_unix':time.time()});out.mkdir(exist_ok=False);write_exclusive(out/'preflight_authorization.json',{'scope':'GPU object preflight only; no formal training or validation','review_commit':commit,'identity':ident,'gpu_uuid':uuid,'gpu_cap':gpu_cap,'cpu_cap':cpu_cap,'authorization':service.authorization_source})
+ write_exclusive(persistent,{'state':'RUNNING','run_id':run_id,'review_commit':commit,'gpu_cap':gpu_cap,'cpu_cap':cpu_cap,'prior_ledgers':['experiments/EXP-035/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-001/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-002/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-003/resource_ledger.json'],'created_unix':time.time()});out.mkdir(exist_ok=False);write_exclusive(out/'preflight_authorization.json',{'scope':'GPU object preflight only; no formal training or validation','review_commit':commit,'identity':ident,'gpu_uuid':uuid,'gpu_cap':gpu_cap,'cpu_cap':cpu_cap,'authorization':service.authorization_source})
  # Mutable ledger is per attempt, independently bound to prior immutable audit records.
- ledger={'history_ledgers':['experiments/EXP-035/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-001/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-002/resource_ledger.json'],'stage':'RUNNING','gpu_wall_cap':gpu_cap,'cpu_cap':cpu_cap,'start_unix':time.time()};write_exclusive(out/'budget_started.json',ledger)
+ ledger={'history_ledgers':['experiments/EXP-035/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-001/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-002/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-003/resource_ledger.json'],'stage':'RUNNING','gpu_wall_cap':gpu_cap,'cpu_cap':cpu_cap,'start_unix':time.time()};write_exclusive(out/'budget_started.json',ledger)
  temp=Path('/tmp')/('exp035-'+run_id.lower());temp.mkdir(mode=0o700,exist_ok=False);env=os.environ.copy();env.update(CUDA_VISIBLE_DEVICES=uuid,TMPDIR=str(temp),CUPY_CACHE_DIR=str(temp/'cupy-cache'),CUPY_CACHE_IN_MEMORY='1',OMP_NUM_THREADS='1',OPENBLAS_NUM_THREADS='1');p=service.child(out,run_id,env);log=(out/'preflight.log').open('x')
  def output():
   for line in p.stdout:log.write(line);log.flush();print(line,end='',flush=True)
