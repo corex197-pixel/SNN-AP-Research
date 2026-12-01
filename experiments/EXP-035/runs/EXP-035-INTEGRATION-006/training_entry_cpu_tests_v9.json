@@ -1,0 +1,163 @@
+{
+  "mode": "round045_cpu_training_entry",
+  "tests": [
+    {
+      "name": "preflight_tamper",
+      "passed": true,
+      "observed": {
+        "tampered_rejected": true,
+        "missing_rejected": true,
+        "real_model_calls": 0
+      }
+    },
+    {
+      "name": "review_missing",
+      "passed": true,
+      "observed": {
+        "rejected": true,
+        "error": "independent training review is missing",
+        "real_model_calls": 0
+      }
+    },
+    {
+      "name": "no_human",
+      "passed": true,
+      "observed": {
+        "rejected": true,
+        "error": "training human authorization missing",
+        "real_model_calls": 0
+      }
+    },
+    {
+      "name": "source_config_tamper",
+      "passed": true,
+      "observed": {
+        "config_rejected": true,
+        "source_rejected": true,
+        "real_model_calls": 0
+      }
+    },
+    {
+      "name": "model_data_tamper",
+      "passed": true,
+      "observed": {
+        "model_rejected": true,
+        "train_data_rejected": true,
+        "real_model_calls": 0
+      }
+    },
+    {
+      "name": "isolation_failure",
+      "passed": true,
+      "observed": {
+        "rejected": true,
+        "actual_worker_isolation_failure_rejected": true,
+        "boundary_reached": false
+      }
+    },
+    {
+      "name": "direct_worker",
+      "passed": true,
+      "observed": {
+        "rejected": true,
+        "exit_code": 1
+      }
+    },
+    {
+      "name": "budget_history",
+      "passed": true,
+      "observed": {
+        "budget_rejected": true,
+        "ledger_rejected": true,
+        "history_rejected": true
+      }
+    },
+    {
+      "name": "synthetic_boundary",
+      "passed": true,
+      "observed": {
+        "worker_count": 4,
+        "main_denials": 8,
+        "actual_child_launches": 1,
+        "real_model_calls": 0,
+        "synthetic_output": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-984",
+        "runtime_configuration": {
+          "cpu_threads": 2,
+          "cudnn_allow_tf32": false,
+          "matmul_allow_tf32": false,
+          "cudnn_benchmark": false,
+          "training_amp_enabled": true,
+          "autocast_active_at_setup": false,
+          "training_precision": "FP32 parameters with CUDA autocast"
+        }
+      }
+    },
+    {
+      "name": "no_real_training_lock",
+      "passed": true,
+      "observed": {
+        "training_manifest_exists": false,
+        "lock_exists": false
+      }
+    },
+    {
+      "name": "sparsebn_cleanup",
+      "passed": true,
+      "observed": {
+        "cleared": true,
+        "all_parameters_and_persistent_state_equal": true,
+        "actual_training_after_reset": true,
+        "no_forward": true
+      }
+    },
+    {
+      "name": "disk_guard",
+      "passed": true,
+      "observed": {
+        "below_3gib_rejected_before_worker": true,
+        "exact_3gib_accepted": true
+      }
+    },
+    {
+      "name": "gpu_snapshot_and_group_markers",
+      "passed": true,
+      "observed": {
+        "synthetic_snapshot_parsed": true,
+        "total_utilization_not_attributed": true,
+        "actual_train_stage_brackets_fit_group": true,
+        "gpu_calls": 0
+      }
+    },
+    {
+      "name": "candidate_unchanged",
+      "passed": true,
+      "observed": {
+        "sha256": "9170eb99829aeed0f43aad9d1563144c3cb104d426cc051d4ea14e324ff5e522",
+        "unchanged": true
+      }
+    }
+  ],
+  "passed": [
+    "preflight_tamper",
+    "review_missing",
+    "no_human",
+    "source_config_tamper",
+    "model_data_tamper",
+    "isolation_failure",
+    "direct_worker",
+    "budget_history",
+    "synthetic_boundary",
+    "no_real_training_lock",
+    "sparsebn_cleanup",
+    "disk_guard",
+    "gpu_snapshot_and_group_markers",
+    "candidate_unchanged"
+  ],
+  "gpu_calls": 0,
+  "real_model_forward": 0,
+  "optimizer_updates": 0,
+  "cpu_seconds_self": 15.128782,
+  "cpu_seconds_children": 13.063651,
+  "wall_seconds": 26.549241981003433,
+  "limitations": "fixture substitutes external review, human and GPU boundary only; no actual training; short/reaped descendants may be undercounted"
+}

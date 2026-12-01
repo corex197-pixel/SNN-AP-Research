@@ -5,6 +5,7 @@ from torch.nn import functional as F
 from torch.utils.data import DataLoader,Subset
 from spikingjelly.activation_based import functional
 from sampling import epoch_order
+from runtime import clear_ephemeral
 
 def fit_group(model,dataset,group,save_checkpoint,guard):
  if group not in ('A2','B2','B3'):raise ValueError('unknown group')
@@ -32,7 +33,7 @@ def fit_group(model,dataset,group,save_checkpoint,guard):
    if not grads or not all(bool(torch.isfinite(g).all()) for g in grads) or not any(bool((g!=0).any()) for g in grads):raise FloatingPointError('nonfinite, missing or zero gradients before update')
    old=scaler.get_scale();scaler.step(optimizer);scaler.update();skip=scaler.get_scale()<old;skips+=int(skip);success+=int(not skip)
    if skip:raise FloatingPointError('unexpected AMP skipped step; stopped')
-   loss_total+=float(loss.detach())*len(y);correct+=int((z.mean(0).argmax(1)==y).sum());seen.extend(ids.tolist());functional.reset_net(model);torch.cuda.synchronize();timing['training_compute_seconds']+=time.monotonic()-t;num_batches+=1
+   loss_total+=float(loss.detach())*len(y);correct+=int((z.mean(0).argmax(1)==y).sum());seen.extend(ids.tolist());functional.reset_net(model);clear_ephemeral(model);torch.cuda.synchronize();timing['training_compute_seconds']+=time.monotonic()-t;num_batches+=1
   if seen!=order['used'] or len(seen)!=44800 or num_batches!=175 or len(order['dropped'])!=200:raise RuntimeError('sample order/count mismatch')
   current=model.state_dict()
   if any(not torch.equal(current[n].detach().cpu(),v) for n,v in threshold.items()):raise RuntimeError('threshold changed')

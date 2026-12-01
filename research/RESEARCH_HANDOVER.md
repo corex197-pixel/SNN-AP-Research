@@ -62,3 +62,8 @@ EXP-035-BATCH-DIAG-001 COMPLETED：首个已观察差异 conv3.conv，conv4.acti
 ## ROUND-045 交接
 
 PRE-002 原始证据及对象级审核见 EXP-035-INTEGRATION-006/PREFLIGHT_AUDIT.md；训练入口和 CPU 证据见 TRAINING_ENTRY_REPORT.md。独立训练审核文件尚不存在，原候选锁未改；训练需理论研究员审核和新资源授权，EXP-035 BLOCKED。
+
+
+## ROUND-045 训练入口有限收尾
+
+训练入口已在 Landlock 后设置线程数 2、TF32 和 benchmark 关闭，每次正常更新 reset 后清理 SparseBN 临时状态；组边界记录设备总体负载，启动前磁盘至少 3 GiB。v8 测试模块遮蔽失败保留，v9 14 项通过；见 EXP-035-INTEGRATION-006/FINISHING_REPORT.md 和 REVIEW_REQUIREMENTS.md，等待真实独立审核与新授权，不启动训练。

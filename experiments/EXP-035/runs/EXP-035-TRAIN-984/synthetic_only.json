@@ -1,0 +1,11 @@
+{
+  "real_model_calls": 0,
+  "formal_training": false,
+  "result": {
+    "boundary": "synthetic only",
+    "real_model_calls": 0,
+    "training_epochs": 0,
+    "actual_train_stage": "/home/hym/keyan1/experiments/ROUND-045/train_stage.py",
+    "actual_training_engine": "/home/hym/keyan1/experiments/ROUND-045/training.py"
+  }
+}

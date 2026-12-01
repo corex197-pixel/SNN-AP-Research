@@ -8,6 +8,7 @@ from policy import restrict,denied_paths,PROTECTED
 from model_loader import FILES
 from isolated_data import TrainDataset
 from train_stage import run as train_run
+from runtime import configure_runtime
 class Probe(Dataset):
  def __init__(self,d):self.d=d
  def __len__(self):return len(self.d)
@@ -34,8 +35,9 @@ def run(out,rid,backend,auth=None):
   workers[str(int(wid[0]))]={'pid':int(pid[0]),'id':int(sid[0]),'denials':json.loads(denials[0])}
   if len(workers)==4:break
  del dl
+ runtime_configuration=configure_runtime()
  if len(main)!=8 or len(workers)!=4 or any(x['errno']!=13 for x in main) or any(len(v['denials'])!=8 or any(x['errno']!=13 for x in v['denials']) for v in workers.values()):raise PermissionError('isolation check failed')
- write(out/'worker_isolation.json',{'policy':pol,'before':before,'after':after,'main_denials':main,'workers':workers});result=backend(rid,lambda:None,auth['config_sha256'] if auth else 'SYNTHETIC',auth['review_commit'] if auth else 'SYNTHETIC',train)
+ write(out/'worker_isolation.json',{'policy':pol,'before':before,'after':after,'main_denials':main,'workers':workers,'runtime_configuration':runtime_configuration});result=backend(rid,lambda:None,auth['config_sha256'] if auth else 'SYNTHETIC',auth['review_commit'] if auth else 'SYNTHETIC',train)
  if backend is not train_run:write(out/'synthetic_only.json',{'real_model_calls':0,'formal_training':False,'result':result})
  return result
 if __name__=='__main__':

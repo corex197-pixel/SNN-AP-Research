@@ -1,0 +1,32 @@
+{
+  "round": "ROUND-045",
+  "cpu_budget_seconds": 1200,
+  "prior_known_test_seconds": 177.58010800000002,
+  "prior_audit_seconds": 1.419253266,
+  "new_tests": [
+    {
+      "path": "experiments/EXP-035/runs/EXP-035-INTEGRATION-006/training_entry_cpu_tests_v8.json",
+      "cpu_seconds_self": 15.266271999999999,
+      "cpu_seconds_children": 13.197396,
+      "passed": 12,
+      "failed": [
+        "sparsebn_cleanup",
+        "gpu_snapshot_and_group_markers"
+      ]
+    },
+    {
+      "path": "experiments/EXP-035/runs/EXP-035-INTEGRATION-006/training_entry_cpu_tests_v9.json",
+      "cpu_seconds_self": 15.128782,
+      "cpu_seconds_children": 13.063651,
+      "passed": 14,
+      "failed": []
+    }
+  ],
+  "known_cumulative_cpu_seconds": 235.65546226600003,
+  "limitations": "not a complete process-tree meter; standalone commands/imports and short-lived or reaped descendants may be missing",
+  "gpu_calls": 0,
+  "real_model_forward": 0,
+  "backward": 0,
+  "optimizer_steps": 0,
+  "training_epochs": 0
+}

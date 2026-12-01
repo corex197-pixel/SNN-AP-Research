@@ -1,7 +1,7 @@
 """Fail-closed fixed evidence / source / independent-review verification."""
 import json,hashlib,re,subprocess
 from pathlib import Path
-ROOT=Path(__file__).resolve().parents[2];BASE=ROOT/'experiments/EXP-035/runs/EXP-035-INTEGRATION-006';RUN=ROOT/'experiments/EXP-035/runs/EXP-035-PREFLIGHT-002';CONFIG=ROOT/'experiments/EXP-035/config.json';MANIFEST=BASE/'training_source_manifest_v7.json';CPU=BASE/'training_entry_cpu_tests_v7.json';REVIEW=BASE/'independent_training_review.json';BRANCH='research/round-045-formal-training-entry';CANDIDATE='9170eb99829aeed0f43aad9d1563144c3cb104d426cc051d4ea14e324ff5e522';ARCHIVE_COMMIT='71f1c8dbe329b9544785865c43016b5be3176851'
+ROOT=Path(__file__).resolve().parents[2];BASE=ROOT/'experiments/EXP-035/runs/EXP-035-INTEGRATION-006';RUN=ROOT/'experiments/EXP-035/runs/EXP-035-PREFLIGHT-002';CONFIG=ROOT/'experiments/EXP-035/config.json';MANIFEST=BASE/'training_source_manifest_v9.json';CPU=BASE/'training_entry_cpu_tests_v9.json';REVIEW=BASE/'independent_training_review.json';BRANCH='research/round-045-formal-training-entry';CANDIDATE='9170eb99829aeed0f43aad9d1563144c3cb104d426cc051d4ea14e324ff5e522';ARCHIVE_COMMIT='71f1c8dbe329b9544785865c43016b5be3176851'
 def sha(path):
  h=hashlib.sha256()
  with Path(path).open('rb') as f:
