@@ -3,7 +3,7 @@ import json,time,os,random
 from pathlib import Path
 import torch,numpy as np
 from models.submodules.layers import SparseConv2d,SparseBN
-from model_loader import load,sha,FILES
+from model_loader import load,sha,FILES,ROOT
 from isolated_data import TrainDataset
 from training import fit_group
 from checkpoint import atomic_save,output_path
@@ -11,7 +11,7 @@ from checkpoint import atomic_save,output_path
 def run(run_id,guard,config_sha,code_sha):
  # Caller must establish stage-specific admission, TTY approval and Landlock first.
  if torch.cuda.device_count()!=1:raise RuntimeError('exactly one authorized GPU required')
- train=TrainDataset();before={g:sha(Path(FILES[g][0])) for g in FILES};reports={};calls={'manual':0};old_conv=SparseConv2d.penalize;old_bn=SparseBN.penalize
+ train=TrainDataset();before={g:sha(ROOT/FILES[g][0]) for g in FILES};reports={};calls={'manual':0};old_conv=SparseConv2d.penalize;old_bn=SparseBN.penalize
  def forbidden(*a,**k):calls['manual']+=1;raise RuntimeError('manual sparse update prohibited')
  SparseConv2d.penalize=forbidden;SparseBN.penalize=forbidden
  try:
@@ -23,7 +23,7 @@ def run(run_id,guard,config_sha,code_sha):
    if calls['manual']!=0 or len(result['epochs'])!=5 or len(records)!=5:raise RuntimeError('incomplete group or forbidden update')
    inference=atomic_save(run_id,group+'/epoch-005-inference.pth',{'group':group,'epoch':5,'model':{n:v.detach().cpu() for n,v in m.state_dict().items()},'parent_sha256':ident['sha256'],'config_sha256':config_sha,'code_sha':code_sha})
    reports[group]={'result':result,'recovery':records,'inference':inference,'parent':ident};del m;torch.cuda.empty_cache()
-  after={g:sha(Path(FILES[g][0])) for g in FILES}
+  after={g:sha(ROOT/FILES[g][0]) for g in FILES}
   if before!=after:raise RuntimeError('fixed parent changed')
   p=output_path(run_id,'training_manifest.json');p.parent.mkdir(parents=True,exist_ok=True)
   with p.open('x') as f:json.dump({'groups':reports,'manual_calls':calls['manual'],'parent_sha_before':before,'parent_sha_after':after},f,indent=2)
