@@ -73,7 +73,8 @@ def verify_identity():
   if sha(ROOT/path)!=h:raise PermissionError('model identity '+name)
  if sha(ROOT/'experiments/EXP-035/data/train.npz')!='adc25cc0aa6e14ade6e1900573f96fa8e28da0cf8d9475f3f17234b0290be69d':raise PermissionError('train identity')
  contract=json.loads(CONTRACT.read_text());
- if contract['phase']!='GPU_OBJECT_PREFLIGHT' or len(set(contract['checks']))!=13 or contract['sample_protocol']['amp_update']!='first 256 train IDs, fixed historical training transform; two consecutive temporary updates per A2 B2 B3 and replay second from real disk':raise PermissionError('preflight contract malformed')
+ parent_contract=ROOT/'experiments/EXP-035/runs/EXP-035-INTEGRATION-003/preflight_contract.json';parent=json.loads(parent_contract.read_text())
+ if contract.get('parent_contract_sha256')!=sha(parent_contract) or set(contract.get('checks',[]))!=set(parent['checks'])|{'isolated_amp_overflow_skip_and_scale'} or contract.get('sample_protocol')!=parent['sample_protocol'] or contract.get('tolerances')!=parent['tolerances'] or contract.get('phase')!='GPU_OBJECT_PREFLIGHT':raise PermissionError('preflight contract inheritance mismatch')
  return {'source_sha256':sha(MANIFEST),'config_sha256':sha(CONFIG),'contract_sha256':sha(CONTRACT)}
 
 def run(service,run_id,commit,uuid,gpu_cap,cpu_cap):
