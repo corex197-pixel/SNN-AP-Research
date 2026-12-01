@@ -67,6 +67,9 @@ def verify_identity():
  return {'source_sha256':sha(MANIFEST),'config_sha256':sha(CONFIG),'contract_sha256':sha(CONTRACT)}
 
 def run(service,run_id,commit,uuid,gpu_cap,cpu_cap):
+ cpu0=resource.getrusage(resource.RUSAGE_SELF);child0=resource.getrusage(resource.RUSAGE_CHILDREN)
+ def prior_cpu():
+  c=resource.getrusage(resource.RUSAGE_SELF);k=resource.getrusage(resource.RUSAGE_CHILDREN);return c.ru_utime+c.ru_stime-cpu0.ru_utime-cpu0.ru_stime+k.ru_utime+k.ru_stime-child0.ru_utime-child0.ru_stime
  if not (0<gpu_cap<=600 and 0<cpu_cap<=1200):raise PermissionError('invalid separately approved preflight budget')
  out=safe_output(run_id);persistent=service.ledger_path()
  if persistent.exists():raise PermissionError('prior preflight ledger exists; audit and explicit new authorization required')
@@ -74,10 +77,13 @@ def run(service,run_id,commit,uuid,gpu_cap,cpu_cap):
  ident=verify_identity();service.remote(commit,[CONFIG,CONTRACT,MANIFEST,CPU]);cpu_evidence=json.loads(CPU.read_text());service.verify_cpu(cpu_evidence);ident['cpu_evidence_sha256']=sha(CPU)
  challenge='APPROVE EXP-035 PREFLIGHT '+commit+' '+ident['source_sha256']+' '+ident['config_sha256']+' '+ident['contract_sha256']+' '+ident['cpu_evidence_sha256']+' '+uuid+' '+str(gpu_cap)+' '+str(cpu_cap)
  if not service.confirm(challenge):raise PermissionError('human preflight authorization missing')
- service.gpu(uuid);write_exclusive(persistent,{'state':'RUNNING','run_id':run_id,'review_commit':commit,'gpu_cap':gpu_cap,'cpu_cap':cpu_cap,'prior_ledgers':['experiments/EXP-035/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-001/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-002/resource_ledger.json'],'created_unix':time.time()});out.mkdir(exist_ok=False);write_exclusive(out/'preflight_authorization.json',{'scope':'GPU object preflight only; no formal training or validation','review_commit':commit,'identity':ident,'gpu_uuid':uuid,'gpu_cap':gpu_cap,'cpu_cap':cpu_cap,'authorization':service.authorization_source})
+ if prior_cpu()>=cpu_cap:raise TimeoutError('CPU budget exhausted before GPU check')
+ start=time.monotonic();service.gpu(uuid);
+ if prior_cpu()>=cpu_cap or time.monotonic()-start>=gpu_cap:raise TimeoutError('budget exhausted during GPU check')
+ write_exclusive(persistent,{'state':'RUNNING','run_id':run_id,'review_commit':commit,'gpu_cap':gpu_cap,'cpu_cap':cpu_cap,'prior_ledgers':['experiments/EXP-035/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-001/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-002/resource_ledger.json'],'created_unix':time.time()});out.mkdir(exist_ok=False);write_exclusive(out/'preflight_authorization.json',{'scope':'GPU object preflight only; no formal training or validation','review_commit':commit,'identity':ident,'gpu_uuid':uuid,'gpu_cap':gpu_cap,'cpu_cap':cpu_cap,'authorization':service.authorization_source})
  # Mutable ledger is per attempt, independently bound to prior immutable audit records.
  ledger={'history_ledgers':['experiments/EXP-035/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-001/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-002/resource_ledger.json'],'stage':'RUNNING','gpu_wall_cap':gpu_cap,'cpu_cap':cpu_cap,'start_unix':time.time()};write_exclusive(out/'budget_started.json',ledger)
- temp=Path('/tmp')/('exp035-'+run_id.lower());temp.mkdir(mode=0o700,exist_ok=False);env=os.environ.copy();env.update(CUDA_VISIBLE_DEVICES=uuid,TMPDIR=str(temp),CUPY_CACHE_DIR=str(temp/'cupy-cache'),CUPY_CACHE_IN_MEMORY='1',OMP_NUM_THREADS='1',OPENBLAS_NUM_THREADS='1');start=time.monotonic();before=resource.getrusage(resource.RUSAGE_CHILDREN);p=service.child(out,run_id,env);log=(out/'preflight.log').open('x')
+ temp=Path('/tmp')/('exp035-'+run_id.lower());temp.mkdir(mode=0o700,exist_ok=False);env=os.environ.copy();env.update(CUDA_VISIBLE_DEVICES=uuid,TMPDIR=str(temp),CUPY_CACHE_DIR=str(temp/'cupy-cache'),CUPY_CACHE_IN_MEMORY='1',OMP_NUM_THREADS='1',OPENBLAS_NUM_THREADS='1');p=service.child(out,run_id,env);log=(out/'preflight.log').open('x')
  def output():
   for line in p.stdout:log.write(line);log.flush();print(line,end='',flush=True)
  thread=threading.Thread(target=output,daemon=True);thread.start();timeout=None
@@ -87,15 +93,15 @@ def run(service,run_id,commit,uuid,gpu_cap,cpu_cap):
    if time.monotonic()-start>=gpu_cap:timeout='gpu_wall';break
    try:
     proc=psutil.Process(p.pid);members=[proc]+proc.children(recursive=True);used=sum(q.cpu_times().user+q.cpu_times().system for q in members if q.is_running())
-    if used>=cpu_cap:timeout='cpu';break
+    if prior_cpu()+used>=cpu_cap:timeout='cpu';break
    except (psutil.Error,ProcessLookupError):pass
    time.sleep(.25)
   if timeout:os.killpg(p.pid,signal.SIGTERM)
   try:rc=p.wait(timeout=5)
   except subprocess.TimeoutExpired:os.killpg(p.pid,signal.SIGKILL);rc=p.wait()
  finally:thread.join(timeout=2);log.close()
- after=resource.getrusage(resource.RUSAGE_CHILDREN);wall=time.monotonic()-start;cpu=after.ru_utime+after.ru_stime-before.ru_utime-before.ru_stime
- write_exclusive(out/'budget_finished.json',{'stage':'FINISHED','exit_code':rc,'timeout':timeout,'gpu_wall_seconds':wall,'measured_cpu_seconds':cpu,'limitations':'live polling may miss short or already reaped grandchildren; setup, identity, authorization and GPU query excluded','prior_ledgers':ledger['history_ledgers']})
+ wall=time.monotonic()-start;cpu=prior_cpu()
+ write_exclusive(out/'budget_finished.json',{'stage':'FINISHED','exit_code':rc,'timeout':timeout,'gpu_wall_seconds':wall,'measured_cpu_seconds':cpu,'limitations':'includes supervisor, setup and waited child; polling may miss short or already reaped grandchildren','prior_ledgers':ledger['history_ledgers']})
  ledger_done={'state':'FINISHED','run_id':run_id,'exit_code':rc,'timeout':timeout,'gpu_wall_used':wall,'cpu_measured':cpu,'gpu_cap':gpu_cap,'cpu_cap':cpu_cap,'prior_ledgers':ledger['history_ledgers'],'limitations':'partial CPU count; active ledger on interruption blocks retry'};tmp=persistent.with_suffix('.tmp');write_exclusive(tmp,ledger_done);os.replace(tmp,persistent)
  if rc or timeout:raise RuntimeError('preflight failed; no automatic retry')
  return {'output':str(out),'exit_code':rc,'gpu_wall_seconds':wall,'cpu_seconds_measured':cpu}
