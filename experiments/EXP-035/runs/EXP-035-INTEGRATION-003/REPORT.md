@@ -17,3 +17,8 @@
 所有 CPU 测试输出的 `SYNTHETIC_TEST_ONLY` 记录仅供测试；不代表人工预检授权或任何模型性能证据。源码静态编译一度发现 SOP 函数声明语法错误，已记录并修正；一次复测因模拟 Run ID 重复被独占保护拒绝，已记录并使用新编号。完整日志和先前各次测试保留。核查发现 CuPy 位于专用虚拟环境，因此限定白名单已包含该具体 site-packages 和系统运行时目录；未来实际 GPU 仍需验证。
 
 固定身份及资源详见 `source_identity_manifest.json`、`preflight_contract.json`、`resource_ledger.json`。本轮 CPU 各次成功测试的可计量部分相加并不包含失败、导入及所有子进程；不得当作精确累计。未重建数据、重新剪枝或修改固定模型、历史锁和历史实验结果。PD-TKD 保持 STOPPED，H-033/H-034/H-035 UNTESTED。
+
+
+## 真实远程无授权拒绝
+
+真实生产监督器在远程分支提交 `327ddacebff297bfbf7389fe4de5091da966769b` 上核验身份与 CPU 证据后，因无交互终端人工确认而拒绝，退出码 2；没有调用 GPU 查询、创建真实预检目录或读取受保护数据。此记录绑定的是上述结果提交；后续元数据提交改变分支 HEAD，须以最新审核提交重新核验。见 `real_remote_noauth_test.json`。

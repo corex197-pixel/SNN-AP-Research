@@ -67,8 +67,8 @@
       "tests": 17
     }
   ],
-  "measured_cpu_total_partial": 175.38588099999998,
-  "unmeasured": "module imports, failed duplicate-run test, Git, shell, extra identity checks, short-lived or unreaped grandchildren; measured values are not an exact total",
+  "measured_cpu_total_partial": 196.608061,
+  "unmeasured": "module imports, failed duplicate-run test, Git, shell, extra identity checks, short-lived or unreaped grandchildren; measured values are not an exact total; final remote recheck and parent process overhead excluded",
   "prior_ledger_paths": [
     "experiments/EXP-035/resource_ledger.json",
     "experiments/EXP-035/runs/EXP-035-INTEGRATION-001/resource_ledger.json",
@@ -79,5 +79,6 @@
   "real_model_backwards": 0,
   "optimizer_updates": 0,
   "training_epochs": 0,
-  "validation_performance_evaluations": 0
+  "validation_performance_evaluations": 0,
+  "real_remote_noauth_reaped_child_cpu_seconds": 21.22218
 }
