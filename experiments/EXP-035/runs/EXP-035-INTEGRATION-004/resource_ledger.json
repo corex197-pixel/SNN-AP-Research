@@ -26,18 +26,19 @@
       "scope": "CPU supervisor and waited children; may omit short-lived descendants"
     }
   ],
-  "measured_cpu_seconds_partial": 49.30040626899999,
+  "measured_cpu_seconds_partial": 70.58883426899999,
   "prior_resource_ledgers": [
     "experiments/EXP-035/resource_ledger.json",
     "experiments/EXP-035/runs/EXP-035-INTEGRATION-001/resource_ledger.json",
     "experiments/EXP-035/runs/EXP-035-INTEGRATION-002/resource_ledger.json",
     "experiments/EXP-035/runs/EXP-035-INTEGRATION-003/resource_ledger.json"
   ],
-  "limitations": "imports, static checks, Git, production identity rechecks and some short-lived child processes excluded; not exact cumulative CPU",
+  "limitations": "imports, static checks, Git, production identity rechecks and some short-lived child processes excluded; not exact cumulative CPU; remote no-auth test parent overhead excluded",
   "gpu_seconds": 0,
   "real_model_forward": 0,
   "real_model_backward": 0,
   "optimizer_updates": 0,
   "formal_epochs": 0,
-  "validation_performance_evaluations": 0
+  "validation_performance_evaluations": 0,
+  "real_remote_noauth_reaped_child_cpu_seconds": 21.288428
 }

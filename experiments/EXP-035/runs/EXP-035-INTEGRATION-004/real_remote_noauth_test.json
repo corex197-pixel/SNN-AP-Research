@@ -1,0 +1,11 @@
+{
+  "test": "actual production supervisor on real remote without TTY",
+  "review_commit": "1f203857ec5bdd542503bbc953f9c98a902019b3",
+  "exit_code": 2,
+  "stderr": "/home/heiyuming/.local/lib/python3.11/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models\n  warnings.warn(f\"Importing from {__name__} is deprecated, please import via timm.models\", FutureWarning)\nPermissionError: human preflight authorization missing\n",
+  "passed": true,
+  "gpu_query": false,
+  "protected_data_read": false,
+  "wall_seconds": 10.38523668423295,
+  "reaped_child_cpu_seconds": 21.288428
+}
