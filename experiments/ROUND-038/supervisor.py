@@ -1,7 +1,7 @@
 """One-shot EXP-035 GPU preflight supervisor; no test mode in production CLI."""
 import os,sys,json,time,hashlib,subprocess,resource,signal,threading,re
 from pathlib import Path
-ROOT=Path(__file__).resolve().parents[2];RUN=ROOT/'experiments/EXP-035/runs/EXP-035-INTEGRATION-003';CONFIG=ROOT/'experiments/EXP-035/config.json';CONTRACT=RUN/'preflight_contract.json';MANIFEST=RUN/'source_identity_manifest.json';CPU=RUN/'cpu_entry_tests.json';BRANCH='research/round-038-production-preflight'
+ROOT=Path(__file__).resolve().parents[2];RUN=ROOT/'experiments/EXP-035/runs/EXP-035-INTEGRATION-004';CONFIG=ROOT/'experiments/EXP-035/config.json';CONTRACT=RUN/'preflight_contract.json';MANIFEST=RUN/'source_identity_manifest.json';CPU=RUN/'cpu_entry_tests.json';BRANCH='research/round-039-preflight-coverage'
 def sha(p):
  h=hashlib.sha256()
  with Path(p).open('rb') as f:
@@ -67,7 +67,7 @@ def verify_identity():
   if sha(ROOT/path)!=h:raise PermissionError('model identity '+name)
  if sha(ROOT/'experiments/EXP-035/data/train.npz')!='adc25cc0aa6e14ade6e1900573f96fa8e28da0cf8d9475f3f17234b0290be69d':raise PermissionError('train identity')
  contract=json.loads(CONTRACT.read_text());
- if contract['phase']!='GPU_OBJECT_PREFLIGHT' or len(set(contract['checks']))!=12 or contract['sample_protocol']['amp_update']!='first 256 train IDs, fixed historical training transform; two consecutive temporary updates per A2 B2 B3 and replay second from real disk':raise PermissionError('preflight contract malformed')
+ if contract['phase']!='GPU_OBJECT_PREFLIGHT' or len(set(contract['checks']))!=13 or contract['sample_protocol']['amp_update']!='first 256 train IDs, fixed historical training transform; two consecutive temporary updates per A2 B2 B3 and replay second from real disk':raise PermissionError('preflight contract malformed')
  return {'source_sha256':sha(MANIFEST),'config_sha256':sha(CONFIG),'contract_sha256':sha(CONTRACT)}
 
 def run(service,run_id,commit,uuid,gpu_cap,cpu_cap):
@@ -84,9 +84,9 @@ def run(service,run_id,commit,uuid,gpu_cap,cpu_cap):
  if prior_cpu()>=cpu_cap:raise TimeoutError('CPU budget exhausted before GPU check')
  start=time.monotonic();service.gpu(uuid);
  if prior_cpu()>=cpu_cap or time.monotonic()-start>=gpu_cap:raise TimeoutError('budget exhausted during GPU check')
- token=os.urandom(32);token_hash=hashlib.sha256(token).hexdigest();write_exclusive(persistent,{'state':'RUNNING','run_id':run_id,'review_commit':commit,'gpu_cap':gpu_cap,'cpu_cap':cpu_cap,'prior_ledgers':['experiments/EXP-035/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-001/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-002/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-003/resource_ledger.json'],'created_unix':time.time()});out.mkdir(exist_ok=False);write_exclusive(out/'preflight_authorization.json',{'scope':'GPU object preflight only; no formal training or validation','review_commit':commit,'identity':ident,'gpu_uuid':uuid,'gpu_cap':gpu_cap,'cpu_cap':cpu_cap,'authorization':service.authorization_source,'control_token_sha256':token_hash})
+ token=os.urandom(32);token_hash=hashlib.sha256(token).hexdigest();write_exclusive(persistent,{'state':'RUNNING','run_id':run_id,'review_commit':commit,'gpu_cap':gpu_cap,'cpu_cap':cpu_cap,'prior_ledgers':['experiments/EXP-035/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-001/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-002/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-003/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-004/resource_ledger.json'],'created_unix':time.time()});out.mkdir(exist_ok=False);write_exclusive(out/'preflight_authorization.json',{'scope':'GPU object preflight only; no formal training or validation','review_commit':commit,'identity':ident,'gpu_uuid':uuid,'gpu_cap':gpu_cap,'cpu_cap':cpu_cap,'authorization':service.authorization_source,'control_token_sha256':token_hash})
  # Mutable ledger is per attempt, independently bound to prior immutable audit records.
- ledger={'history_ledgers':['experiments/EXP-035/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-001/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-002/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-003/resource_ledger.json'],'stage':'RUNNING','gpu_wall_cap':gpu_cap,'cpu_cap':cpu_cap,'start_unix':time.time()};write_exclusive(out/'budget_started.json',ledger)
+ ledger={'history_ledgers':['experiments/EXP-035/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-001/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-002/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-003/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-004/resource_ledger.json'],'stage':'RUNNING','gpu_wall_cap':gpu_cap,'cpu_cap':cpu_cap,'start_unix':time.time()};write_exclusive(out/'budget_started.json',ledger)
  temp=Path('/tmp')/('exp035-'+run_id.lower());temp.mkdir(mode=0o700,exist_ok=False);env=os.environ.copy();env.update(CUDA_VISIBLE_DEVICES=uuid,TMPDIR=str(temp),CUPY_CACHE_DIR=str(temp/'cupy-cache'),CUPY_CACHE_IN_MEMORY='1',OMP_NUM_THREADS='1',OPENBLAS_NUM_THREADS='1');readfd,writefd=os.pipe();env['ROUND038_CONTROL_FD']=str(readfd)
  try:
   p=service.child(out,run_id,env,readfd)
@@ -114,6 +114,10 @@ def run(service,run_id,commit,uuid,gpu_cap,cpu_cap):
  write_exclusive(out/'budget_finished.json',{'stage':'FINISHED','exit_code':rc,'timeout':timeout,'gpu_wall_seconds':wall,'measured_cpu_seconds':cpu,'limitations':'includes supervisor, setup and waited child; polling may miss short or already reaped grandchildren','prior_ledgers':ledger['history_ledgers']})
  ledger_done={'state':'FINISHED','run_id':run_id,'exit_code':rc,'timeout':timeout,'gpu_wall_used':wall,'cpu_measured':cpu,'gpu_cap':gpu_cap,'cpu_cap':cpu_cap,'prior_ledgers':ledger['history_ledgers'],'limitations':'partial CPU count; active ledger on interruption blocks retry'};tmp=persistent.with_suffix('.tmp');write_exclusive(tmp,ledger_done);os.replace(tmp,persistent)
  if rc or timeout:raise RuntimeError('preflight failed; no automatic retry')
+ if service.authorization_source=='interactive exact challenge':
+  from finalizer import bind
+  candidate=bind(out,json.loads(CONTRACT.read_text()),json.loads((out/'preflight_authorization.json').read_text()),persistent)
+  write_exclusive(out/'candidate_training_admission_lock.json',candidate)
  return {'output':str(out),'exit_code':rc,'gpu_wall_seconds':wall,'cpu_seconds_measured':cpu}
 if __name__=='__main__':
  if len(sys.argv)!=6:raise SystemExit('usage: supervisor.py RUN_ID REVIEW_COMMIT GPU_UUID GPU_SECONDS CPU_SECONDS')
