@@ -166,7 +166,7 @@
     },
     {
       "path": "experiments/ROUND-038/cpu_integration_tests.py",
-      "sha256": "36e19c21571be793a82b91edd4e3fea38170e3e2175fed4b42802480780d39ea"
+      "sha256": "b673bb12fa572b54823d5831cb0d290f2d2b42ede3778fee9cf774c2a5651f30"
     },
     {
       "path": "experiments/ROUND-038/cpu_worker.py",
@@ -178,11 +178,11 @@
     },
     {
       "path": "experiments/ROUND-038/supervisor.py",
-      "sha256": "5cb41d4879d1c6d29b8b9fb5c98585900899b3ca31fcbc130e4c763ed932e1ff"
+      "sha256": "73345e03063a319ce86c9c8d557faf348feb9d2c959ddcaca6b0f666d225ffb4"
     },
     {
       "path": "experiments/ROUND-038/worker.py",
-      "sha256": "f23e11c4f5ab78281bdc1852afc0ebf547a418c73962228794d37bd6491ee733"
+      "sha256": "719a82897a737f85ed75877e38ca91ca7a0d7dffa73b4e3955a9e8236a2fd707"
     },
     {
       "path": "experiments/ROUND-038/workload.py",
