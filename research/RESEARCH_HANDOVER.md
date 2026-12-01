@@ -42,3 +42,8 @@ ROUND-039 EXP-035-INTEGRATION-004：定向补丁和 CPU 回归已归档；恢复
 ## ROUND-040 交接
 
 EXP-035-PREFLIGHT-001 失败原始证据与原持久账本已归档；尾批误差数值原先未保存、原因未知。D0—D3 固定诊断合同和 CPU 工程证据见 experiments/EXP-035/runs/EXP-035-DIAG-PREP-001/；真实 GPU 工作尚未运行，需审核固定代码身份并由负责人单独授权。EXP-035 BLOCKED；H-033/034/035 UNTESTED；DEC-033 停止 PD-TKD 仍有效。
+
+
+## ROUND-042 交接
+
+EXP-035-BATCH-DIAG-001 COMPLETED：首个已观察差异 conv3.conv，conv4.activation 样本 0 第四步一处脉冲翻转；根因未定。读取 DIAG-AUDIT-001/REPORT.md、D2_layers.csv、ADMISSION_DRAFT.md；原 1e-5 预检仍失败，EXP-035 BLOCKED。等待理论研究员审查与新批准，勿自动重新运行 GPU。

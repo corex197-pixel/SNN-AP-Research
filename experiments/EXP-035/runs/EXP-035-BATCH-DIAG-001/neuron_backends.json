@@ -1,0 +1,11 @@
+{
+  "backends": {
+    "static_conv.activation": "cupy",
+    "conv1.activation": "cupy",
+    "activation2": "cupy",
+    "conv3.activation": "cupy",
+    "conv4.activation": "cupy",
+    "activation5": "cupy",
+    "activation_fc1": "cupy"
+  }
+}

@@ -1,0 +1,421 @@
+{
+  "mean_repeat": {
+    "left": {
+      "shape": [
+        3,
+        10
+      ],
+      "dtype": "float32",
+      "nan": 0,
+      "posinf": 0,
+      "neginf": 0,
+      "finite": true
+    },
+    "right": {
+      "shape": [
+        3,
+        10
+      ],
+      "dtype": "float32",
+      "nan": 0,
+      "posinf": 0,
+      "neginf": 0,
+      "finite": true
+    },
+    "max_abs": 0.0,
+    "normalized": 0.0,
+    "per_sample_max_abs": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "exact": true
+  },
+  "time_repeat": {
+    "left": {
+      "shape": [
+        3,
+        4,
+        10
+      ],
+      "dtype": "float32",
+      "nan": 0,
+      "posinf": 0,
+      "neginf": 0,
+      "finite": true
+    },
+    "right": {
+      "shape": [
+        3,
+        4,
+        10
+      ],
+      "dtype": "float32",
+      "nan": 0,
+      "posinf": 0,
+      "neginf": 0,
+      "finite": true
+    },
+    "max_abs": 0.0,
+    "normalized": 0.0,
+    "per_sample_max_abs": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "exact": true
+  },
+  "initial_reset_state": {
+    "static_conv.activation": {
+      "kind": "scalar",
+      "value": 0.0,
+      "finite": true
+    },
+    "conv1.activation": {
+      "kind": "scalar",
+      "value": 0.0,
+      "finite": true
+    },
+    "activation2": {
+      "kind": "scalar",
+      "value": 0.0,
+      "finite": true
+    },
+    "conv3.activation": {
+      "kind": "scalar",
+      "value": 0.0,
+      "finite": true
+    },
+    "conv4.activation": {
+      "kind": "scalar",
+      "value": 0.0,
+      "finite": true
+    },
+    "activation5": {
+      "kind": "scalar",
+      "value": 0.0,
+      "finite": true
+    },
+    "activation_fc1": {
+      "kind": "scalar",
+      "value": 0.0,
+      "finite": true
+    }
+  },
+  "after_original_forward_state": {
+    "static_conv.activation": {
+      "kind": "tensor",
+      "status": {
+        "shape": [
+          3,
+          256,
+          32,
+          32
+        ],
+        "dtype": "float32",
+        "nan": 0,
+        "posinf": 0,
+        "neginf": 0,
+        "finite": true
+      },
+      "sha256": "ac28b77f6dafb5ddcf660a91a8293d0b4b61a24766e077e4968857ed1d0192d6"
+    },
+    "conv1.activation": {
+      "kind": "tensor",
+      "status": {
+        "shape": [
+          3,
+          256,
+          32,
+          32
+        ],
+        "dtype": "float32",
+        "nan": 0,
+        "posinf": 0,
+        "neginf": 0,
+        "finite": true
+      },
+      "sha256": "55e9e5e2746f9c8ee444d31ccc75508dfc33d3bf7dd82a65d41c6143124584df"
+    },
+    "activation2": {
+      "kind": "tensor",
+      "status": {
+        "shape": [
+          3,
+          256,
+          32,
+          32
+        ],
+        "dtype": "float32",
+        "nan": 0,
+        "posinf": 0,
+        "neginf": 0,
+        "finite": true
+      },
+      "sha256": "70e75c7bdc72fd8a5cd10f5671ffd66fb037b3c4fddca2932977033f176d3f19"
+    },
+    "conv3.activation": {
+      "kind": "tensor",
+      "status": {
+        "shape": [
+          3,
+          256,
+          16,
+          16
+        ],
+        "dtype": "float32",
+        "nan": 0,
+        "posinf": 0,
+        "neginf": 0,
+        "finite": true
+      },
+      "sha256": "09f83f96d01aa47d1d6f0bffed4ed27225b7399b4fb3356c35e80b0f26853d8b"
+    },
+    "conv4.activation": {
+      "kind": "tensor",
+      "status": {
+        "shape": [
+          3,
+          256,
+          16,
+          16
+        ],
+        "dtype": "float32",
+        "nan": 0,
+        "posinf": 0,
+        "neginf": 0,
+        "finite": true
+      },
+      "sha256": "031e25c961bccd22103e539b372b196538c18717507cc02b3f7c527e0e32b08f"
+    },
+    "activation5": {
+      "kind": "tensor",
+      "status": {
+        "shape": [
+          3,
+          256,
+          16,
+          16
+        ],
+        "dtype": "float32",
+        "nan": 0,
+        "posinf": 0,
+        "neginf": 0,
+        "finite": true
+      },
+      "sha256": "9a147174f4f86810ca13eb2aa8ea3ea809799624d8b14e81de30a937e5221614"
+    },
+    "activation_fc1": {
+      "kind": "tensor",
+      "status": {
+        "shape": [
+          3,
+          1024,
+          1,
+          1
+        ],
+        "dtype": "float32",
+        "nan": 0,
+        "posinf": 0,
+        "neginf": 0,
+        "finite": true
+      },
+      "sha256": "f64a594d1feef4ca4f5d1e54f53d6ba21a3183502828f73bc94ff6dc38a3da93"
+    }
+  },
+  "after_original_reset_state": {
+    "static_conv.activation": {
+      "kind": "scalar",
+      "value": 0.0,
+      "finite": true
+    },
+    "conv1.activation": {
+      "kind": "scalar",
+      "value": 0.0,
+      "finite": true
+    },
+    "activation2": {
+      "kind": "scalar",
+      "value": 0.0,
+      "finite": true
+    },
+    "conv3.activation": {
+      "kind": "scalar",
+      "value": 0.0,
+      "finite": true
+    },
+    "conv4.activation": {
+      "kind": "scalar",
+      "value": 0.0,
+      "finite": true
+    },
+    "activation5": {
+      "kind": "scalar",
+      "value": 0.0,
+      "finite": true
+    },
+    "activation_fc1": {
+      "kind": "scalar",
+      "value": 0.0,
+      "finite": true
+    }
+  },
+  "after_repeat_forward_state": {
+    "static_conv.activation": {
+      "kind": "tensor",
+      "status": {
+        "shape": [
+          3,
+          256,
+          32,
+          32
+        ],
+        "dtype": "float32",
+        "nan": 0,
+        "posinf": 0,
+        "neginf": 0,
+        "finite": true
+      },
+      "sha256": "ac28b77f6dafb5ddcf660a91a8293d0b4b61a24766e077e4968857ed1d0192d6"
+    },
+    "conv1.activation": {
+      "kind": "tensor",
+      "status": {
+        "shape": [
+          3,
+          256,
+          32,
+          32
+        ],
+        "dtype": "float32",
+        "nan": 0,
+        "posinf": 0,
+        "neginf": 0,
+        "finite": true
+      },
+      "sha256": "55e9e5e2746f9c8ee444d31ccc75508dfc33d3bf7dd82a65d41c6143124584df"
+    },
+    "activation2": {
+      "kind": "tensor",
+      "status": {
+        "shape": [
+          3,
+          256,
+          32,
+          32
+        ],
+        "dtype": "float32",
+        "nan": 0,
+        "posinf": 0,
+        "neginf": 0,
+        "finite": true
+      },
+      "sha256": "70e75c7bdc72fd8a5cd10f5671ffd66fb037b3c4fddca2932977033f176d3f19"
+    },
+    "conv3.activation": {
+      "kind": "tensor",
+      "status": {
+        "shape": [
+          3,
+          256,
+          16,
+          16
+        ],
+        "dtype": "float32",
+        "nan": 0,
+        "posinf": 0,
+        "neginf": 0,
+        "finite": true
+      },
+      "sha256": "09f83f96d01aa47d1d6f0bffed4ed27225b7399b4fb3356c35e80b0f26853d8b"
+    },
+    "conv4.activation": {
+      "kind": "tensor",
+      "status": {
+        "shape": [
+          3,
+          256,
+          16,
+          16
+        ],
+        "dtype": "float32",
+        "nan": 0,
+        "posinf": 0,
+        "neginf": 0,
+        "finite": true
+      },
+      "sha256": "031e25c961bccd22103e539b372b196538c18717507cc02b3f7c527e0e32b08f"
+    },
+    "activation5": {
+      "kind": "tensor",
+      "status": {
+        "shape": [
+          3,
+          256,
+          16,
+          16
+        ],
+        "dtype": "float32",
+        "nan": 0,
+        "posinf": 0,
+        "neginf": 0,
+        "finite": true
+      },
+      "sha256": "9a147174f4f86810ca13eb2aa8ea3ea809799624d8b14e81de30a937e5221614"
+    },
+    "activation_fc1": {
+      "kind": "tensor",
+      "status": {
+        "shape": [
+          3,
+          1024,
+          1,
+          1
+        ],
+        "dtype": "float32",
+        "nan": 0,
+        "posinf": 0,
+        "neginf": 0,
+        "finite": true
+      },
+      "sha256": "f64a594d1feef4ca4f5d1e54f53d6ba21a3183502828f73bc94ff6dc38a3da93"
+    }
+  },
+  "after_repeat_reset_state": {
+    "static_conv.activation": {
+      "kind": "scalar",
+      "value": 0.0,
+      "finite": true
+    },
+    "conv1.activation": {
+      "kind": "scalar",
+      "value": 0.0,
+      "finite": true
+    },
+    "activation2": {
+      "kind": "scalar",
+      "value": 0.0,
+      "finite": true
+    },
+    "conv3.activation": {
+      "kind": "scalar",
+      "value": 0.0,
+      "finite": true
+    },
+    "conv4.activation": {
+      "kind": "scalar",
+      "value": 0.0,
+      "finite": true
+    },
+    "activation5": {
+      "kind": "scalar",
+      "value": 0.0,
+      "finite": true
+    },
+    "activation_fc1": {
+      "kind": "scalar",
+      "value": 0.0,
+      "finite": true
+    }
+  }
+}

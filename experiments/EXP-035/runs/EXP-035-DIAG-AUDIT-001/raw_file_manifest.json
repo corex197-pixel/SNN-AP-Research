@@ -1,0 +1,72 @@
+{
+  "files": {
+    "experiments/EXP-035/runs/EXP-035-BATCH-DIAG-001/D0.json": {
+      "sha256": "20fe917108634e375617cd76e8baf819c4c6503c3870c1e30a18d311d4922850",
+      "bytes": 4640
+    },
+    "experiments/EXP-035/runs/EXP-035-BATCH-DIAG-001/D0_logits.npz": {
+      "sha256": "b98283df8b65e617589e5436c3e0fb83e4eadfdc6fb9d8d9e53e68d16d3bff16",
+      "bytes": 2444
+    },
+    "experiments/EXP-035/runs/EXP-035-BATCH-DIAG-001/D1.json": {
+      "sha256": "3d95663ffc5046737473024f36171c2cc2f0fb285d30bda6e56b05f7cb64446a",
+      "bytes": 8301
+    },
+    "experiments/EXP-035/runs/EXP-035-BATCH-DIAG-001/D1_logits.npz": {
+      "sha256": "2a08d083b5dc78e18cff86cb10cf6a5a2c43cc8c86af2fb0e7763a18835f9167",
+      "bytes": 1016
+    },
+    "experiments/EXP-035/runs/EXP-035-BATCH-DIAG-001/D2.json": {
+      "sha256": "615527c954603402e70cdbf1ecf3379dbed94afb877ebc34b2ac43267b4394be",
+      "bytes": 23988
+    },
+    "experiments/EXP-035/runs/EXP-035-BATCH-DIAG-001/D3_skipped.json": {
+      "sha256": "57cb2a45f787fcb687f47e8a571ffb8eae9c3d00fa818d690ee69f6943df7c01",
+      "bytes": 179
+    },
+    "experiments/EXP-035/runs/EXP-035-BATCH-DIAG-001/authorization.json": {
+      "sha256": "91c5dc06e00670a3fd5dc1e89b230af8a7ea058ea5b780e04fcc4e596165a66c",
+      "bytes": 841
+    },
+    "experiments/EXP-035/runs/EXP-035-BATCH-DIAG-001/budget_finished.json": {
+      "sha256": "9717b5057f7f765d47df8ef7b4f496c9686e773a78058bf820cbaa72ffd05ed0",
+      "bytes": 335
+    },
+    "experiments/EXP-035/runs/EXP-035-BATCH-DIAG-001/diagnostic.log": {
+      "sha256": "5e1641e4b455c25a6a5e54bb5876fc70e3053f626bb104be6871c10dc4db8877",
+      "bytes": 281
+    },
+    "experiments/EXP-035/runs/EXP-035-BATCH-DIAG-001/environment.json": {
+      "sha256": "c8b8c6c75e85b726c243565ab3c4af9356ff399ae6c7cd3541b7c6252051f636",
+      "bytes": 412
+    },
+    "experiments/EXP-035/runs/EXP-035-BATCH-DIAG-001/input_identity.json": {
+      "sha256": "5bed24fe3202a653373b0f2db4f709fa504b4c68e2c7baa7dc48844cefed70e8",
+      "bytes": 230
+    },
+    "experiments/EXP-035/runs/EXP-035-BATCH-DIAG-001/input_identity.npz": {
+      "sha256": "c8a58cff040c26ed563f7c7d1186de3d01afdedb597097cbf06df036e91bf32e",
+      "bytes": 412
+    },
+    "experiments/EXP-035/runs/EXP-035-BATCH-DIAG-001/isolation.json": {
+      "sha256": "6354866006653fdbc4bf1bc44163af6a170489e5a81a25bfed22dfe3c4499c47",
+      "bytes": 8669
+    },
+    "experiments/EXP-035/runs/EXP-035-BATCH-DIAG-001/model_integrity.json": {
+      "sha256": "f3cacde602d9eb2126e2e3bffdcbb7b4fc6783bf327f8d36ef76d1d4008ccb78",
+      "bytes": 751
+    },
+    "experiments/EXP-035/runs/EXP-035-BATCH-DIAG-001/neuron_backends.json": {
+      "sha256": "a13f198a44327b02ce686ca9c58c5bb68df4bb09f8f4916f18b6888ea5632bf1",
+      "bytes": 240
+    },
+    "experiments/EXP-035/runs/EXP-035-BATCH-DIAG-001/status.json": {
+      "sha256": "46c597f07401a09990b4ff8b257f676c9b265a29dd9f7f6a4f1c089753be6f17",
+      "bytes": 221
+    },
+    "experiments/EXP-035/runs/EXP-035-DIAG-PREP-001/diagnostic_live_ledger.json": {
+      "sha256": "84aaedba29905586e5e3ed074103933dd848b9fecd226561f4a3ccc4a9b25719",
+      "bytes": 396
+    }
+  }
+}

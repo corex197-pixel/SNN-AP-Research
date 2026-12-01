@@ -1,0 +1,15 @@
+{
+  "ids": [
+    0,
+    1,
+    2
+  ],
+  "labels": [
+    6,
+    9,
+    9
+  ],
+  "input_sha256": "1d5405f179a32f692eb65ceaa29c25d4a26dbaae98bd04b2f71e531fb11aba92",
+  "batch_size": 3,
+  "transform": "historical deterministic eval"
+}

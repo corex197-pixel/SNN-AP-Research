@@ -1,0 +1,270 @@
+{
+  "stage": "D0",
+  "ids": [
+    0,
+    1,
+    2
+  ],
+  "labels": [
+    6,
+    9,
+    9
+  ],
+  "input_sha256": "1d5405f179a32f692eb65ceaa29c25d4a26dbaae98bd04b2f71e531fb11aba92",
+  "batch_sizes": {
+    "three": 3,
+    "two": 2,
+    "one": 1
+  },
+  "time_logits": {
+    "three": {
+      "shape": [
+        4,
+        3,
+        10
+      ],
+      "dtype": "float32",
+      "nan": 0,
+      "posinf": 0,
+      "neginf": 0,
+      "finite": true
+    },
+    "two": {
+      "shape": [
+        4,
+        2,
+        10
+      ],
+      "dtype": "float32",
+      "nan": 0,
+      "posinf": 0,
+      "neginf": 0,
+      "finite": true
+    },
+    "one": {
+      "shape": [
+        4,
+        1,
+        10
+      ],
+      "dtype": "float32",
+      "nan": 0,
+      "posinf": 0,
+      "neginf": 0,
+      "finite": true
+    }
+  },
+  "mean_logits": {
+    "three": {
+      "shape": [
+        3,
+        10
+      ],
+      "dtype": "float32",
+      "nan": 0,
+      "posinf": 0,
+      "neginf": 0,
+      "finite": true
+    },
+    "two": {
+      "shape": [
+        2,
+        10
+      ],
+      "dtype": "float32",
+      "nan": 0,
+      "posinf": 0,
+      "neginf": 0,
+      "finite": true
+    },
+    "one": {
+      "shape": [
+        1,
+        10
+      ],
+      "dtype": "float32",
+      "nan": 0,
+      "posinf": 0,
+      "neginf": 0,
+      "finite": true
+    }
+  },
+  "mean_comparison": {
+    "left": {
+      "shape": [
+        3,
+        10
+      ],
+      "dtype": "float32",
+      "nan": 0,
+      "posinf": 0,
+      "neginf": 0,
+      "finite": true
+    },
+    "right": {
+      "shape": [
+        3,
+        10
+      ],
+      "dtype": "float32",
+      "nan": 0,
+      "posinf": 0,
+      "neginf": 0,
+      "finite": true
+    },
+    "max_abs": 0.07625126838684082,
+    "normalized": 0.0066268290131786915,
+    "per_sample_max_abs": [
+      0.07625126838684082,
+      0.0,
+      0.0
+    ],
+    "exact": false
+  },
+  "time_comparison": {
+    "left": {
+      "shape": [
+        3,
+        4,
+        10
+      ],
+      "dtype": "float32",
+      "nan": 0,
+      "posinf": 0,
+      "neginf": 0,
+      "finite": true
+    },
+    "right": {
+      "shape": [
+        3,
+        4,
+        10
+      ],
+      "dtype": "float32",
+      "nan": 0,
+      "posinf": 0,
+      "neginf": 0,
+      "finite": true
+    },
+    "max_abs": 0.30500566959381104,
+    "normalized": 0.02046015507083578,
+    "per_sample_max_abs": [
+      0.30500566959381104,
+      0.0,
+      0.0
+    ],
+    "exact": false
+  },
+  "left_classification": [
+    {
+      "finite_status": {
+        "shape": [
+          10
+        ],
+        "dtype": "float32",
+        "nan": 0,
+        "posinf": 0,
+        "neginf": 0,
+        "finite": true
+      },
+      "label": 6,
+      "prediction": 6,
+      "correct": true,
+      "true_class_margin": 5.518721580505371
+    },
+    {
+      "finite_status": {
+        "shape": [
+          10
+        ],
+        "dtype": "float32",
+        "nan": 0,
+        "posinf": 0,
+        "neginf": 0,
+        "finite": true
+      },
+      "label": 9,
+      "prediction": 9,
+      "correct": true,
+      "true_class_margin": 7.703113555908203
+    },
+    {
+      "finite_status": {
+        "shape": [
+          10
+        ],
+        "dtype": "float32",
+        "nan": 0,
+        "posinf": 0,
+        "neginf": 0,
+        "finite": true
+      },
+      "label": 9,
+      "prediction": 9,
+      "correct": true,
+      "true_class_margin": 8.718008995056152
+    }
+  ],
+  "right_classification": [
+    {
+      "finite_status": {
+        "shape": [
+          10
+        ],
+        "dtype": "float32",
+        "nan": 0,
+        "posinf": 0,
+        "neginf": 0,
+        "finite": true
+      },
+      "label": 6,
+      "prediction": 6,
+      "correct": true,
+      "true_class_margin": 5.519861698150635
+    },
+    {
+      "finite_status": {
+        "shape": [
+          10
+        ],
+        "dtype": "float32",
+        "nan": 0,
+        "posinf": 0,
+        "neginf": 0,
+        "finite": true
+      },
+      "label": 9,
+      "prediction": 9,
+      "correct": true,
+      "true_class_margin": 7.703113555908203
+    },
+    {
+      "finite_status": {
+        "shape": [
+          10
+        ],
+        "dtype": "float32",
+        "nan": 0,
+        "posinf": 0,
+        "neginf": 0,
+        "finite": true
+      },
+      "label": 9,
+      "prediction": 9,
+      "correct": true,
+      "true_class_margin": 8.718008995056152
+    }
+  ],
+  "raw_logits_path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-BATCH-DIAG-001/D0_logits.npz",
+  "prediction_changed": [
+    false,
+    false,
+    false
+  ],
+  "correctness_changed": [
+    false,
+    false,
+    false
+  ],
+  "threshold_1e-5": false
+}

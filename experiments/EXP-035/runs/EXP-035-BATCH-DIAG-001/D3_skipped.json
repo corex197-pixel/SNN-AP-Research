@@ -1,0 +1,7 @@
+{
+  "reason": "fixed conditional gate not satisfied",
+  "original_threshold": false,
+  "D1_exact": true,
+  "instrumentation_exact": true,
+  "first_observed_module": "conv3.conv"
+}

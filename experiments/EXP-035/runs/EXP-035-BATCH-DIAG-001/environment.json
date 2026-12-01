@@ -1,0 +1,18 @@
+{
+  "torch": "2.4.1+cu118",
+  "torch_cuda": "11.8",
+  "cudnn": 90100,
+  "cupy": "13.5.1",
+  "spikingjelly": "0.0.0.0.14",
+  "cuda_runtime": 11080,
+  "cuda_driver": 12040,
+  "python": "3.11.9",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "cudnn_tf32": false,
+  "matmul_tf32": false,
+  "cudnn_benchmark": false,
+  "deterministic_algorithms": false,
+  "autocast": false,
+  "model_mode": "eval",
+  "gradients": "no_grad"
+}

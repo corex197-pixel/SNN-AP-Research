@@ -1,0 +1,95 @@
+{
+  "authorization": {
+    "scope": "TRAIN_ONLY_BATCH_DIAGNOSIS",
+    "authorization": "interactive exact challenge",
+    "review_commit": "00bafa03d374ccf5b0e2eefd7e83668c2d07456f",
+    "identities": {
+      "source_sha256": "1e97cf30f1e23582106a970df90c6d9e67e887d3dd11339125a80b109f0a2020",
+      "config_sha256": "651e54ffa7a49003f24a079a0c115a3a890f94085ab6fcaf63790d37ebab09bf",
+      "prior_failure_ledger_sha256": "438cd4c775e465abd6212ac363bb7ddca459608327414603deacf2d822a17f9d",
+      "failure_manifest_sha256": "4085e1d405ece39e4838e58a91a3e34ed13cb1487239a6faf21649446e291ecc",
+      "cpu_evidence_sha256": "90f369741e6cae1f56fa9dadb3fe7fc2a4b36efb5c02925e0c26e475ac974d54"
+    },
+    "gpu_uuid": "GPU-87b60eb0-0457-a0e2-2b3f-78cb0c68ceff",
+    "gpu_cap": 120,
+    "cpu_cap": 600,
+    "control_token_sha256": "9c4dc68e9f85803026dbca5ca4f41f87942bee6acbf1fb77433787c6b64a43ad"
+  },
+  "budget_finished": {
+    "exit_code": 0,
+    "timeout": null,
+    "gpu_wall_seconds": 13.565036566928029,
+    "measured_cpu_seconds": 38.526629,
+    "prior_failed_ledger_sha256": "438cd4c775e465abd6212ac363bb7ddca459608327414603deacf2d822a17f9d",
+    "limits": "polling can miss already-reaped descendants; setup imports excluded",
+    "prior_budget_transfer": false
+  },
+  "source_manifest_entries_verified": 66,
+  "current_model_sha256": {
+    "A0": "be8d16ba6580ee069fae964686c6989fd737fcbdb369da238c12e68deb6a013f",
+    "B0": "19b1312cbaae49ad95a7d001270c4357d7ea23b2584d19698b0084b3da4b094f",
+    "A1": "5105f95524fa50e5a58b1d0b6ffbf64306ecda688ab4fed5a2a063e4642d8f92",
+    "B1": "21ad97345e5e738417dd4d0d43439e4cf437c8d171fc4a7acdeec5f827200c3c"
+  },
+  "run_model_integrity": {
+    "before": {
+      "A0": "be8d16ba6580ee069fae964686c6989fd737fcbdb369da238c12e68deb6a013f",
+      "B0": "19b1312cbaae49ad95a7d001270c4357d7ea23b2584d19698b0084b3da4b094f",
+      "A1": "5105f95524fa50e5a58b1d0b6ffbf64306ecda688ab4fed5a2a063e4642d8f92",
+      "B1": "21ad97345e5e738417dd4d0d43439e4cf437c8d171fc4a7acdeec5f827200c3c"
+    },
+    "after": {
+      "A0": "be8d16ba6580ee069fae964686c6989fd737fcbdb369da238c12e68deb6a013f",
+      "B0": "19b1312cbaae49ad95a7d001270c4357d7ea23b2584d19698b0084b3da4b094f",
+      "A1": "5105f95524fa50e5a58b1d0b6ffbf64306ecda688ab4fed5a2a063e4642d8f92",
+      "B1": "21ad97345e5e738417dd4d0d43439e4cf437c8d171fc4a7acdeec5f827200c3c"
+    },
+    "hashes_match": true,
+    "A1_persistent_state_equal": true,
+    "manual_penalty_calls": 0
+  },
+  "main_denials": [
+    {
+      "path": "/home/hym/keyan1/experiments/EXP-035/data/validation.npz",
+      "errno": 13
+    },
+    {
+      "path": "/home/hym/keyan1/experiments/EXP-035/data/diagnostic.npz",
+      "errno": 13
+    },
+    {
+      "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_1",
+      "errno": 13
+    },
+    {
+      "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_2",
+      "errno": 13
+    },
+    {
+      "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_3",
+      "errno": 13
+    },
+    {
+      "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_4",
+      "errno": 13
+    },
+    {
+      "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_5",
+      "errno": 13
+    },
+    {
+      "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/test_batch",
+      "errno": 13
+    }
+  ],
+  "worker_denial_count": {
+    "0": 8,
+    "1": 8,
+    "2": 8,
+    "3": 8
+  },
+  "D2_module_rows": 25,
+  "D2_duplicate_names": [],
+  "D2_unaligned_or_mismatch": [],
+  "limitations": "hook code overwrites records for repeated calls by module name; unsaved layers or execution call counts cannot be independently reconstructed; input hash is run-recorded, input tensors were not saved"
+}

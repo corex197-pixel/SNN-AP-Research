@@ -1,0 +1,1338 @@
+{
+  "instrumentation_output_exact": true,
+  "first_observed_different_module": "conv3.conv",
+  "layers": [
+    {
+      "module": "static_conv.conv",
+      "comparison": {
+        "left": {
+          "shape": [
+            3,
+            4,
+            256,
+            32,
+            32
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "right": {
+          "shape": [
+            3,
+            4,
+            256,
+            32,
+            32
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "max_abs": 0.0,
+        "normalized": 0.0,
+        "per_sample_max_abs": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    {
+      "module": "static_conv.norm",
+      "comparison": {
+        "left": {
+          "shape": [
+            3,
+            4,
+            256,
+            32,
+            32
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "right": {
+          "shape": [
+            3,
+            4,
+            256,
+            32,
+            32
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "max_abs": 0.0,
+        "normalized": 0.0,
+        "per_sample_max_abs": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    {
+      "module": "static_conv.activation",
+      "comparison": {
+        "left": {
+          "shape": [
+            3,
+            4,
+            256,
+            32,
+            32
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "right": {
+          "shape": [
+            3,
+            4,
+            256,
+            32,
+            32
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "max_abs": 0.0,
+        "normalized": 0.0,
+        "per_sample_max_abs": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "spike_mismatches_per_time_sample": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "spike_mismatch_fraction_per_time_sample": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "module": "conv1.conv",
+      "comparison": {
+        "left": {
+          "shape": [
+            3,
+            4,
+            256,
+            32,
+            32
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "right": {
+          "shape": [
+            3,
+            4,
+            256,
+            32,
+            32
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "max_abs": 0.0,
+        "normalized": 0.0,
+        "per_sample_max_abs": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    {
+      "module": "conv1.norm",
+      "comparison": {
+        "left": {
+          "shape": [
+            3,
+            4,
+            256,
+            32,
+            32
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "right": {
+          "shape": [
+            3,
+            4,
+            256,
+            32,
+            32
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "max_abs": 0.0,
+        "normalized": 0.0,
+        "per_sample_max_abs": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    {
+      "module": "conv1.activation",
+      "comparison": {
+        "left": {
+          "shape": [
+            3,
+            4,
+            256,
+            32,
+            32
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "right": {
+          "shape": [
+            3,
+            4,
+            256,
+            32,
+            32
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "max_abs": 0.0,
+        "normalized": 0.0,
+        "per_sample_max_abs": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "spike_mismatches_per_time_sample": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "spike_mismatch_fraction_per_time_sample": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "module": "conv2",
+      "comparison": {
+        "left": {
+          "shape": [
+            3,
+            4,
+            256,
+            32,
+            32
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "right": {
+          "shape": [
+            3,
+            4,
+            256,
+            32,
+            32
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "max_abs": 0.0,
+        "normalized": 0.0,
+        "per_sample_max_abs": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    {
+      "module": "bn2",
+      "comparison": {
+        "left": {
+          "shape": [
+            3,
+            4,
+            256,
+            32,
+            32
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "right": {
+          "shape": [
+            3,
+            4,
+            256,
+            32,
+            32
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "max_abs": 0.0,
+        "normalized": 0.0,
+        "per_sample_max_abs": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    {
+      "module": "activation2",
+      "comparison": {
+        "left": {
+          "shape": [
+            3,
+            4,
+            256,
+            32,
+            32
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "right": {
+          "shape": [
+            3,
+            4,
+            256,
+            32,
+            32
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "max_abs": 0.0,
+        "normalized": 0.0,
+        "per_sample_max_abs": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "spike_mismatches_per_time_sample": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "spike_mismatch_fraction_per_time_sample": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "module": "maxpool2",
+      "comparison": {
+        "left": {
+          "shape": [
+            3,
+            4,
+            256,
+            16,
+            16
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "right": {
+          "shape": [
+            3,
+            4,
+            256,
+            16,
+            16
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "max_abs": 0.0,
+        "normalized": 0.0,
+        "per_sample_max_abs": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      }
+    },
+    {
+      "module": "conv3.conv",
+      "comparison": {
+        "left": {
+          "shape": [
+            3,
+            4,
+            256,
+            16,
+            16
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "right": {
+          "shape": [
+            3,
+            4,
+            256,
+            16,
+            16
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "max_abs": 5.173683166503906e-05,
+        "normalized": 6.004487039715946e-06,
+        "per_sample_max_abs": [
+          5.173683166503906e-05,
+          4.5299530029296875e-05,
+          0.0
+        ],
+        "exact": false
+      }
+    },
+    {
+      "module": "conv3.norm",
+      "comparison": {
+        "left": {
+          "shape": [
+            3,
+            4,
+            256,
+            16,
+            16
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "right": {
+          "shape": [
+            3,
+            4,
+            256,
+            16,
+            16
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "max_abs": 6.383657455444336e-05,
+        "normalized": 7.174025157825874e-06,
+        "per_sample_max_abs": [
+          6.383657455444336e-05,
+          5.936622619628906e-05,
+          0.0
+        ],
+        "exact": false
+      }
+    },
+    {
+      "module": "conv3.activation",
+      "comparison": {
+        "left": {
+          "shape": [
+            3,
+            4,
+            256,
+            16,
+            16
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "right": {
+          "shape": [
+            3,
+            4,
+            256,
+            16,
+            16
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "max_abs": 0.0,
+        "normalized": 0.0,
+        "per_sample_max_abs": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "exact": true
+      },
+      "spike_mismatches_per_time_sample": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "spike_mismatch_fraction_per_time_sample": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "module": "conv4.conv",
+      "comparison": {
+        "left": {
+          "shape": [
+            3,
+            4,
+            256,
+            16,
+            16
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "right": {
+          "shape": [
+            3,
+            4,
+            256,
+            16,
+            16
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "max_abs": 7.2479248046875e-05,
+        "normalized": 8.823485704095584e-06,
+        "per_sample_max_abs": [
+          7.2479248046875e-05,
+          4.100799560546875e-05,
+          0.0
+        ],
+        "exact": false
+      }
+    },
+    {
+      "module": "conv4.norm",
+      "comparison": {
+        "left": {
+          "shape": [
+            3,
+            4,
+            256,
+            16,
+            16
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "right": {
+          "shape": [
+            3,
+            4,
+            256,
+            16,
+            16
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "max_abs": 8.177757263183594e-05,
+        "normalized": 9.794940213741017e-06,
+        "per_sample_max_abs": [
+          8.177757263183594e-05,
+          5.066394805908203e-05,
+          0.0
+        ],
+        "exact": false
+      }
+    },
+    {
+      "module": "conv4.activation",
+      "comparison": {
+        "left": {
+          "shape": [
+            3,
+            4,
+            256,
+            16,
+            16
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "right": {
+          "shape": [
+            3,
+            4,
+            256,
+            16,
+            16
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "max_abs": 1.0,
+        "normalized": 1.0,
+        "per_sample_max_abs": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "exact": false
+      },
+      "spike_mismatches_per_time_sample": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "spike_mismatch_fraction_per_time_sample": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.52587890625e-05,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "module": "conv5",
+      "comparison": {
+        "left": {
+          "shape": [
+            3,
+            4,
+            256,
+            16,
+            16
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "right": {
+          "shape": [
+            3,
+            4,
+            256,
+            16,
+            16
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "max_abs": 0.18190646171569824,
+        "normalized": 0.032109901007683184,
+        "per_sample_max_abs": [
+          0.18190646171569824,
+          2.8789043426513672e-05,
+          0.0
+        ],
+        "exact": false
+      }
+    },
+    {
+      "module": "bn5",
+      "comparison": {
+        "left": {
+          "shape": [
+            3,
+            4,
+            256,
+            16,
+            16
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "right": {
+          "shape": [
+            3,
+            4,
+            256,
+            16,
+            16
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "max_abs": 0.2794167995452881,
+        "normalized": 0.033338736369896774,
+        "per_sample_max_abs": [
+          0.2794167995452881,
+          4.488229751586914e-05,
+          0.0
+        ],
+        "exact": false
+      }
+    },
+    {
+      "module": "activation5",
+      "comparison": {
+        "left": {
+          "shape": [
+            3,
+            4,
+            256,
+            16,
+            16
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "right": {
+          "shape": [
+            3,
+            4,
+            256,
+            16,
+            16
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "max_abs": 1.0,
+        "normalized": 1.0,
+        "per_sample_max_abs": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "exact": false
+      },
+      "spike_mismatches_per_time_sample": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          9,
+          0,
+          0
+        ]
+      ],
+      "spike_mismatch_fraction_per_time_sample": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0001373291015625,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "module": "maxpool5",
+      "comparison": {
+        "left": {
+          "shape": [
+            3,
+            4,
+            256,
+            8,
+            8
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "right": {
+          "shape": [
+            3,
+            4,
+            256,
+            8,
+            8
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "max_abs": 1.0,
+        "normalized": 1.0,
+        "per_sample_max_abs": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "exact": false
+      }
+    },
+    {
+      "module": "fc1",
+      "comparison": {
+        "left": {
+          "shape": [
+            3,
+            4,
+            1024,
+            1,
+            1
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "right": {
+          "shape": [
+            3,
+            4,
+            1024,
+            1,
+            1
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "max_abs": 0.2704758644104004,
+        "normalized": 0.013671747707640862,
+        "per_sample_max_abs": [
+          0.2704758644104004,
+          0.0,
+          0.0
+        ],
+        "exact": false
+      }
+    },
+    {
+      "module": "bn1",
+      "comparison": {
+        "left": {
+          "shape": [
+            3,
+            4,
+            1024,
+            1,
+            1
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "right": {
+          "shape": [
+            3,
+            4,
+            1024,
+            1,
+            1
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "max_abs": 0.2704758644104004,
+        "normalized": 0.013671747707640862,
+        "per_sample_max_abs": [
+          0.2704758644104004,
+          0.0,
+          0.0
+        ],
+        "exact": false
+      }
+    },
+    {
+      "module": "activation_fc1",
+      "comparison": {
+        "left": {
+          "shape": [
+            3,
+            4,
+            1024,
+            1,
+            1
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "right": {
+          "shape": [
+            3,
+            4,
+            1024,
+            1,
+            1
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "max_abs": 1.0,
+        "normalized": 1.0,
+        "per_sample_max_abs": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "exact": false
+      },
+      "spike_mismatches_per_time_sample": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ]
+      ],
+      "spike_mismatch_fraction_per_time_sample": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.00390625,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "module": "fc2",
+      "comparison": {
+        "left": {
+          "shape": [
+            3,
+            4,
+            100,
+            1,
+            1
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "right": {
+          "shape": [
+            3,
+            4,
+            100,
+            1,
+            1
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "max_abs": 0.7991628646850586,
+        "normalized": 0.04178302244571662,
+        "per_sample_max_abs": [
+          0.7991628646850586,
+          0.0,
+          0.0
+        ],
+        "exact": false
+      }
+    },
+    {
+      "module": "boost",
+      "comparison": {
+        "left": {
+          "shape": [
+            3,
+            4,
+            1,
+            10
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "right": {
+          "shape": [
+            3,
+            4,
+            1,
+            10
+          ],
+          "dtype": "float32",
+          "nan": 0,
+          "posinf": 0,
+          "neginf": 0,
+          "finite": true
+        },
+        "max_abs": 0.30500566959381104,
+        "normalized": 0.02046015507083578,
+        "per_sample_max_abs": [
+          0.30500566959381104,
+          0.0,
+          0.0
+        ],
+        "exact": false
+      }
+    }
+  ],
+  "warning": "first observed difference is not by itself causal attribution"
+}

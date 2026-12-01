@@ -1,0 +1,10 @@
+{
+  "process_cpu_seconds_after_numpy_import": 0.988981587,
+  "cpu_limit_seconds": 300,
+  "scope": "this single CPU audit process after numpy import; separate command and interpreter startup CPU not fully measured",
+  "gpu_calls": 0,
+  "real_model_forward": 0,
+  "real_model_backward": 0,
+  "optimizer_steps": 0,
+  "validation_image_reads": 0
+}

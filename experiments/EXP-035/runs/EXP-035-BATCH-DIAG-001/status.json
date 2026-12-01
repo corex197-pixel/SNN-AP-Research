@@ -1,0 +1,8 @@
+{
+  "execution_status": "COMPLETED",
+  "scope": "TRAIN_ONLY_TARGETED_DIAGNOSTIC",
+  "D3_run": false,
+  "formal_training_authorized": false,
+  "gpu_peak_allocated_bytes": 293341696,
+  "gpu_peak_reserved_bytes": 364904448
+}

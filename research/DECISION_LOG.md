@@ -151,3 +151,8 @@ DEC-039 REPAIR — TARGETED COVERAGE PATCH 经用户批准，追加 CPU 上限 6
 ## DEC-040 — ARCHIVE + TARGETED DIAGNOSE
 
 科研负责人批准完整归档首次预检失败及 A1/B1 正面结构记录，准备固定 D0—D3 诊断；EXP-035 保持 BLOCKED，H-033/034/035 UNTESTED。原误差未知、原门槛不变、不归因；GPU 诊断须独立审核和新授权。无新增正式实验、训练或性能评价。DEC-033 继续有效。
+
+
+## DEC-042 — ARCHIVE + REFINE ADMISSION PROTOCOL
+
+负责人批准归档真实专项诊断和 CPU 复核，允许提出未来协议草案；未批准改变原合同、容差或生产代码。首次预检失败与后续未完成项目保持原状态；是否调整准入须理论研究员审查及新批准。
