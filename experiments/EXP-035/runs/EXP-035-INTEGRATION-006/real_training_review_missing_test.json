@@ -1,0 +1,9 @@
+{
+  "checked_commit": "d8ef90ea9a5523839078cf994c85cff421fe3376",
+  "observed": "PermissionError: independent training review is missing",
+  "gpu_query_reached": false,
+  "training_run_directory_created": false,
+  "training_live_ledger_created": false,
+  "scope": "read-only non-interactive real production entry; no training",
+  "limitation": "review and GPU paths not exercised; checked code commit before subsequent record-only commit; identity will be rechecked at future launch"
+}
