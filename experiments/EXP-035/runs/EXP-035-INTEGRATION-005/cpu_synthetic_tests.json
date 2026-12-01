@@ -1,0 +1,136 @@
+{
+  "mode": "ROUND043_CPU_SYNTHETIC_ONLY",
+  "tests": {
+    "weighted_aggregation_synthetic": {
+      "passed": true,
+      "actual": {
+        "accuracy": 0.6,
+        "CE": 3.0,
+        "SOP_sample_weighted": 6.0,
+        "bad_batch_mean_detected": true,
+        "missing_duplicate_reordered_nonfinite_rejected": true,
+        "real_evaluation_function_wiring": "PENDING"
+      }
+    },
+    "independent_sop_reference": {
+      "passed": true,
+      "actual": {
+        "cases": [
+          {
+            "path": "sparse",
+            "geometry": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "expected": 981.0,
+            "actual": 981.0,
+            "partition_sum": 981.0
+          },
+          {
+            "path": "ordinary",
+            "geometry": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "expected": 1888.0,
+            "actual": 1888.0,
+            "partition_sum": 1888.0
+          },
+          {
+            "path": "sparse",
+            "geometry": [
+              2,
+              1,
+              1,
+              1
+            ],
+            "expected": 543.0,
+            "actual": 543.0,
+            "partition_sum": 543.0
+          },
+          {
+            "path": "ordinary",
+            "geometry": [
+              2,
+              1,
+              1,
+              1
+            ],
+            "expected": 1116.0,
+            "actual": 1116.0,
+            "partition_sum": 1116.0
+          },
+          {
+            "path": "sparse",
+            "geometry": [
+              1,
+              2,
+              2,
+              1
+            ],
+            "expected": 1686.0,
+            "actual": 1686.0,
+            "partition_sum": 1686.0
+          },
+          {
+            "path": "ordinary",
+            "geometry": [
+              1,
+              2,
+              2,
+              1
+            ],
+            "expected": 3044.0,
+            "actual": 3044.0,
+            "partition_sum": 3044.0
+          },
+          {
+            "path": "sparse",
+            "geometry": [
+              1,
+              1,
+              1,
+              2
+            ],
+            "expected": 1215.0,
+            "actual": 1215.0,
+            "partition_sum": 1215.0
+          },
+          {
+            "path": "ordinary",
+            "geometry": [
+              1,
+              1,
+              1,
+              2
+            ],
+            "expected": 1972.0,
+            "actual": 1972.0,
+            "partition_sum": 1972.0
+          }
+        ],
+        "skip_layer_actual_monitor_wiring": "PENDING",
+        "real_GPU_fixed_activity_check": "PENDING"
+      }
+    },
+    "contract_inheritance_and_history": {
+      "passed": true,
+      "actual": {
+        "old_check_count": 13,
+        "new_check_count": 16,
+        "historical_files_sha256_match": true,
+        "historical_gate_unchanged": true
+      }
+    }
+  },
+  "cpu_seconds_after_torch_import": 0.07559644100000007,
+  "gpu_calls": 0,
+  "real_model_forwards": 0,
+  "optimizer_updates": 0,
+  "real_preflight_entry_regression": "NOT_RUN",
+  "GPU_object_checks": "PENDING"
+}

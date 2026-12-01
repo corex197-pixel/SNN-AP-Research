@@ -1,0 +1,29 @@
+{
+  "mode": "partial CPU prototype; NOT a production preflight identity",
+  "sources": [
+    {
+      "path": "experiments/ROUND-043/cpu_reference.py",
+      "sha256": "403e060e860145e1f396544660cd46aca82371d01fd2b80acebe8388d6a1f3ad"
+    },
+    {
+      "path": "experiments/ROUND-043/cpu_tests.py",
+      "sha256": "7aadb56c572ff5429dc5fa1330f49093fde1f33aba83f2dcceafff9076f078c9"
+    },
+    {
+      "path": "experiments/ROUND-043/cpu_tests_extra.py",
+      "sha256": "b7bb05e349d25f4a6f0c16107f2931c95afcf314afbfe20dfb9c12968814ef00"
+    },
+    {
+      "path": "experiments/ROUND-043/cpu_tests_finite.py",
+      "sha256": "e7f18ed468a0636b418b5113a2d5c6e7619933cc65be3f805710ab66fbb56141"
+    },
+    {
+      "path": "experiments/ROUND-043/evidence.py",
+      "sha256": "7ffe096a494bff963698d0d678dbd6c9817db033d4d877fb78e0635bc47d97aa"
+    },
+    {
+      "path": "experiments/ROUND-043/finite_guard.py",
+      "sha256": "ec7b814a6b920a359c28fb66c7ad3ad441d40e2bbeee3b2abffb3c574cfe6c15"
+    }
+  ]
+}

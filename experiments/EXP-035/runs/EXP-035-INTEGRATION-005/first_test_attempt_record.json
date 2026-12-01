@@ -1,0 +1,8 @@
+{
+  "event": "first CPU synthetic test attempt",
+  "numerical_checks": "passed as shown in captured tool output",
+  "cleanup_exception": "AttributeError: SOPMonitor has no attribute hooks during BaseMonitor destructor",
+  "output_file_limitation": "original first-attempt JSON was overwritten by second attempt because the prototype used the same output path; first full JSON is not separately preserved",
+  "second_attempt": "cpu_synthetic_tests.json",
+  "historical_experiment_files_affected": false
+}

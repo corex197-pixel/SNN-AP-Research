@@ -1,0 +1,23 @@
+{
+  "mode": "partial synthetic CPU evidence only",
+  "files": [
+    {
+      "path": "experiments/EXP-035/runs/EXP-035-INTEGRATION-005/first_test_attempt_record.json",
+      "sha256": "d0a739060f6d031309d23f3488318ec60e64e85841218ee23ad4c57973ead01b"
+    },
+    {
+      "path": "experiments/EXP-035/runs/EXP-035-INTEGRATION-005/cpu_synthetic_tests.json",
+      "sha256": "a673a18e8719ecbaa1478cde3179c4af0151f32b3958b7a70f1fb94e9381bac7"
+    },
+    {
+      "path": "experiments/EXP-035/runs/EXP-035-INTEGRATION-005/cpu_extra_tests.json",
+      "sha256": "5331a1c5e1303f103120968903bc4d87133db8ebebd5fa6c5a460cd2bd3f9a11"
+    },
+    {
+      "path": "experiments/EXP-035/runs/EXP-035-INTEGRATION-005/cpu_finite_tests.json",
+      "sha256": "76d9eafd7d8d4bc81e2daa64959f171872ba9ca4e3e29599f14bd94011f6523e"
+    }
+  ],
+  "production_entry": "NOT_IMPLEMENTED",
+  "gpu_checks": "PENDING"
+}

@@ -156,3 +156,8 @@ DEC-039 REPAIR — TARGETED COVERAGE PATCH 经用户批准，追加 CPU 上限 6
 ## DEC-042 — ARCHIVE + REFINE ADMISSION PROTOCOL
 
 负责人批准归档真实专项诊断和 CPU 复核，允许提出未来协议草案；未批准改变原合同、容差或生产代码。首次预检失败与后续未完成项目保持原状态；是否调整准入须理论研究员审查及新批准。
+
+
+## DEC-043 — REFINE + RESUME PREFLIGHT
+
+科研负责人批准前瞻性固定批次合同及仅 CPU 集成准备；旧合同和失败不变。当前仅完成部分 CPU 原型，生产入口及后续 GPU 使用均不可启动；新 GPU 须另行批准。

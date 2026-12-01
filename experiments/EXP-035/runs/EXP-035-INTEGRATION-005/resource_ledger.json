@@ -1,0 +1,17 @@
+{
+  "cpu_budget_seconds": 600,
+  "measured_cpu_scope": "test process time after module imports only; other commands and import time not fully accounted",
+  "test_process_cpu_seconds": [
+    0.07990016900000008,
+    0.07559644100000007,
+    0.006905423999999938,
+    0.003703530999999982
+  ],
+  "gpu_calls": 0,
+  "real_model_forward": 0,
+  "real_model_backward": 0,
+  "optimizer_updates": 0,
+  "training_epochs": 0,
+  "validation_image_reads": 0,
+  "historical_ledgers_unchanged": true
+}

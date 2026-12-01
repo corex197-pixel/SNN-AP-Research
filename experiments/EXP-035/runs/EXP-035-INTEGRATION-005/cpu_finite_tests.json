@@ -1,0 +1,55 @@
+{
+  "mode": "SYNTHETIC_ONLY",
+  "finite_tensors": {
+    "parent_time": {
+      "shape": [
+        4,
+        2,
+        10
+      ],
+      "dtype": "torch.float32",
+      "finite": true,
+      "nonfinite_count": 0
+    },
+    "compact_time": {
+      "shape": [
+        4,
+        2,
+        10
+      ],
+      "dtype": "torch.float32",
+      "finite": true,
+      "nonfinite_count": 0
+    },
+    "parent_spikes": {
+      "shape": [
+        4,
+        2,
+        3
+      ],
+      "dtype": "torch.float32",
+      "finite": true,
+      "nonfinite_count": 0
+    },
+    "compact_spikes": {
+      "shape": [
+        4,
+        2,
+        3
+      ],
+      "dtype": "torch.float32",
+      "finite": true,
+      "nonfinite_count": 0
+    }
+  },
+  "nonfinite_rejected": [
+    "nan",
+    "inf",
+    "-inf"
+  ],
+  "real_structure_integration": "PENDING",
+  "gpu_calls": 0,
+  "real_model_forwards": 0,
+  "optimizer_updates": 0,
+  "cpu_seconds_after_import": 0.003703530999999982
+}

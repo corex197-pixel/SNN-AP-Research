@@ -47,3 +47,8 @@ EXP-035-PREFLIGHT-001 失败原始证据与原持久账本已归档；尾批误�
 ## ROUND-042 交接
 
 EXP-035-BATCH-DIAG-001 COMPLETED：首个已观察差异 conv3.conv，conv4.activation 样本 0 第四步一处脉冲翻转；根因未定。读取 DIAG-AUDIT-001/REPORT.md、D2_layers.csv、ADMISSION_DRAFT.md；原 1e-5 预检仍失败，EXP-035 BLOCKED。等待理论研究员审查与新批准，勿自动重新运行 GPU。
+
+
+## ROUND-043 交接（PARTIAL）
+
+新合同在 960c706 先固定；合成加权/SOP/有限性和历史证据绑定测试已保存。生产工作负载、监督/worker/候选锁及实际评价聚合接线与 CPU 回归未完成，不存在可用 GPU 预检启动命令。见 EXP-035-INTEGRATION-005/REPORT.md。EXP-035 BLOCKED；H-033/034/035 UNTESTED。
