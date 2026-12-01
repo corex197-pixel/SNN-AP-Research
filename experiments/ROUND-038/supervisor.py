@@ -15,6 +15,7 @@ def safe_output(run_id):
 def write_exclusive(p,data):
  with p.open('x') as f:json.dump(data,f,indent=2);f.flush();os.fsync(f.fileno())
 class Real:
+ authorization_source='interactive exact challenge'
  def remote(self,commit,paths):
   if not re.fullmatch('[0-9a-f]{40}',commit):raise PermissionError('invalid reviewed commit')
   ref='refs/heads/'+BRANCH
@@ -60,7 +61,7 @@ def run(service,run_id,commit,uuid,gpu_cap,cpu_cap):
  ident=verify_identity();service.remote(commit,[CONFIG,CONTRACT,MANIFEST,CPU]);cpu_evidence=json.loads(CPU.read_text());service.verify_cpu(cpu_evidence);ident['cpu_evidence_sha256']=sha(CPU)
  challenge='APPROVE EXP-035 PREFLIGHT '+commit+' '+ident['source_sha256']+' '+ident['config_sha256']+' '+ident['contract_sha256']+' '+ident['cpu_evidence_sha256']+' '+uuid+' '+str(gpu_cap)+' '+str(cpu_cap)
  if not service.confirm(challenge):raise PermissionError('human preflight authorization missing')
- service.gpu(uuid);out.mkdir(exist_ok=False);write_exclusive(out/'preflight_authorization.json',{'scope':'GPU object preflight only; no formal training or validation','review_commit':commit,'identity':ident,'gpu_uuid':uuid,'gpu_cap':gpu_cap,'cpu_cap':cpu_cap,'authorization':'interactive exact challenge'})
+ service.gpu(uuid);out.mkdir(exist_ok=False);write_exclusive(out/'preflight_authorization.json',{'scope':'GPU object preflight only; no formal training or validation','review_commit':commit,'identity':ident,'gpu_uuid':uuid,'gpu_cap':gpu_cap,'cpu_cap':cpu_cap,'authorization':service.authorization_source})
  # Mutable ledger is per attempt, independently bound to prior immutable audit records.
  ledger={'history_ledgers':['experiments/EXP-035/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-001/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-002/resource_ledger.json'],'stage':'RUNNING','gpu_wall_cap':gpu_cap,'cpu_cap':cpu_cap,'start_unix':time.time()};write_exclusive(out/'budget_started.json',ledger)
  temp=Path('/tmp')/('exp035-'+run_id.lower());temp.mkdir(mode=0o700,exist_ok=False);env=os.environ.copy();env.update(CUDA_VISIBLE_DEVICES=uuid,TMPDIR=str(temp),OMP_NUM_THREADS='1',OPENBLAS_NUM_THREADS='1');start=time.monotonic();before=resource.getrusage(resource.RUSAGE_CHILDREN);p=service.child(out,run_id,env);log=(out/'preflight.log').open('x')
