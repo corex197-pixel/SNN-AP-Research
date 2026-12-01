@@ -1,5 +1,5 @@
 """Restricted subprocess: the GPU backend is only injectable in tests."""
-import os,sys,json,encodings.cp437,time,resource,random
+import os,sys,json,encodings.cp437,time,resource,random,hashlib
 from pathlib import Path
 import numpy as np,torch
 from torch.utils.data import DataLoader,Dataset,get_worker_info
@@ -17,7 +17,8 @@ class Probe(Dataset):
 def write(path,value):
  p=Path(path);p.parent.mkdir(parents=True,exist_ok=True)
  with p.open('x') as f:json.dump(value,f,indent=2,allow_nan=False);f.flush();os.fsync(f.fileno())
-def run(output_dir,run_id,backend):
+def run(output_dir,run_id,backend,authorization_validated=False):
+ if backend is workload.run and authorization_validated is not True:raise PermissionError('supervisor preflight authorization required before data access')
  # Caller is a new exec-launched subprocess with close_fds=True. No data loaded yet.
  expected_train_ids=json.loads((ROOT/'experiments/EXP-004/splits/indices.json').read_text())['train'];assert len(expected_train_ids)==45000 and len(set(expected_train_ids))==45000
  start=time.monotonic();b=resource.getrusage(resource.RUSAGE_SELF);kids=resource.getrusage(resource.RUSAGE_CHILDREN);output=Path(output_dir).resolve();base=(ROOT/'experiments/EXP-035/runs'/run_id).resolve()
@@ -49,4 +50,8 @@ def run(output_dir,run_id,backend):
 if __name__=='__main__':
  # No environment-variable switch permits substituting the real GPU workload.
  if len(sys.argv)!=3:raise SystemExit('usage: worker.py OUTPUT_DIR RUN_ID')
- run(sys.argv[1],sys.argv[2],workload.run)
+ try:
+  fd=int(os.environ.pop('ROUND038_CONTROL_FD'));token=os.read(fd,33);os.close(fd);auth=json.loads((Path(sys.argv[1])/'preflight_authorization.json').read_text())
+  if len(token)!=32 or hashlib.sha256(token).hexdigest()!=auth.get('control_token_sha256') or auth.get('authorization')!='interactive exact challenge' or auth.get('scope')!='GPU object preflight only; no formal training or validation':raise PermissionError('invalid supervisor authorization channel')
+ except (KeyError,ValueError,OSError) as e:raise SystemExit('supervisor authorization channel required') from e
+ run(sys.argv[1],sys.argv[2],workload.run,authorization_validated=True)
