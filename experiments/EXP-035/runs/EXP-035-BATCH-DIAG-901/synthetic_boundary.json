@@ -1,0 +1,8 @@
+{
+  "mode": "TEST_ONLY",
+  "real_model_calls": 0,
+  "result": {
+    "synthetic_only": true,
+    "real_model_calls": 0
+  }
+}

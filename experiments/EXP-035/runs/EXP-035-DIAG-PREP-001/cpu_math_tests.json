@@ -1,0 +1,10 @@
+{
+  "synthetic_only": true,
+  "original_denominator": true,
+  "nonfinite_status_not_zero": true,
+  "prediction_and_margin": true,
+  "shape_mismatch_rejected": true,
+  "real_model_calls": 0,
+  "gpu_calls": 0,
+  "cpu_seconds_after_imports": 0.00048698600000002257
+}

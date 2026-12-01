@@ -146,3 +146,8 @@ DEC-038 REPAIR 已获用户批准：仅生产 GPU 预检入口及 CPU 集成，�
 ## ROUND-039 定向覆盖修复
 
 DEC-039 REPAIR — TARGETED COVERAGE PATCH 经用户批准，追加 CPU 上限 600 秒；保留 ROUND-038 架构和历史证据，不允许 GPU、真实模型前向/反向、优化器更新、训练或验证性能评价。GPU 预检和后续训练需分别授权。
+
+
+## DEC-040 — ARCHIVE + TARGETED DIAGNOSE
+
+科研负责人批准完整归档首次预检失败及 A1/B1 正面结构记录，准备固定 D0—D3 诊断；EXP-035 保持 BLOCKED，H-033/034/035 UNTESTED。原误差未知、原门槛不变、不归因；GPU 诊断须独立审核和新授权。无新增正式实验、训练或性能评价。DEC-033 继续有效。

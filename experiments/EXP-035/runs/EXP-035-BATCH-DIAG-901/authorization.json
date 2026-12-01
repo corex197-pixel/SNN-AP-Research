@@ -1,0 +1,16 @@
+{
+  "scope": "TRAIN_ONLY_BATCH_DIAGNOSIS",
+  "authorization": "CPU_FIXTURE_ONLY",
+  "review_commit": "0000000000000000000000000000000000000000",
+  "identities": {
+    "source_sha256": "1e97cf30f1e23582106a970df90c6d9e67e887d3dd11339125a80b109f0a2020",
+    "config_sha256": "651e54ffa7a49003f24a079a0c115a3a890f94085ab6fcaf63790d37ebab09bf",
+    "prior_failure_ledger_sha256": "438cd4c775e465abd6212ac363bb7ddca459608327414603deacf2d822a17f9d",
+    "failure_manifest_sha256": "4085e1d405ece39e4838e58a91a3e34ed13cb1487239a6faf21649446e291ecc",
+    "cpu_evidence_sha256": "3d0daa996b443bd6911aeaecc78859ef61e36a6ff0d4cb6337ba0d8ff9a90f75"
+  },
+  "gpu_uuid": "GPU-00000000-0000-0000-0000-000000000000",
+  "gpu_cap": 120,
+  "cpu_cap": 600,
+  "control_token_sha256": "81701060082527f165bb33f64f6946691cf5fab7b7fde2c7a5e8c06ea440a964"
+}

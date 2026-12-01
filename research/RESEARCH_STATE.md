@@ -205,3 +205,8 @@ ROUND-038 DEC-038 经用户批准，EXP-035-INTEGRATION-003 预检生产链 CPU 
 ## ROUND-039 定向覆盖修复
 
 ROUND-039 DEC-039 已批准，EXP-035-INTEGRATION-004 按指定范围修正磁盘 RNG、调度器、独立 AMP 溢出、逐步骤冻结、输入与候选锁绑定；合成 CPU 专项与生产链 17 项回归通过，真实 GPU 全部 PENDING。EXP-035 整体 BLOCKED，H-033/034/035 UNTESTED。
+
+
+## ROUND-040 首次预检失败与诊断准备
+
+DEC-040 已批准。EXP-035-PREFLIGHT-001 实际预检 FAILED，A1/B1 512 样本结构等价记录通过；尾批断言失败，原误差未保存。其余未到达项目 PENDING，EXP-035 BLOCKED；H-033/H-034/H-035 UNTESTED，理论 v0.3.3 不变。受限专项诊断 CPU 准备已完成，真实 GPU 诊断待独立审核与新授权。见 experiments/EXP-035/runs/EXP-035-DIAG-PREP-001/REPORT.md。DEC-033 仍有效。

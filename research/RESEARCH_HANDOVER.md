@@ -37,3 +37,8 @@ ROUND-038 EXP-035-INTEGRATION-003：GPU 预检监督器及隔离子进程 CPU �
 ## ROUND-039 定向覆盖修复
 
 ROUND-039 EXP-035-INTEGRATION-004：定向补丁和 CPU 回归已归档；恢复分支使用磁盘 RNG，调度器从非初始状态继续，溢出和保护检查待真实 GPU 验证；候选锁保留监督进程外部退出确认和独立审核要求。下一步等待理论研究员审核和负责人 GPU 预检授权，EXP-035 整体 BLOCKED。
+
+
+## ROUND-040 交接
+
+EXP-035-PREFLIGHT-001 失败原始证据与原持久账本已归档；尾批误差数值原先未保存、原因未知。D0—D3 固定诊断合同和 CPU 工程证据见 experiments/EXP-035/runs/EXP-035-DIAG-PREP-001/；真实 GPU 工作尚未运行，需审核固定代码身份并由负责人单独授权。EXP-035 BLOCKED；H-033/034/035 UNTESTED；DEC-033 停止 PD-TKD 仍有效。

@@ -1,0 +1,316 @@
+{
+  "mode": "diagnostic_production_chain_cpu_fixture",
+  "required": [
+    "fixed_identities",
+    "prior_ledger_tamper",
+    "source_tamper",
+    "remote_mismatch",
+    "missing_human",
+    "budget",
+    "protected_ancestor",
+    "direct_worker_denied",
+    "actual_loader_boundary",
+    "nonfinite_logic",
+    "candidate_lock_absent"
+  ],
+  "passed": [
+    "fixed_identities",
+    "prior_ledger_tamper",
+    "source_tamper",
+    "remote_mismatch",
+    "missing_human",
+    "budget",
+    "protected_ancestor",
+    "direct_worker_denied",
+    "actual_loader_boundary",
+    "nonfinite_logic",
+    "candidate_lock_absent"
+  ],
+  "tests": [
+    {
+      "name": "fixed_identities",
+      "passed": true,
+      "actual": {
+        "source_sha256": "1e97cf30f1e23582106a970df90c6d9e67e887d3dd11339125a80b109f0a2020",
+        "config_sha256": "651e54ffa7a49003f24a079a0c115a3a890f94085ab6fcaf63790d37ebab09bf",
+        "prior_failure_ledger_sha256": "438cd4c775e465abd6212ac363bb7ddca459608327414603deacf2d822a17f9d",
+        "failure_manifest_sha256": "4085e1d405ece39e4838e58a91a3e34ed13cb1487239a6faf21649446e291ecc"
+      }
+    },
+    {
+      "name": "prior_ledger_tamper",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "real_model_calls": 0
+      }
+    },
+    {
+      "name": "source_tamper",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "real_model_calls": 0
+      }
+    },
+    {
+      "name": "remote_mismatch",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "real_model_calls": 0
+      }
+    },
+    {
+      "name": "missing_human",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "real_model_calls": 0
+      }
+    },
+    {
+      "name": "budget",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "real_model_calls": 0
+      }
+    },
+    {
+      "name": "protected_ancestor",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "real_model_calls": 0
+      }
+    },
+    {
+      "name": "direct_worker_denied",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "real_model_calls": 0
+      }
+    },
+    {
+      "name": "actual_loader_boundary",
+      "passed": true,
+      "actual": {
+        "workers": 4,
+        "real_model_calls": 0,
+        "synthetic_boundary": 1,
+        "main_paths": [
+          "/home/hym/keyan1/experiments/EXP-035/data/validation.npz",
+          "/home/hym/keyan1/experiments/EXP-035/data/diagnostic.npz",
+          "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_1",
+          "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_2",
+          "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_3",
+          "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_4",
+          "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_5",
+          "/home/hym/dataset/cifar10/cifar-10-batches-py/test_batch"
+        ],
+        "all_errno_13": true,
+        "worker_records": {
+          "0": {
+            "pid": 1225103,
+            "id": 0,
+            "denials": [
+              {
+                "path": "/home/hym/keyan1/experiments/EXP-035/data/validation.npz",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/keyan1/experiments/EXP-035/data/diagnostic.npz",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_1",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_2",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_3",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_4",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_5",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/test_batch",
+                "errno": 13
+              }
+            ],
+            "tensor_shape": [
+              3,
+              32,
+              32
+            ]
+          },
+          "1": {
+            "pid": 1225147,
+            "id": 1,
+            "denials": [
+              {
+                "path": "/home/hym/keyan1/experiments/EXP-035/data/validation.npz",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/keyan1/experiments/EXP-035/data/diagnostic.npz",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_1",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_2",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_3",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_4",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_5",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/test_batch",
+                "errno": 13
+              }
+            ],
+            "tensor_shape": [
+              3,
+              32,
+              32
+            ]
+          },
+          "2": {
+            "pid": 1225190,
+            "id": 2,
+            "denials": [
+              {
+                "path": "/home/hym/keyan1/experiments/EXP-035/data/validation.npz",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/keyan1/experiments/EXP-035/data/diagnostic.npz",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_1",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_2",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_3",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_4",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_5",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/test_batch",
+                "errno": 13
+              }
+            ],
+            "tensor_shape": [
+              3,
+              32,
+              32
+            ]
+          },
+          "3": {
+            "pid": 1225243,
+            "id": 3,
+            "denials": [
+              {
+                "path": "/home/hym/keyan1/experiments/EXP-035/data/validation.npz",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/keyan1/experiments/EXP-035/data/diagnostic.npz",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_1",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_2",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_3",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_4",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_5",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/test_batch",
+                "errno": 13
+              }
+            ],
+            "tensor_shape": [
+              3,
+              32,
+              32
+            ]
+          }
+        },
+        "resource": {
+          "output": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-BATCH-DIAG-901",
+          "exit_code": 0,
+          "gpu_wall_seconds": 5.084887178614736,
+          "cpu_seconds_measured": 7.917757999999999
+        }
+      }
+    },
+    {
+      "name": "nonfinite_logic",
+      "passed": true,
+      "actual": {
+        "nonfinite_preserved": true
+      }
+    },
+    {
+      "name": "candidate_lock_absent",
+      "passed": true,
+      "actual": {
+        "exists": false
+      }
+    }
+  ],
+  "gpu_calls": 0,
+  "real_model_calls": 0,
+  "cpu_seconds_measured": 18.160212,
+  "wall_seconds": 16.562188564799726,
+  "limitations": "CPU usage includes this process and waited children; may omit reaped grandchildren"
+}
