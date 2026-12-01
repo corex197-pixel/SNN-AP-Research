@@ -31,3 +31,14 @@ def load(name):
  count=sum(p.numel() for p in m.parameters())
  if count!=target or (name in ('A1','B1') and (m.fc1.in_channels,m.fc1.out_channels,m.fc2.in_channels,m.fc2.out_channels)!=(16384,1024,1024,100)):raise ValueError('structure identity mismatch')
  m.eval();return m,{'group':name,'path':str(p),'sha256':expected,'parameters':count,'epoch':300 if name in ('A0','B0') else None}
+
+
+def load_endpoint(group,manifest):
+ if group not in ('A2','B2','B3') or set(manifest)!=set(('A2','B2','B3')):raise ValueError('missing fixed endpoints')
+ base='A1' if group=='A2' else 'B1';item=manifest[group];path=Path(item['path'])
+ if digest_endpoint(path)!=item['sha256']:raise ValueError('endpoint hash mismatch')
+ ck=torch.load(path,map_location='cpu',weights_only=False)
+ if ck.get('group')!=group or ck.get('epoch')!=5 or ck.get('parent_sha256')!=FILES[base][1]:raise ValueError('endpoint identity mismatch')
+ m,metadata=load(base);m.load_state_dict(ck['model']);m.eval()
+ return m,{'group':group,'path':str(path),'sha256':item['sha256'],'parent_sha256':FILES[base][1],'parameters':sum(p.numel() for p in m.parameters()),'epoch':5}
+def digest_endpoint(path):return sha(path)
