@@ -1,0 +1,139 @@
+{
+  "files": {
+    "experiments/EXP-035/runs/EXP-035-PREFLIGHT-002/budget_finished.json": {
+      "sha256": "8c6d398287b062c52d65c04c7d28c77d6aab437e3aacf37ea9f5dde0d8653ab1",
+      "bytes": 806
+    },
+    "experiments/EXP-035/runs/EXP-035-PREFLIGHT-002/budget_started.json": {
+      "sha256": "4f50090ebc1f1078e2d2a311d3a06cab15be98ae0a38f05ca36504c8d237312c",
+      "bytes": 650
+    },
+    "experiments/EXP-035/runs/EXP-035-PREFLIGHT-002/candidate_training_admission_lock.json": {
+      "sha256": "9170eb99829aeed0f43aad9d1563144c3cb104d426cc051d4ea14e324ff5e522",
+      "bytes": 2498
+    },
+    "experiments/EXP-035/runs/EXP-035-PREFLIGHT-002/check-01.json": {
+      "sha256": "7fbc62b9301ff657ea231c65ecbfe618cacfa18bd953dc19cbd7d1de84ffb63e",
+      "bytes": 6552
+    },
+    "experiments/EXP-035/runs/EXP-035-PREFLIGHT-002/check-02.json": {
+      "sha256": "6edaf847ad5164dbf5d094cebed42ae60eab095c767d97d38ebc81b040e6ed68",
+      "bytes": 192
+    },
+    "experiments/EXP-035/runs/EXP-035-PREFLIGHT-002/check-03.json": {
+      "sha256": "60f2655e50358f3f7cfda9770928978505a47b5e1f8e2dbcc22ac8f32874e695",
+      "bytes": 1336
+    },
+    "experiments/EXP-035/runs/EXP-035-PREFLIGHT-002/check-04.json": {
+      "sha256": "c09fdfde45f4a58756b908039636bd2be2bdd30eef8e917d61ecc7bef6a7d968",
+      "bytes": 435
+    },
+    "experiments/EXP-035/runs/EXP-035-PREFLIGHT-002/check-05.json": {
+      "sha256": "c769a1431a2d99c10c10e78274585ff5efadd45ad928a5d5d757d242bc4f84dd",
+      "bytes": 435
+    },
+    "experiments/EXP-035/runs/EXP-035-PREFLIGHT-002/check-06.json": {
+      "sha256": "cc03d71517e72406779b078566ed0bd2b7e07478dd00b957aff333b0e4689825",
+      "bytes": 184
+    },
+    "experiments/EXP-035/runs/EXP-035-PREFLIGHT-002/check-07.json": {
+      "sha256": "3e767deb53cf66071f05481d815d7fc4f0aa1c02936ff7467751b7f3c681fa4d",
+      "bytes": 411
+    },
+    "experiments/EXP-035/runs/EXP-035-PREFLIGHT-002/check-08.json": {
+      "sha256": "693a36c2c3a2e7371d698c530744e3862cbab622fec2968cc783e15d34fbe7ce",
+      "bytes": 20829
+    },
+    "experiments/EXP-035/runs/EXP-035-PREFLIGHT-002/check-09.json": {
+      "sha256": "21fb4fd0252e0d905d8b76cb2cb56ab02f78338b73a175b49b804f10f537ed70",
+      "bytes": 5972
+    },
+    "experiments/EXP-035/runs/EXP-035-PREFLIGHT-002/check-10.json": {
+      "sha256": "adf0f38a90878922184ac6f3aea9c6d5d50fbd181b9bc039e47dd33fc0733992",
+      "bytes": 110400
+    },
+    "experiments/EXP-035/runs/EXP-035-PREFLIGHT-002/check-11.json": {
+      "sha256": "08a6f03a282d0d8805c470b25a90ab014a7350f742924af84ff04440147ade1e",
+      "bytes": 404
+    },
+    "experiments/EXP-035/runs/EXP-035-PREFLIGHT-002/check-12.json": {
+      "sha256": "9c64faafd97e9fae97c79f0e991bfead0def29d4aec75bbbcc9ed2210ba4b4a5",
+      "bytes": 211
+    },
+    "experiments/EXP-035/runs/EXP-035-PREFLIGHT-002/check-13.json": {
+      "sha256": "5265f08c7bb46a533c6fa223f99dad94ed60db5f5e551af8dd935249b9677258",
+      "bytes": 657
+    },
+    "experiments/EXP-035/runs/EXP-035-PREFLIGHT-002/check-14.json": {
+      "sha256": "e1f549e71758ac16698a3694d1c8433a9ce9ac460a18cf5960f738371d7f2919",
+      "bytes": 25732
+    },
+    "experiments/EXP-035/runs/EXP-035-PREFLIGHT-002/check-15.json": {
+      "sha256": "4a19dfbcaa0a2c79c49648ce1fdbf80328fd500a158ce70dea9acaca9ebc076f",
+      "bytes": 170
+    },
+    "experiments/EXP-035/runs/EXP-035-PREFLIGHT-002/check-16.json": {
+      "sha256": "0d5971183a72c9da0309a99ccfbd2fb4c6c3f76c645da6445e53ae77ac0142ee",
+      "bytes": 179
+    },
+    "experiments/EXP-035/runs/EXP-035-PREFLIGHT-002/check-17.json": {
+      "sha256": "5e68c27f48e3d1f0e354a0d7ce23c35228636103eac02ca01e0a7103cc9c5605",
+      "bytes": 115
+    },
+    "experiments/EXP-035/runs/EXP-035-PREFLIGHT-002/check-18.json": {
+      "sha256": "981473d21919a2ce4b81f0c6c88fe21c8bb5fcd17090f50275ca2c503272fbb1",
+      "bytes": 25756
+    },
+    "experiments/EXP-035/runs/EXP-035-PREFLIGHT-002/check-19.json": {
+      "sha256": "b2241c3bffd6e3636ee05e5f4c2e61998ffe688e96a3fa83dd52e063b26bcc10",
+      "bytes": 6614
+    },
+    "experiments/EXP-035/runs/EXP-035-PREFLIGHT-002/check-20.json": {
+      "sha256": "f21fe275a55afed38fffc347a9ae1ef097341d7ec684ea78b2afbcf912b7176c",
+      "bytes": 410
+    },
+    "experiments/EXP-035/runs/EXP-035-PREFLIGHT-002/preflight.log": {
+      "sha256": "5e1641e4b455c25a6a5e54bb5876fc70e3053f626bb104be6871c10dc4db8877",
+      "bytes": 281
+    },
+    "experiments/EXP-035/runs/EXP-035-PREFLIGHT-002/preflight_authorization.json": {
+      "sha256": "88672d847798bfbdd2f912a240538e8bd498c956114660aff926583e26d00809",
+      "bytes": 866
+    },
+    "experiments/EXP-035/runs/EXP-035-PREFLIGHT-002/provisional_preflight_evidence.json": {
+      "sha256": "9e7ddf1307c7419b859e79356fbc3404c4b557e806a6bfe8aafe098ec6da5b86",
+      "bytes": 247324
+    },
+    "experiments/EXP-035/runs/EXP-035-PREFLIGHT-002/worker_isolation.json": {
+      "sha256": "5c3f7e5a2ddefadaae7fb945f489b97e93ab2ba768d7f30021ca4acae85b03f2",
+      "bytes": 12173
+    },
+    "experiments/EXP-035/runs/EXP-035-PREFLIGHT-002/worker_result.json": {
+      "sha256": "2afb485f1ecbdd25c087224c9b47562b056c732c8439f7343786896dc19ecfe8",
+      "bytes": 245123
+    },
+    "experiments/EXP-035/runs/EXP-035-INTEGRATION-005/preflight_live_ledger.json": {
+      "sha256": "3ea52062cf0f9660389f3ee17e9d480dccf33eb4876d852f9ff7e4572c2c7af9"
+    }
+  },
+  "temporary_checkpoints": [
+    {
+      "group": "A2",
+      "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-PREFLIGHT-002/preflight-tmp/A2-recovery.pth",
+      "sha256": "d6739268465153f2e505f3c9584f2512044f1f2af34cf57347fc1be789522cb7",
+      "bytes": 79830974
+    },
+    {
+      "group": "B2",
+      "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-PREFLIGHT-002/preflight-tmp/B2-recovery.pth",
+      "sha256": "8d34840891442394f8fbcf370d7fba5950ec5520f99d381e224249d27672321e",
+      "bytes": 79830974
+    },
+    {
+      "group": "B3",
+      "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-PREFLIGHT-002/preflight-tmp/B3-recovery.pth",
+      "sha256": "29e2648d4b793a76b4da8de88373f1a7c2b4b70b1ae56d63053e07bebb4692cf",
+      "bytes": 158786242
+    }
+  ]
+}

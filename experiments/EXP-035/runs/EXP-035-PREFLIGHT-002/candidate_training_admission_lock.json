@@ -1,0 +1,47 @@
+{
+  "experiment": "EXP-035",
+  "kind": "candidate_training_admission",
+  "valid_training_admission": false,
+  "formal_training_authorized": false,
+  "independent_review": "PENDING",
+  "remote_sync": "PENDING",
+  "supervisor_process_exit_confirmation": "PENDING_EXTERNAL_AUDIT",
+  "supervisor_return_status": "completed_child_exit_zero_no_timeout",
+  "identities": {
+    "source_sha256": "9be97e165597cc2911a2919072c0911cebc28bb35441e8ca14183f9403f23f85",
+    "config_sha256": "6a5d2ff909cb09a789d2c1a384fc4fb4356f4f59502e634d482fd2faf00c3d00",
+    "contract_sha256": "f7a9825b925272e8be50d824d149dda85656c2e007bec6627ccf874e87bbe0f7",
+    "cpu_evidence_sha256": "d8688b61af8138d796374d7c462d13185a2de47eebf04bfa1914a35a2f60ebcb",
+    "targeted_cpu_evidence_sha256": "ce5517652a402f48a22b846225056f274049b779515f222f187d9319fcaa7f3b"
+  },
+  "fixed_models": {
+    "A0": "be8d16ba6580ee069fae964686c6989fd737fcbdb369da238c12e68deb6a013f",
+    "B0": "19b1312cbaae49ad95a7d001270c4357d7ea23b2584d19698b0084b3da4b094f",
+    "A1": "5105f95524fa50e5a58b1d0b6ffbf64306ecda688ab4fed5a2a063e4642d8f92",
+    "B1": "21ad97345e5e738417dd4d0d43439e4cf437c8d171fc4a7acdeec5f827200c3c"
+  },
+  "training_data_sha256": "adc25cc0aa6e14ade6e1900573f96fa8e28da0cf8d9475f3f17234b0290be69d",
+  "preflight_authorization_sha256": "88672d847798bfbdd2f912a240538e8bd498c956114660aff926583e26d00809",
+  "preflight_evidence_sha256": "9e7ddf1307c7419b859e79356fbc3404c4b557e806a6bfe8aafe098ec6da5b86",
+  "worker_result_sha256": "2afb485f1ecbdd25c087224c9b47562b056c732c8439f7343786896dc19ecfe8",
+  "supervisor_budget_sha256": "8c6d398287b062c52d65c04c7d28c77d6aab437e3aacf37ea9f5dde0d8653ab1",
+  "supervisor_ledger_sha256": "3ea52062cf0f9660389f3ee17e9d480dccf33eb4876d852f9ff7e4572c2c7af9",
+  "required_checks": [
+    "A1_B1_gated_forward_and_retained_spikes",
+    "A2_B2_fc2_optimizer_scope",
+    "A2_B2_frozen_tensors",
+    "B3_BN_state_adapts_threshold_fixed",
+    "B3_all_parameter_optimizer_scope",
+    "cross_batch_sensitivity_disclosure",
+    "disk_restore_all_optimizer_scheduler_scaler_rng_and_next_step_exact",
+    "fixed_partition_sample_coverage_and_weighted_aggregation",
+    "four_fixed_models_and_structure",
+    "fp32_same_batch_repeatability_and_reset",
+    "isolated_amp_overflow_skip_and_scale",
+    "landlock_cuda_cupy_runtime",
+    "manual_penalty_calls_zero",
+    "sop_fixed_activity_counting_correctness",
+    "three_groups_amp_finite_gradients_and_steps",
+    "train_ids_order_and_worker_isolation"
+  ]
+}

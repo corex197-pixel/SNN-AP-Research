@@ -1,0 +1,17 @@
+{
+  "name": "isolated_amp_overflow_skip_and_scale",
+  "status": "PASSED",
+  "exit_code": 0,
+  "actual": {
+    "nonfinite_gradient": true,
+    "parameter_unchanged": true,
+    "scale_before": 65536.0,
+    "scale_after": 32768.0,
+    "backoff_factor": 0.5,
+    "attempted_steps": 1,
+    "successful_steps": 0,
+    "skipped_steps": 1,
+    "passed": true,
+    "temporary_synthetic_parameter_only": true
+  }
+}

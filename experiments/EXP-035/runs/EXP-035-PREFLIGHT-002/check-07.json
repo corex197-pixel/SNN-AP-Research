@@ -1,0 +1,13 @@
+{
+  "name": "cross_batch_sensitivity_disclosure",
+  "status": "PASSED",
+  "exit_code": 0,
+  "actual": {
+    "source": "EXP-035-BATCH-DIAG-001",
+    "diagnostic_manifest_sha256": "9645e3523f2072dc5ba5b5af9d990f8e369f5dc1d3c86ff8a5b6d9f70210657f",
+    "original_numeric_gate": "FAILED",
+    "normalized_error": 0.0066268290131786915,
+    "historical_tolerance": 1e-05,
+    "contract_identity_verified": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "A2_B2_frozen_tensors",
+  "status": "PASSED",
+  "exit_code": 0,
+  "actual": {
+    "groups": [
+      "A2",
+      "B2"
+    ],
+    "equal_except_fc2": true
+  }
+}

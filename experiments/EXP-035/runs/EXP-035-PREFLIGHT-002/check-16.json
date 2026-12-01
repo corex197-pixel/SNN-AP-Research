@@ -1,0 +1,9 @@
+{
+  "name": "B3_BN_state_adapts_threshold_fixed",
+  "status": "PASSED",
+  "exit_code": 0,
+  "actual": {
+    "BN_running_mean_changed": true,
+    "thresholds_unchanged": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "A2_B2_fc2_optimizer_scope",
+  "status": "PASSED",
+  "exit_code": 0,
+  "actual": {
+    "A2": [
+      "fc2.bias",
+      "fc2.weight"
+    ],
+    "B2": [
+      "fc2.bias",
+      "fc2.weight"
+    ]
+  }
+}
