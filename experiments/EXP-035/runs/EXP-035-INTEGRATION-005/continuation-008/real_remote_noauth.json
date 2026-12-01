@@ -1,0 +1,11 @@
+{
+  "scope": "read-only actual production entry; no user authorization supplied",
+  "review_commit": "114651f44d57593d4ba81f9bef99f63f8ffe5249",
+  "observed": "PermissionError: human preflight authorization missing",
+  "remote_identity_and_cpu_evidence": "passed before authorization refusal",
+  "gpu_query": "not reached by control flow",
+  "real_preflight_directory_exists": false,
+  "new_live_ledger_exists": false,
+  "cpu_limit_note": "additional command and imports not separately measured; included in known accounting limitation",
+  "warning": "record is for the above commit; a later record-only commit must itself be reviewed and checked by the actual entry"
+}
