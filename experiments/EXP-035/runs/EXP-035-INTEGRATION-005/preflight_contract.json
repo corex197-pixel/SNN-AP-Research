@@ -1,0 +1,97 @@
+{
+  "version": "ROUND043-1",
+  "experiment": "EXP-035",
+  "phase": "GPU_OBJECT_PREFLIGHT",
+  "parent_contract": "experiments/EXP-035/runs/EXP-035-INTEGRATION-004/preflight_contract.json",
+  "parent_contract_sha256": "aa806e80b59458b065bfa5ccf30321e5e654266a12d7c0a5fb23107f03ffe456",
+  "config_sha256": "6a5d2ff909cb09a789d2c1a384fc4fb4356f4f59502e634d482fd2faf00c3d00",
+  "fixed_models": [
+    "U0",
+    "U2",
+    "A1",
+    "B1"
+  ],
+  "train_data_sha256": "adc25cc0aa6e14ade6e1900573f96fa8e28da0cf8d9475f3f17234b0290be69d",
+  "checks": [
+    "landlock_cuda_cupy_runtime",
+    "four_fixed_models_and_structure",
+    "A1_B1_gated_forward_and_retained_spikes",
+    "A2_B2_fc2_optimizer_scope",
+    "B3_all_parameter_optimizer_scope",
+    "three_groups_amp_finite_gradients_and_steps",
+    "A2_B2_frozen_tensors",
+    "B3_BN_state_adapts_threshold_fixed",
+    "manual_penalty_calls_zero",
+    "disk_restore_all_optimizer_scheduler_scaler_rng_and_next_step_exact",
+    "train_ids_order_and_worker_isolation",
+    "isolated_amp_overflow_skip_and_scale",
+    "fp32_same_batch_repeatability_and_reset",
+    "fixed_partition_sample_coverage_and_weighted_aggregation",
+    "sop_fixed_activity_counting_correctness",
+    "cross_batch_sensitivity_disclosure"
+  ],
+  "mapping": {
+    "fp32_reset_tail_and_sop": [
+      "fp32_same_batch_repeatability_and_reset",
+      "fixed_partition_sample_coverage_and_weighted_aggregation",
+      "sop_fixed_activity_counting_correctness",
+      "cross_batch_sensitivity_disclosure"
+    ],
+    "all_other_12_checks": "unchanged and required"
+  },
+  "historical_tail_normalized_error_tolerance": 1e-05,
+  "historical_tail_gate": "FAILED in PREFLIGHT-001; numerical criterion not a gate under prospective contract; disclosure required",
+  "mandatory": [
+    "fp32_same_batch_repeatability_and_reset",
+    "fixed_partition_sample_coverage_and_weighted_aggregation",
+    "sop_fixed_activity_counting_correctness"
+  ],
+  "disclosure_required": "cross_batch_sensitivity_disclosure",
+  "diagnostic_raw_manifest": "experiments/EXP-035/runs/EXP-035-DIAG-AUDIT-001/raw_file_manifest.json",
+  "diagnostic_raw_manifest_sha256": "9645e3523f2072dc5ba5b5af9d990f8e369f5dc1d3c86ff8a5b6d9f70210657f",
+  "failed_preflight_ledger": "experiments/EXP-035/runs/EXP-035-INTEGRATION-004/preflight_live_ledger.json",
+  "failed_preflight_ledger_sha256": "438cd4c775e465abd6212ac363bb7ddca459608327414603deacf2d822a17f9d",
+  "diagnostic_ledger": "experiments/EXP-035/runs/EXP-035-DIAG-PREP-001/diagnostic_live_ledger.json",
+  "diagnostic_ledger_sha256": "84aaedba29905586e5e3ed074103933dd848b9fecd226561f4a3ccc4a9b25719",
+  "object_samples": {
+    "fixed_batch_train": "first 84 ordered training IDs, batches [64,20]",
+    "structure": "first 512 ordered training IDs, eight batches of 64",
+    "amp_update": "first 256 train IDs, fixed historical training transform; two consecutive temporary updates per A2 B2 B3 and replay second from real disk"
+  },
+  "evaluation_protocol": {
+    "samples": 4500,
+    "batch_size": 64,
+    "batch_sizes": "70*64+20",
+    "groups": [
+      "A0",
+      "A1",
+      "A2",
+      "B0",
+      "B1",
+      "B2",
+      "B3"
+    ],
+    "shuffle": false,
+    "drop_last": false,
+    "T": 4,
+    "AMP": false,
+    "TF32": false
+  },
+  "tolerances": {
+    "same_batch_repeat_exact": true,
+    "gated_logit_max_abs": 1e-05,
+    "retained_spikes_mismatch": 0,
+    "disk_next_update_max_abs": 0,
+    "sop_reference_atol": 0.01,
+    "sop_reference_rtol": 1e-06,
+    "all_finite": true
+  },
+  "future_resources": {
+    "gpu_wall_seconds": 600,
+    "cpu_seconds": 1200,
+    "status": "PROPOSED_NOT_AUTHORIZED"
+  },
+  "formal_training_authorized": false,
+  "gpu_execution": "PENDING",
+  "notes": "Prospective change approved DEC-043; old contract and failed historical result remain unchanged. SOP tolerance is predeclared before any new GPU data; theoretical counts not energy."
+}
