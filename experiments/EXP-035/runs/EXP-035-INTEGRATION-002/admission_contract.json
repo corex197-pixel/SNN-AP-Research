@@ -1,0 +1,42 @@
+{
+  "run_id": "EXP-035-INTEGRATION-002",
+  "parent_contracts": [
+    "experiments/EXP-035/admission_contract.json",
+    "experiments/EXP-035/runs/EXP-035-INTEGRATION-001/admission_contract.json"
+  ],
+  "required_cpu": [
+    "four_stage_real_entry",
+    "actual_fixed_model_load",
+    "three_group_train",
+    "seven_group_evaluation",
+    "landlock_actual_entry",
+    "actual_entry_four_torch_workers",
+    "atomic_checkpoint_and_restoration",
+    "remote_identity",
+    "interactive_human_authorization",
+    "cumulative_supervisor",
+    "actual_entry_all_negative_and_synthetic_positive",
+    "output_and_numeric_gates"
+  ],
+  "required_gpu_pending": [
+    "A1_B1_actual_forward_equivalence",
+    "AMP_overflow_and_update",
+    "optimizer_scope_frozen_buffers",
+    "disk_recovery_next_update",
+    "cuda_cupy_landlock",
+    "real_train_endpoint_evaluation_admission",
+    "tail_reset_sops"
+  ],
+  "negative_scenarios": [
+    "missing_object_evidence",
+    "model_config_source_mismatch",
+    "remote_lock_unsynced",
+    "missing_human",
+    "isolation_failure",
+    "missing_required_check",
+    "train_validation_access",
+    "missing_endpoint",
+    "budget_exhausted"
+  ],
+  "rule": "Each stage identity, evidence, remote reference, process isolation, scoped resource budget and explicit stage-specific human authorization required; no validator-only or unconditional-denial testing substitutes. Preserve historical contracts."
+}
