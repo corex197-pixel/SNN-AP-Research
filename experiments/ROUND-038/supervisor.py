@@ -52,7 +52,7 @@ class Real:
   t=e.get('tests',{})
   if e.get('mode')!='targeted_synthetic_CPU_only' or e.get('gpu_calls')!=0 or e.get('model_forward_calls')!=0 or e.get('optimizer_step_calls')!=0 or set(t)!={'disk_rng','scheduler','amp_overflow','freeze','candidate'} or any(v.get('passed') is not True for v in t.values()):raise PermissionError('targeted CPU evidence incomplete')
   if not t['disk_rng'].get('disk_state_exact') or not t['disk_rng'].get('next_draw_exact') or t['scheduler'].get('saved_epoch')!=1 or t['scheduler'].get('continued_epoch')!=2 or t['scheduler'].get('optimizer_step_calls')!=0:raise PermissionError('RNG or scheduler CPU evidence invalid')
-  if not t['amp_overflow'].get('bad_scale_rejected') or not t['freeze'].get('non_target_mutation_rejected') or not t['freeze'].get('B3_threshold_mutation_rejected') or not t['candidate'].get('failed_exit_timeout_overrun_missing_check_rejected') or t['candidate'].get('real_training_authorization_created') is not False:raise PermissionError('targeted negative evidence invalid')
+  if not t['amp_overflow'].get('bad_scale_rejected') or not t['freeze'].get('non_target_mutation_rejected') or not t['freeze'].get('B3_threshold_mutation_rejected') or not t['candidate'].get('failed_exit_timeout_overrun_missing_check_rejected') or not t['candidate'].get('actual_bind_function_tested') or not t['candidate'].get('ledger_mismatch_rejected') or not t['candidate'].get('external_supervisor_exit_still_required') or t['candidate'].get('real_training_authorization_created') is not False:raise PermissionError('targeted negative evidence invalid')
  def confirm(self,challenge):
   if not sys.stdin.isatty():return False
   print('Type exactly: '+challenge,flush=True);return input().strip()==challenge

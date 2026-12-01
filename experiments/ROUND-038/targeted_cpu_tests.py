@@ -1,10 +1,10 @@
 """Synthetic CPU checks: no real model forward, optimizer step or GPU."""
-import os,json,random,tempfile,time,copy,warnings
+import os,json,random,tempfile,time,copy,warnings,sys,hashlib
 from pathlib import Path
 os.environ['CUDA_VISIBLE_DEVICES']='';os.environ['OMP_NUM_THREADS']='1';os.environ['OPENBLAS_NUM_THREADS']='1'
 import numpy as np,torch
 from recovery_utils import capture_rng,restore_rng,exact,require_frozen,overflow_result
-from finalizer import validate
+from finalizer import validate,bind
 R=Path(__file__).resolve().parents[2];O=R/'experiments/EXP-035/runs/EXP-035-INTEGRATION-004';start=time.process_time();tests={}
 random.seed(71);np.random.seed(72);torch.manual_seed(73);saved_rng=capture_rng(include_cuda=False)
 with tempfile.TemporaryDirectory(prefix='exp035-rng-',dir='/tmp') as temp:
@@ -33,5 +33,18 @@ for change in ['failed_exit','timeout','overrun','missing_check']:
  if change=='missing_check':pp['actual_checks'].pop()
  try:validate(pp,r,bb,auth,contract);raise AssertionError(change+' accepted')
  except ValueError:pass
-tests['candidate']={'passed':True,'synthetic_success_path':True,'failed_exit_timeout_overrun_missing_check_rejected':True,'real_training_authorization_created':False}
+# Exercise actual finalizer binding with isolated synthetic files and real immutable hash constants.
+sys.path.insert(0,str(R/'experiments/ROUND-037'))
+from model_loader import FILES
+real_contract=json.loads((O/'preflight_contract.json').read_text());fixed={n:h for n,(p,h) in FILES.items()}
+with tempfile.TemporaryDirectory(prefix='exp035-finalizer-',dir='/tmp') as td:
+ root=Path(td);dir_contract=root/'EXP-035-INTEGRATION-004';dir_contract.mkdir();contract_path=dir_contract/'preflight_contract.json';contract_path.write_text(json.dumps(real_contract));dir_run=root/'SYNTHETIC';dir_run.mkdir();contract_sha=hashlib.sha256(contract_path.read_bytes()).hexdigest();fixture_auth={'authorization':'interactive exact challenge','gpu_cap':10,'cpu_cap':20,'identity':{'contract_sha256':contract_sha,'source_sha256':'synthetic','config_sha256':'synthetic','cpu_evidence_sha256':'synthetic','targeted_cpu_evidence_sha256':'synthetic'}}
+ rr=[{'name':n,'status':'PASSED','exit_code':0,'actual':{'synthetic':True}} for n in real_contract['checks']];rr.append({'name':'fixed_parent_files_after','status':'PASSED','exit_code':0,'actual':fixed});prov={'source':'real_GPU_object_preflight','formal_training_authorized':False,'valid_training_admission':False,'preflight_authorization':fixture_auth,'actual_checks':rr,'required_checks':real_contract['checks'],'training_data_sha256':real_contract['train_data_sha256'],'fixed_models':fixed}
+ result={'backend':'run','records':rr};budget={'stage':'FINISHED','exit_code':0,'timeout':None,'gpu_wall_seconds':2,'measured_cpu_seconds':3};ledger={'state':'FINISHED','exit_code':0,'timeout':None,'gpu_wall_used':2,'cpu_measured':3,'gpu_cap':10,'cpu_cap':20}
+ for name,value in [('provisional_preflight_evidence.json',prov),('worker_result.json',result),('budget_finished.json',budget),('preflight_authorization.json',fixture_auth)]: (dir_run/name).write_text(json.dumps(value))
+ ledgerpath=root/'ledger.json';ledgerpath.write_text(json.dumps(ledger));candidate=bind(dir_run,real_contract,fixture_auth,ledgerpath);assert candidate['valid_training_admission'] is False and candidate['supervisor_process_exit_confirmation']=='PENDING_EXTERNAL_AUDIT'
+ ledger['gpu_wall_used']=3;ledgerpath.write_text(json.dumps(ledger))
+ try:bind(dir_run,real_contract,fixture_auth,ledgerpath);raise AssertionError('inconsistent ledger accepted')
+ except ValueError:pass
+tests['candidate']={'passed':True,'synthetic_success_path':True,'failed_exit_timeout_overrun_missing_check_rejected':True,'actual_bind_function_tested':True,'ledger_mismatch_rejected':True,'external_supervisor_exit_still_required':True,'real_training_authorization_created':False}
 result={'mode':'targeted_synthetic_CPU_only','tests':tests,'cpu_seconds_after_imports':time.process_time()-start,'model_forward_calls':0,'optimizer_step_calls':0,'gpu_calls':0};(O/'targeted_cpu_tests.json').write_text(json.dumps(result,indent=2)+'\n');print(json.dumps(result,indent=2))
