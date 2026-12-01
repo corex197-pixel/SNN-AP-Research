@@ -1,0 +1,15 @@
+{
+  "history_ledgers": [
+    "experiments/EXP-035/resource_ledger.json",
+    "experiments/EXP-035/runs/EXP-035-INTEGRATION-001/resource_ledger.json",
+    "experiments/EXP-035/runs/EXP-035-INTEGRATION-002/resource_ledger.json",
+    "experiments/EXP-035/runs/EXP-035-INTEGRATION-003/resource_ledger.json",
+    "experiments/EXP-035/runs/EXP-035-INTEGRATION-004/resource_ledger.json",
+    "experiments/EXP-035/runs/EXP-035-INTEGRATION-004/preflight_live_ledger.json",
+    "experiments/EXP-035/runs/EXP-035-DIAG-PREP-001/diagnostic_live_ledger.json"
+  ],
+  "stage": "RUNNING",
+  "gpu_wall_cap": 600,
+  "cpu_cap": 1200,
+  "start_unix": 1796122304.326596
+}

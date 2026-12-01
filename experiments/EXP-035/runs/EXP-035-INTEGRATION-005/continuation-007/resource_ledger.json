@@ -1,0 +1,13 @@
+{
+  "round": "ROUND-043",
+  "original_cpu_cap_seconds": 600,
+  "prior_recorded_seconds": 0.166105565,
+  "cumulative_known_test_cpu_seconds_approx": 101.230110856,
+  "limitations": "other command/import CPU and short-lived or reaped grandchildren are not completely counted; no budget reset",
+  "gpu_calls": 0,
+  "real_model_forward": 0,
+  "real_model_backward": 0,
+  "optimizer_steps": 0,
+  "formal_training_epochs": 0,
+  "protected_dataset_content_reads": 0
+}

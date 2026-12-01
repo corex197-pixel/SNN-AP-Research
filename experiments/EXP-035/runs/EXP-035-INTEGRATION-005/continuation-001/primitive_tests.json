@@ -1,0 +1,61 @@
+{
+  "tests": [
+    {
+      "name": "integer_sop_fanout",
+      "ok": true,
+      "details": [
+        {
+          "geometry": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "count": 2315
+        },
+        {
+          "geometry": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "count": 1364
+        },
+        {
+          "geometry": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "count": 2983
+        },
+        {
+          "geometry": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "count": 2448
+        }
+      ]
+    },
+    {
+      "name": "exact_batch_sequence",
+      "ok": true,
+      "details": {
+        "accuracy": 0.6,
+        "CE": 3.0,
+        "SOP_sample_weighted": 6.0,
+        "SOP_author": 0.234375,
+        "samples": 5
+      }
+    }
+  ],
+  "cpu_seconds_after_import": 0.031112290999999903,
+  "gpu_calls": 0,
+  "real_model_forward": 0,
+  "optimizer_updates": 0
+}

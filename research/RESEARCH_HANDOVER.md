@@ -52,3 +52,8 @@ EXP-035-BATCH-DIAG-001 COMPLETED：首个已观察差异 conv3.conv，conv4.acti
 ## ROUND-043 交接（PARTIAL）
 
 新合同在 960c706 先固定；合成加权/SOP/有限性和历史证据绑定测试已保存。生产工作负载、监督/worker/候选锁及实际评价聚合接线与 CPU 回归未完成，不存在可用 GPU 预检启动命令。见 EXP-035-INTEGRATION-005/REPORT.md。EXP-035 BLOCKED；H-033/034/035 UNTESTED。
+
+
+## ROUND-043 续执行交接
+
+保留原 PARTIAL 记录；现已完成预检生产链 CPU 集成及 17 项回归和附加拒绝测试，见 EXP-035-INTEGRATION-005/continuation-007/REPORT.md。真实 GPU 尚未运行，EXP-035 BLOCKED。人工批准、独立审查和预算均不能由 CPU 结果替代。

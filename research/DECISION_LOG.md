@@ -161,3 +161,6 @@ DEC-039 REPAIR — TARGETED COVERAGE PATCH 经用户批准，追加 CPU 上限 6
 ## DEC-043 — REFINE + RESUME PREFLIGHT
 
 科研负责人批准前瞻性固定批次合同及仅 CPU 集成准备；旧合同和失败不变。当前仅完成部分 CPU 原型，生产入口及后续 GPU 使用均不可启动；新 GPU 须另行批准。
+
+
+ROUND-043 续执行沿用已批准 DEC-043，无新决策；新合同生产链已 CPU 集成，所有真实 GPU 条件仍 PENDING，等待独立审核和单独授权。

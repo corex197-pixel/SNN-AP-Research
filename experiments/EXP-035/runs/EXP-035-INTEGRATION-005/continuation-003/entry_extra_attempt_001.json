@@ -1,0 +1,7 @@
+{
+  "status": "FAILED",
+  "stage": "test import before GPU",
+  "error": "ModuleNotFoundError: No module named 'supervisor'",
+  "cause": "incorrect root parent index",
+  "correction": "continuation-004 script uses parents[5]"
+}

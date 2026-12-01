@@ -1,0 +1,40 @@
+{
+  "tests": [
+    {
+      "name": "history_tamper",
+      "passed": true,
+      "details": {
+        "four_identities_tamper_rejected": true
+      }
+    },
+    {
+      "name": "old_contract_mix",
+      "passed": true,
+      "details": {
+        "old_contract_rejected": true
+      }
+    },
+    {
+      "name": "candidate_missing_checks",
+      "passed": true,
+      "details": {
+        "missing_each_of_four_rejected": true,
+        "supervisor_failure_rejected": true,
+        "candidate_file_created": false,
+        "synthetic_in_memory_only": true
+      }
+    },
+    {
+      "name": "actual_cpu_proof_binding",
+      "passed": true,
+      "details": {
+        "production_17_item_evidence_verified": true,
+        "prior_targeted_evidence_verified": true
+      }
+    }
+  ],
+  "cpu_seconds_self": 4.186816,
+  "gpu_calls": 0,
+  "real_model_forwards": 0,
+  "optimizer_updates": 0
+}

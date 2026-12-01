@@ -1,0 +1,7 @@
+{
+  "status": "FAILED",
+  "error": "ModuleNotFoundError: No module named 'policy'",
+  "stage": "CPU test script import; no worker or GPU",
+  "resolution": "add existing ROUND-038 policy directory to test process import path",
+  "historical_outputs_unchanged": true
+}
