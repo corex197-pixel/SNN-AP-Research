@@ -1,0 +1,62 @@
+{
+  "version": "ROUND039-1",
+  "experiment": "EXP-035",
+  "phase": "GPU_OBJECT_PREFLIGHT",
+  "contract_inherits": [
+    "experiments/EXP-035/admission_contract.json",
+    "experiments/EXP-035/runs/EXP-035-INTEGRATION-001/admission_contract.json",
+    "experiments/EXP-035/runs/EXP-035-INTEGRATION-002/admission_contract.json",
+    "experiments/EXP-035/runs/EXP-035-INTEGRATION-003/preflight_contract.json"
+  ],
+  "fixed_models": [
+    "U0",
+    "U2",
+    "A1",
+    "B1"
+  ],
+  "train_data_sha256": "adc25cc0aa6e14ade6e1900573f96fa8e28da0cf8d9475f3f17234b0290be69d",
+  "sample_protocol": {
+    "structure": "first 512 train IDs in fixed order, eval transform, 8 batches of 64",
+    "tail": "first 3 train IDs: compare 3 versus 2+1",
+    "amp_update": "first 256 train IDs, fixed historical training transform; two consecutive temporary updates per A2 B2 B3 and replay second from real disk",
+    "id_source": "fixed ordered train-only IDs, not validation"
+  },
+  "checks": [
+    "landlock_cuda_cupy_runtime",
+    "four_fixed_models_and_structure",
+    "A1_B1_gated_forward_and_retained_spikes",
+    "A2_B2_fc2_optimizer_scope",
+    "B3_all_parameter_optimizer_scope",
+    "three_groups_amp_finite_gradients_and_steps",
+    "A2_B2_frozen_tensors",
+    "B3_BN_state_adapts_threshold_fixed",
+    "manual_penalty_calls_zero",
+    "disk_restore_all_optimizer_scheduler_scaler_rng_and_next_step_exact",
+    "train_ids_order_and_worker_isolation",
+    "fp32_reset_tail_and_sop",
+    "isolated_amp_overflow_skip_and_scale"
+  ],
+  "tolerances": {
+    "gated_logit_max_abs": 1e-05,
+    "retained_spikes_mismatch": 0,
+    "disk_next_update_max_abs": 0,
+    "tail_normalized_error": 1e-05,
+    "threshold_bitwise_equal": true,
+    "all_finite": true
+  },
+  "scope": "temporary deep-copy objects, no fixed checkpoints modified; no official test or validation; all checks pending until separately authorized GPU preflight",
+  "suggested_budget": {
+    "gpu_wall_seconds": 600,
+    "cpu_seconds": 1200,
+    "status": "PROPOSAL_ONLY_NOT_AUTHORIZED"
+  },
+  "parent_contract_sha256": "b11669617c2b56b2702f2c40a9b17d07dc286defefed25e5e503c19b6a4d4d72",
+  "coverage_additions": {
+    "disk_rng": "reloaded python/numpy/torch/cuda; compare saved and restored and both final RNG states",
+    "scheduler": "step once before saving; compare noninitial and after next update",
+    "freeze": "A2 B2 non-target state checked after first and each branch second step; threshold checked all groups each step",
+    "input": "set historical seed 12450 and dataloader generator 99912451 before loading; record IDs labels and augmented input SHA256",
+    "isolation": "single-thread and inherited protected fd checks before Landlock",
+    "candidate": "provisional only until supervisor exit zero, no timeout, budget finished and independent review"
+  }
+}
