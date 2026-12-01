@@ -182,3 +182,8 @@ ROUND-045 有限收尾继续使用既有 DEC-045；理论研究员接受历史 G
 ## ROUND-047
 
 DEC-047 — ARCHIVE + PREPARE EVALUATION：接受用户对训练归档及限额 CPU 工程准备的授权；三组训练审计见 EXP-035-INTEGRATION-007。终点与评价各需独立审核、独立人工确认及新的 GPU 资源授权；本轮不进行真实计算。
+
+
+## ROUND-048
+
+DEC-048 — CONTINUE + EXECUTE ENDPOINT：负责人认可限定范围独立源码审核，批准一次负责人交互启动的固定 GPU 终点准入，单 RTX 4090、GPU 600 秒、CPU 1200 秒及共享与空间条件；本次仅归档审核并准备入口，正式评价不在授权范围。

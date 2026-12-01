@@ -1,0 +1,12 @@
+{
+  "status": "INDEPENDENT_REVIEW_PASSED",
+  "scope": "EXP-035 endpoint and seven-group evaluation source and CPU entry readiness",
+  "source_sha256": "97908a6575ed1f30b91f81adcb1d513c96a124e70fcff0259ab6678a72f6b85d",
+  "contract_sha256": "7215195be3ea0267abef5890d6a1570bd24d4b4b6e3ccb29ad211fb5f38fa4c3",
+  "cpu_sha256": "7130e67fbddfc0e8cab72d77fdd4bcb1a75d9b9eea76bf335fe83e0994f4bed4",
+  "fixed_models_sha256": "b97d0050415160a42ad22e8240c73f0d43f7d03c409bb413258554f339c49871",
+  "reviewed_commit": "a33beeb8c3fce3c6cd3923c7db3c65fefb30042a",
+  "reviewer_statement": "理论研究员ChatGPT已实际访问GitHub，核验固定提交a33beeb8c3fce3c6cd3923c7db3c65fefb30042a及真实远程分支。\n\n实际核查：\n\n- 相对6354d22版本的24个变更文件。\n- FOLLOWUP_REPORT.md。\n- ENTRY_REVIEW_REQUIREMENTS.md。\n- evaluate.py。\n- evaluation_core.py。\n- supervisor.py。\n- cpu_followup_tests.py。\n- v7实际生产证据门槛失败记录。\n- v8专项CPU测试原始证据。\n- 继承v6 CPU测试证据。\n- 最新资源账本。\n- v6及v8完整源码清单变化。\n\n独立重新计算了17个关键文件SHA256，包括6个关键身份文件、ROUND-047全部10个源码文件及ROUND-047-TASK.md，全部匹配。\n\n确认：\n\n1. 完整验证阶段与30次推理计时阶段的峰值显存已分别记录。\n2. 保持5次warmup、30次正式测量及原前向计时范围。\n3. 推理计时阶段起止时间、原始耗时和总体设备负载已实现记录。\n4. 每组完成后立即独立保存实际结果，禁止覆盖。\n5. 仅七组全部完成且配对通过后才生成完整科学性能门槛结果。\n6. 原终点合同、固定模型和终点计算源码未改变。\n7. 原worker及Landlock隔离策略未改变。\n8. 接受v6的16项CPU入口测试证据及v8的4项针对性测试证据。\n9. v7模式名称不一致的真实失败记录得到保留，v8已修复。\n10. 全部正式训练成果和历史证据继续保留。\n\n正式审核结论：\n\nINDEPENDENT_REVIEW_PASSED\n\n审核范围：\n\nEXP-035 endpoint and seven-group evaluation source and CPU entry readiness.\n\n接受ROUND047-1固定终点合同及当前生产入口的源码、CPU工程准备成果。\n\n不要求继续修改源码、重复CPU回归或重新GPU预检。\n\n本审核未在服务器重新执行测试，未独立读取服务器二进制检查点内容，未实际执行GPU终点前向或正式评价。\n\n113项源码清单中未被逐文件独立复算的依赖文件仍须由实际生产入口核验。\n\nCPU测试不能替代真实GPU对象检查。\n\n设备总体负载不能独立识别其他用户造成的资源竞争，实际资源及性能局限须继续披露。\n\n仅允许在真实审核归档、科研负责人单独批准资源、实际入口身份核验和交互式人工确认通过后，执行一次固定GPU终点准入。\n\n不授权正式验证集性能评价。",
+  "review_date_utc": "2026-12-01",
+  "source": "User-supplied ROUND-048 section 2 independent review statement, acknowledged by research lead; recorded without expanding its scope."
+}

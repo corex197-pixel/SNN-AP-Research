@@ -247,3 +247,8 @@ EXP-035-PREFLIGHT-002 实际 16 项合同记录完成、CPU 审计通过；候�
 DEC-047：EXP-035-TRAIN-001 三组各五轮训练已归档审计；EXP-035 整体仍 BLOCKED。终点及七组评价入口完成 CPU 合成回归，真实 GPU 对象准入和验证评价未运行，等待独立审核及分别授权。H-033/H-034/H-035 UNTESTED；理论 v0.3.3；PD-TKD STOPPED。
 
 ROUND-047 续执行：修正独立计时显存及逐组结果保护，v8 CPU 合成测试通过，实际 GPU 终点及评价仍 PENDING；见 EXP-035-INTEGRATION-007/FOLLOWUP_REPORT.md。
+
+
+## ROUND-048
+
+负责人认可 a33beeb8 的限定范围独立源码审核；真实审核声明已归档。EXP-035-TRAIN-001 训练完成；固定终点准入已授权由负责人交互启动，但尚未执行，正式评价亦未执行。EXP-035 整体未完成；H-033/H-034/H-035 UNTESTED，理论 v0.3.3，PD-TKD STOPPED。

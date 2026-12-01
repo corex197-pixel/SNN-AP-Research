@@ -79,3 +79,8 @@ EXP-035-INTEGRATION-006/independent_training_review.json 记录负责人认可�
 ROUND-047：TRAIN-001 三组训练各 5 轮完成；检查点与资源审计、终点/评价入口和 v6 合成 CPU 测试见 EXP-035-INTEGRATION-007/INTEGRATION_REPORT.md。entry_review.json 尚不存在；真实终点、正式评价均未运行，详见 ENTRY_REVIEW_REQUIREMENTS.md。不要将训练指标当作验证性能。
 
 ROUND-047 续执行：修正独立计时显存及逐组结果保护，v8 CPU 合成测试通过，实际 GPU 终点及评价仍 PENDING；见 EXP-035-INTEGRATION-007/FOLLOWUP_REPORT.md。
+
+
+## ROUND-048
+
+ROUND-048：源码独立审核已获负责人认可并归档于 EXP-035-INTEGRATION-007/entry_review.json。固定终点已批准由负责人亲自交互启动，尚未运行；正式评价未授权。入口、合同、证据及资源限制见 ROUND-048-TASK.md。
