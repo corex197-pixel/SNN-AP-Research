@@ -1,0 +1,1 @@
+{"authorization": "interactive exact challenge", "scope": "EXP-035 endpoint", "identities": {"contract_sha256": "7215195be3ea0267abef5890d6a1570bd24d4b4b6e3ccb29ad211fb5f38fa4c3", "models_sha256": "b97d0050415160a42ad22e8240c73f0d43f7d03c409bb413258554f339c49871", "source_sha256": "47db6d5c00564fa116eaaf1e2953e03561ba59ba59be9d5e459e134d6d224e9f"}, "gpu_cap": 120, "cpu_cap": 600}

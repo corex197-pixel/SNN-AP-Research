@@ -240,3 +240,8 @@ EXP-035-PREFLIGHT-002 实际 16 项合同记录完成、CPU 审计通过；候�
 ## ROUND-046 独立审核与训练授权
 
 科研负责人认可理论研究员针对 c497b487b6fa336827a76cb834416ae5411161c5 的 INDEPENDENT_REVIEW_PASSED 限定结论，批准 A2/B2/B3 各 5 轮、单 RTX4090 GPU 1800 秒 / CPU 5400 秒；真实独立审核记录已单独归档，原候选锁未改。正式训练尚未执行，须负责人亲自交互启动及确认；终点准入和验证评价未执行。EXP-035 未完成，H-033/034/035 UNTESTED，v0.3.3，PD-TKD STOPPED。
+
+
+## ROUND-047
+
+DEC-047：EXP-035-TRAIN-001 三组各五轮训练已归档审计；EXP-035 整体仍 BLOCKED。终点及七组评价入口完成 CPU 合成回归，真实 GPU 对象准入和验证评价未运行，等待独立审核及分别授权。H-033/H-034/H-035 UNTESTED；理论 v0.3.3；PD-TKD STOPPED。

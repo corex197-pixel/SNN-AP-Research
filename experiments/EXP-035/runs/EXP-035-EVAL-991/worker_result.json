@@ -1,0 +1,17 @@
+{
+  "backend": "fake",
+  "records": [
+    {
+      "name": "synthetic_boundary",
+      "status": "PASSED",
+      "actual": {
+        "real_model_calls": 0,
+        "real_validation_access": 0
+      }
+    }
+  ],
+  "result": {
+    "synthetic": true
+  },
+  "synthetic": true
+}

@@ -1,0 +1,7 @@
+{
+  "exit_code": 1,
+  "timeout": null,
+  "gpu_wall_seconds": 3.8995626233518124,
+  "measured_cpu_seconds": 6.098796,
+  "limitations": "CPU polling can miss short or reaped descendants"
+}

@@ -1,0 +1,13 @@
+{
+  "round": "ROUND-047",
+  "cpu_budget_seconds": 1200,
+  "cpu_test_recorded_seconds": 205.562393,
+  "cpu_audits_recorded_seconds": 12.763134914,
+  "known_recorded_cpu_seconds": 218.325527914,
+  "limitations": "Partial accounting: imports, shell and Git operations, other inspection and short or already-reaped descendants are not all counted. No complete process-tree accounting.",
+  "new_gpu_seconds": 0,
+  "new_real_model_forward": 0,
+  "new_real_model_backward": 0,
+  "new_optimizer_updates": 0,
+  "new_validation_access": 0
+}

@@ -1,0 +1,210 @@
+{
+  "mode": "ROUND047_REAL_ENTRY_CPU_FIXTURE",
+  "tests": [
+    {
+      "name": "missing_endpoint",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "reason": "synthetic missing A2",
+        "validation_loader_calls": 0,
+        "evaluation_calls": 0,
+        "actual_supervisor": true
+      }
+    },
+    {
+      "name": "endpoint_hash",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "reason": "model mismatch A2",
+        "validation_loader_calls": 0,
+        "evaluation_calls": 0,
+        "actual_supervisor": true
+      }
+    },
+    {
+      "name": "missing_forward_evidence",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "reason": "endpoint evidence incomplete",
+        "validation_loader_calls": 0,
+        "evaluation_calls": 0,
+        "actual_supervisor": true
+      }
+    },
+    {
+      "name": "incomplete_training",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "reason": "training evidence invalid",
+        "validation_loader_calls": 0,
+        "evaluation_calls": 0,
+        "actual_supervisor": true
+      }
+    },
+    {
+      "name": "unreviewed_endpoint",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "reason": "endpoint independent review missing/mismatch",
+        "validation_loader_calls": 0,
+        "evaluation_calls": 0,
+        "actual_supervisor": true
+      }
+    },
+    {
+      "name": "source_config",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "source_rejected": true,
+        "config_rejected": true,
+        "validation_loader_calls": 0,
+        "evaluation_calls": 0
+      }
+    },
+    {
+      "name": "missing_human",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "reason": "human stage authorization missing",
+        "validation_loader_calls": 0,
+        "evaluation_calls": 0,
+        "actual_supervisor": true
+      }
+    },
+    {
+      "name": "validation_identity",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "validation_loader_calls": 0,
+        "evaluation_calls": 0,
+        "synthetic_file_only": true,
+        "actual_worker": true
+      }
+    },
+    {
+      "name": "direct_worker",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "validation_loader_calls": 0,
+        "evaluation_calls": 0,
+        "exit_code": 1
+      }
+    },
+    {
+      "name": "ledger_conflict",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "reason": "prior attempt/ledger exists; no auto retry",
+        "validation_loader_calls": 0,
+        "evaluation_calls": 0,
+        "actual_supervisor": true
+      }
+    },
+    {
+      "name": "missing_check",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "reason": "endpoint evidence incomplete",
+        "validation_loader_calls": 0,
+        "evaluation_calls": 0,
+        "actual_supervisor": true
+      }
+    },
+    {
+      "name": "synthetic_not_authorized",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "reason": "endpoint candidate identity or synthetic scope invalid",
+        "validation_loader_calls": 0,
+        "evaluation_calls": 0,
+        "actual_supervisor": true
+      }
+    },
+    {
+      "name": "positive_endpoint",
+      "passed": true,
+      "actual": {
+        "workers": 4,
+        "denied_each": 8,
+        "real_model_calls": 0,
+        "real_validation_access": 0,
+        "candidate_lock_exists": false,
+        "output": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-ENDPOINT-995"
+      }
+    },
+    {
+      "name": "positive_evaluation",
+      "passed": true,
+      "actual": {
+        "workers": 4,
+        "denied_each": 8,
+        "real_model_calls": 0,
+        "real_validation_access": 0,
+        "candidate_lock_exists": false,
+        "output": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-EVAL-995"
+      }
+    },
+    {
+      "name": "paired_statistics",
+      "passed": true,
+      "actual": {
+        "deterministic": true,
+        "unpaired_rejected": true,
+        "replicates": 2000,
+        "seed": 20261128,
+        "synthetic_only": true
+      }
+    },
+    {
+      "name": "precision_contract",
+      "passed": true,
+      "actual": {
+        "static_checks_pass": true,
+        "gpu_calls": 0,
+        "actual_runtime": "PENDING"
+      }
+    }
+  ],
+  "passed": [
+    "missing_endpoint",
+    "endpoint_hash",
+    "missing_forward_evidence",
+    "incomplete_training",
+    "unreviewed_endpoint",
+    "source_config",
+    "missing_human",
+    "validation_identity",
+    "direct_worker",
+    "ledger_conflict",
+    "missing_check",
+    "synthetic_not_authorized",
+    "positive_endpoint",
+    "positive_evaluation",
+    "paired_statistics",
+    "precision_contract"
+  ],
+  "gpu_calls": 0,
+  "real_model_forward": 0,
+  "real_validation_access": 0,
+  "fixed_identities": {
+    "source_sha256": "47db6d5c00564fa116eaaf1e2953e03561ba59ba59be9d5e459e134d6d224e9f",
+    "contract_sha256": "7215195be3ea0267abef5890d6a1570bd24d4b4b6e3ccb29ad211fb5f38fa4c3",
+    "models_sha256": "b97d0050415160a42ad22e8240c73f0d43f7d03c409bb413258554f339c49871"
+  },
+  "cpu_seconds_self": 16.805885,
+  "cpu_seconds_children": 17.337158000000002,
+  "wall_seconds": 30.872976910322905,
+  "limitations": "review, human and GPU boundary use explicit synthetic fixtures; actual stage supervisor and worker are exercised; no actual inference; polling may miss reaped children"
+}

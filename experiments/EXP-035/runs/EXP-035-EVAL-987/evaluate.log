@@ -1,0 +1,10 @@
+/home/heiyuming/.local/lib/python3.11/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+Traceback (most recent call last):
+  File "/home/hym/keyan1/experiments/ROUND-047/cpu_worker.py", line 12, in <module>
+    try:worker.run(sys.argv[1],sys.argv[2],sys.argv[3],fake,synthetic_data=os.environ['ROUND047_FAKE_DATA'],synthetic_sha=os.environ['ROUND047_FAKE_SHA'])
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hym/keyan1/experiments/ROUND-047/worker.py", line 38, in run
+    if not expected_sha or sha(data)!=expected_sha:raise PermissionError('authorized stage dataset identity mismatch')
+                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: authorized stage dataset identity mismatch

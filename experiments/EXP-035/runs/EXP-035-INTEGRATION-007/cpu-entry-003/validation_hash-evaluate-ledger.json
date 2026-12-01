@@ -1,0 +1,10 @@
+{
+  "state": "FINISHED",
+  "stage": "evaluate",
+  "run_id": "EXP-035-EVAL-986",
+  "exit_code": 1,
+  "timeout": null,
+  "gpu_wall_seconds": 3.904490605928004,
+  "measured_cpu_seconds": 6.195419999999999,
+  "limitations": "CPU polling can miss short or reaped descendants"
+}

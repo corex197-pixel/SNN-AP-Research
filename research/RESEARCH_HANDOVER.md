@@ -72,3 +72,8 @@ PRE-002 原始证据及对象级审核见 EXP-035-INTEGRATION-006/PREFLIGHT_AUDI
 ## ROUND-046 审核归档与启动断点
 
 EXP-035-INTEGRATION-006/independent_training_review.json 记录负责人认可的独立审核，原候选锁未改。负责人批准单共享 RTX4090、GPU 1800 秒 / CPU 5400 秒、三组各5轮，但须亲自交互启动和输入挑战；训练、终点准入与验证均未执行。审核仅覆盖所读取源码与已有证据，实际入口须重核服务器二进制身份。
+
+
+## ROUND-047
+
+ROUND-047：TRAIN-001 三组训练各 5 轮完成；检查点与资源审计、终点/评价入口和 v6 合成 CPU 测试见 EXP-035-INTEGRATION-007/INTEGRATION_REPORT.md。entry_review.json 尚不存在；真实终点、正式评价均未运行，详见 ENTRY_REVIEW_REQUIREMENTS.md。不要将训练指标当作验证性能。

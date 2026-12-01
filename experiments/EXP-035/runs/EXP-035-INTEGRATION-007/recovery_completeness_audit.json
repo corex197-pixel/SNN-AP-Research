@@ -1,0 +1,323 @@
+{
+  "errors": [],
+  "recovery_count": 15,
+  "records": [
+    {
+      "group": "A2",
+      "epoch": 1,
+      "checks": {
+        "expected_epoch": true,
+        "optimizer_groups_nonempty": true,
+        "optimizer_states_expected": true,
+        "momentum_buffers_finite": true,
+        "sgd_parameters": true,
+        "cosine_scheduler": true,
+        "scaler_present_positive": true,
+        "rng_python": true,
+        "rng_numpy": true,
+        "rng_torch": true,
+        "rng_cuda": true,
+        "model_state_finite": true
+      },
+      "optimizer_states": 2,
+      "scheduler_last_epoch": 1,
+      "scaler_scale": 65536.0
+    },
+    {
+      "group": "A2",
+      "epoch": 2,
+      "checks": {
+        "expected_epoch": true,
+        "optimizer_groups_nonempty": true,
+        "optimizer_states_expected": true,
+        "momentum_buffers_finite": true,
+        "sgd_parameters": true,
+        "cosine_scheduler": true,
+        "scaler_present_positive": true,
+        "rng_python": true,
+        "rng_numpy": true,
+        "rng_torch": true,
+        "rng_cuda": true,
+        "model_state_finite": true
+      },
+      "optimizer_states": 2,
+      "scheduler_last_epoch": 2,
+      "scaler_scale": 65536.0
+    },
+    {
+      "group": "A2",
+      "epoch": 3,
+      "checks": {
+        "expected_epoch": true,
+        "optimizer_groups_nonempty": true,
+        "optimizer_states_expected": true,
+        "momentum_buffers_finite": true,
+        "sgd_parameters": true,
+        "cosine_scheduler": true,
+        "scaler_present_positive": true,
+        "rng_python": true,
+        "rng_numpy": true,
+        "rng_torch": true,
+        "rng_cuda": true,
+        "model_state_finite": true
+      },
+      "optimizer_states": 2,
+      "scheduler_last_epoch": 3,
+      "scaler_scale": 65536.0
+    },
+    {
+      "group": "A2",
+      "epoch": 4,
+      "checks": {
+        "expected_epoch": true,
+        "optimizer_groups_nonempty": true,
+        "optimizer_states_expected": true,
+        "momentum_buffers_finite": true,
+        "sgd_parameters": true,
+        "cosine_scheduler": true,
+        "scaler_present_positive": true,
+        "rng_python": true,
+        "rng_numpy": true,
+        "rng_torch": true,
+        "rng_cuda": true,
+        "model_state_finite": true
+      },
+      "optimizer_states": 2,
+      "scheduler_last_epoch": 4,
+      "scaler_scale": 65536.0
+    },
+    {
+      "group": "A2",
+      "epoch": 5,
+      "checks": {
+        "expected_epoch": true,
+        "optimizer_groups_nonempty": true,
+        "optimizer_states_expected": true,
+        "momentum_buffers_finite": true,
+        "sgd_parameters": true,
+        "cosine_scheduler": true,
+        "scaler_present_positive": true,
+        "rng_python": true,
+        "rng_numpy": true,
+        "rng_torch": true,
+        "rng_cuda": true,
+        "model_state_finite": true
+      },
+      "optimizer_states": 2,
+      "scheduler_last_epoch": 5,
+      "scaler_scale": 65536.0
+    },
+    {
+      "group": "B2",
+      "epoch": 1,
+      "checks": {
+        "expected_epoch": true,
+        "optimizer_groups_nonempty": true,
+        "optimizer_states_expected": true,
+        "momentum_buffers_finite": true,
+        "sgd_parameters": true,
+        "cosine_scheduler": true,
+        "scaler_present_positive": true,
+        "rng_python": true,
+        "rng_numpy": true,
+        "rng_torch": true,
+        "rng_cuda": true,
+        "model_state_finite": true
+      },
+      "optimizer_states": 2,
+      "scheduler_last_epoch": 1,
+      "scaler_scale": 65536.0
+    },
+    {
+      "group": "B2",
+      "epoch": 2,
+      "checks": {
+        "expected_epoch": true,
+        "optimizer_groups_nonempty": true,
+        "optimizer_states_expected": true,
+        "momentum_buffers_finite": true,
+        "sgd_parameters": true,
+        "cosine_scheduler": true,
+        "scaler_present_positive": true,
+        "rng_python": true,
+        "rng_numpy": true,
+        "rng_torch": true,
+        "rng_cuda": true,
+        "model_state_finite": true
+      },
+      "optimizer_states": 2,
+      "scheduler_last_epoch": 2,
+      "scaler_scale": 65536.0
+    },
+    {
+      "group": "B2",
+      "epoch": 3,
+      "checks": {
+        "expected_epoch": true,
+        "optimizer_groups_nonempty": true,
+        "optimizer_states_expected": true,
+        "momentum_buffers_finite": true,
+        "sgd_parameters": true,
+        "cosine_scheduler": true,
+        "scaler_present_positive": true,
+        "rng_python": true,
+        "rng_numpy": true,
+        "rng_torch": true,
+        "rng_cuda": true,
+        "model_state_finite": true
+      },
+      "optimizer_states": 2,
+      "scheduler_last_epoch": 3,
+      "scaler_scale": 65536.0
+    },
+    {
+      "group": "B2",
+      "epoch": 4,
+      "checks": {
+        "expected_epoch": true,
+        "optimizer_groups_nonempty": true,
+        "optimizer_states_expected": true,
+        "momentum_buffers_finite": true,
+        "sgd_parameters": true,
+        "cosine_scheduler": true,
+        "scaler_present_positive": true,
+        "rng_python": true,
+        "rng_numpy": true,
+        "rng_torch": true,
+        "rng_cuda": true,
+        "model_state_finite": true
+      },
+      "optimizer_states": 2,
+      "scheduler_last_epoch": 4,
+      "scaler_scale": 65536.0
+    },
+    {
+      "group": "B2",
+      "epoch": 5,
+      "checks": {
+        "expected_epoch": true,
+        "optimizer_groups_nonempty": true,
+        "optimizer_states_expected": true,
+        "momentum_buffers_finite": true,
+        "sgd_parameters": true,
+        "cosine_scheduler": true,
+        "scaler_present_positive": true,
+        "rng_python": true,
+        "rng_numpy": true,
+        "rng_torch": true,
+        "rng_cuda": true,
+        "model_state_finite": true
+      },
+      "optimizer_states": 2,
+      "scheduler_last_epoch": 5,
+      "scaler_scale": 65536.0
+    },
+    {
+      "group": "B3",
+      "epoch": 1,
+      "checks": {
+        "expected_epoch": true,
+        "optimizer_groups_nonempty": true,
+        "optimizer_states_expected": true,
+        "momentum_buffers_finite": true,
+        "sgd_parameters": true,
+        "cosine_scheduler": true,
+        "scaler_present_positive": true,
+        "rng_python": true,
+        "rng_numpy": true,
+        "rng_torch": true,
+        "rng_cuda": true,
+        "model_state_finite": true
+      },
+      "optimizer_states": 22,
+      "scheduler_last_epoch": 1,
+      "scaler_scale": 65536.0
+    },
+    {
+      "group": "B3",
+      "epoch": 2,
+      "checks": {
+        "expected_epoch": true,
+        "optimizer_groups_nonempty": true,
+        "optimizer_states_expected": true,
+        "momentum_buffers_finite": true,
+        "sgd_parameters": true,
+        "cosine_scheduler": true,
+        "scaler_present_positive": true,
+        "rng_python": true,
+        "rng_numpy": true,
+        "rng_torch": true,
+        "rng_cuda": true,
+        "model_state_finite": true
+      },
+      "optimizer_states": 22,
+      "scheduler_last_epoch": 2,
+      "scaler_scale": 65536.0
+    },
+    {
+      "group": "B3",
+      "epoch": 3,
+      "checks": {
+        "expected_epoch": true,
+        "optimizer_groups_nonempty": true,
+        "optimizer_states_expected": true,
+        "momentum_buffers_finite": true,
+        "sgd_parameters": true,
+        "cosine_scheduler": true,
+        "scaler_present_positive": true,
+        "rng_python": true,
+        "rng_numpy": true,
+        "rng_torch": true,
+        "rng_cuda": true,
+        "model_state_finite": true
+      },
+      "optimizer_states": 22,
+      "scheduler_last_epoch": 3,
+      "scaler_scale": 65536.0
+    },
+    {
+      "group": "B3",
+      "epoch": 4,
+      "checks": {
+        "expected_epoch": true,
+        "optimizer_groups_nonempty": true,
+        "optimizer_states_expected": true,
+        "momentum_buffers_finite": true,
+        "sgd_parameters": true,
+        "cosine_scheduler": true,
+        "scaler_present_positive": true,
+        "rng_python": true,
+        "rng_numpy": true,
+        "rng_torch": true,
+        "rng_cuda": true,
+        "model_state_finite": true
+      },
+      "optimizer_states": 22,
+      "scheduler_last_epoch": 4,
+      "scaler_scale": 65536.0
+    },
+    {
+      "group": "B3",
+      "epoch": 5,
+      "checks": {
+        "expected_epoch": true,
+        "optimizer_groups_nonempty": true,
+        "optimizer_states_expected": true,
+        "momentum_buffers_finite": true,
+        "sgd_parameters": true,
+        "cosine_scheduler": true,
+        "scaler_present_positive": true,
+        "rng_python": true,
+        "rng_numpy": true,
+        "rng_torch": true,
+        "rng_cuda": true,
+        "model_state_finite": true
+      },
+      "optimizer_states": 22,
+      "scheduler_last_epoch": 5,
+      "scaler_scale": 65536.0
+    }
+  ],
+  "cpu_seconds_after_import": 5.051360259,
+  "no_model_forward": true
+}

@@ -177,3 +177,8 @@ ROUND-045 有限收尾继续使用既有 DEC-045；理论研究员接受历史 G
 ## DEC-046 — IMPLEMENT + EXECUTE TRAINING
 
 负责人认可针对 c497b487b6fa336827a76cb834416ae5411161c5 的理论独立审核，并批准单 RTX4090、GPU 1800 秒 / CPU 5400 秒、A2/B2/B3 各 5 轮的固定训练。Codex 只归档审核与准备命令；负责人须亲自交互启动及确认，不授权正式验证评价。原候选锁不改。
+
+
+## ROUND-047
+
+DEC-047 — ARCHIVE + PREPARE EVALUATION：接受用户对训练归档及限额 CPU 工程准备的授权；三组训练审计见 EXP-035-INTEGRATION-007。终点与评价各需独立审核、独立人工确认及新的 GPU 资源授权；本轮不进行真实计算。
