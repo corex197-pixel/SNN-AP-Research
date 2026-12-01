@@ -1,0 +1,90 @@
+"""One-shot EXP-035 GPU preflight supervisor; no test mode in production CLI."""
+import os,sys,json,time,hashlib,subprocess,resource,signal,threading,re
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[2];RUN=ROOT/'experiments/EXP-035/runs/EXP-035-INTEGRATION-003';CONFIG=ROOT/'experiments/EXP-035/config.json';CONTRACT=RUN/'preflight_contract.json';MANIFEST=RUN/'source_identity_manifest.json';CPU=RUN/'cpu_entry_tests.json';BRANCH='research/round-038-production-preflight'
+def sha(p):
+ h=hashlib.sha256()
+ with Path(p).open('rb') as f:
+  for b in iter(lambda:f.read(8388608),b''):h.update(b)
+ return h.hexdigest()
+def safe_output(run_id):
+ if not re.fullmatch(r'EXP-035-PREFLIGHT-[0-9]{3}',run_id):raise ValueError('use unique EXP-035-PREFLIGHT-NNN id')
+ base=(ROOT/'experiments/EXP-035/runs').resolve();p=(base/run_id).resolve()
+ if base not in p.parents:raise ValueError('output escape')
+ return p
+def write_exclusive(p,data):
+ with p.open('x') as f:json.dump(data,f,indent=2);f.flush();os.fsync(f.fileno())
+class Real:
+ def remote(self,commit,paths):
+  if not re.fullmatch('[0-9a-f]{40}',commit):raise PermissionError('invalid reviewed commit')
+  ref='refs/heads/'+BRANCH
+  if subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()!=commit:raise PermissionError('local commit mismatch')
+  if subprocess.check_output(['git','ls-remote','--exit-code','origin',ref],cwd=ROOT,text=True,timeout=30).split()!=[commit,ref]:raise PermissionError('remote branch identity mismatch')
+  for p in paths:
+   rel=str(p.relative_to(ROOT))
+   if subprocess.check_output(['git','show',commit+':'+rel],cwd=ROOT,timeout=20)!=p.read_bytes():raise PermissionError('reviewed content mismatch '+rel)
+ def verify_cpu(self,e):
+  if e.get('mode')!='production_chain_cpu_fixture' or not e.get('all_required_passed') or e.get('gpu_calls')!=0:raise PermissionError('CPU integration evidence incomplete')
+  required={'identity','source_tamper','config_tamper','contract_tamper','remote_mismatch','missing_human','budget','isolation','worker_denials','gpu_boundary','candidate_lock_absent'}
+  if set(e.get('required',[]))!=required or set(e.get('passed',[]))!=required:raise PermissionError('CPU evidence coverage mismatch')
+  for x in e.get('tests',[]):
+   if x.get('name') not in required or x.get('passed') is not True or x.get('real_gpu_calls')!=0:raise PermissionError('invalid CPU test evidence')
+  if {x['name'] for x in e.get('tests',[])}!=required:raise PermissionError('missing CPU test records')
+ def confirm(self,challenge):
+  if not sys.stdin.isatty():return False
+  print('Type exactly: '+challenge,flush=True);return input().strip()==challenge
+ def gpu(self,uuid):
+  if not re.fullmatch(r'GPU-[0-9a-fA-F-]{36}',uuid):raise PermissionError('single GPU UUID required')
+  line=subprocess.check_output(['nvidia-smi','-i',uuid,'--query-gpu=name,memory.free,utilization.gpu','--format=csv,noheader,nounits'],text=True,timeout=10).strip().split(',')
+  if len(line)!=3 or '4090' not in line[0] or int(line[1])<10240 or int(line[2])>=20:raise PermissionError('GPU shared-use check failed')
+ def child(self,out,run_id,env):
+  return subprocess.Popen([sys.executable,'-u',str(ROOT/'experiments/ROUND-038/worker.py'),str(out),run_id],cwd=ROOT,env=env,close_fds=True,start_new_session=True,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,bufsize=1)
+
+def verify_identity():
+ sys.path.insert(0,str(ROOT/'experiments/ROUND-037'));from model_loader import FILES
+ manifest=json.loads(MANIFEST.read_text());
+ for e in manifest['sources']:
+  p=(ROOT/e['path']).resolve()
+  if ROOT not in p.parents or not p.is_file() or sha(p)!=e['sha256']:raise PermissionError('source identity '+e['path'])
+ for name,(path,h) in FILES.items():
+  if sha(ROOT/path)!=h:raise PermissionError('model identity '+name)
+ if sha(ROOT/'experiments/EXP-035/data/train.npz')!='adc25cc0aa6e14ade6e1900573f96fa8e28da0cf8d9475f3f17234b0290be69d':raise PermissionError('train identity')
+ contract=json.loads(CONTRACT.read_text());
+ if contract['phase']!='GPU_OBJECT_PREFLIGHT' or len(set(contract['checks']))!=12 or contract['sample_protocol']['amp_update']!='first 256 train IDs, fixed historical training transform; two consecutive temporary updates per A2 B2 B3 and replay second from real disk':raise PermissionError('preflight contract malformed')
+ return {'source_sha256':sha(MANIFEST),'config_sha256':sha(CONFIG),'contract_sha256':sha(CONTRACT)}
+
+def run(service,run_id,commit,uuid,gpu_cap,cpu_cap):
+ if not (0<gpu_cap<=600 and 0<cpu_cap<=1200):raise PermissionError('invalid separately approved preflight budget')
+ out=safe_output(run_id)
+ if out.exists():raise FileExistsError('preflight attempt already exists; no automatic retry')
+ ident=verify_identity();service.remote(commit,[CONFIG,CONTRACT,MANIFEST,CPU]);cpu_evidence=json.loads(CPU.read_text());service.verify_cpu(cpu_evidence);ident['cpu_evidence_sha256']=sha(CPU)
+ challenge='APPROVE EXP-035 PREFLIGHT '+commit+' '+ident['source_sha256']+' '+ident['config_sha256']+' '+ident['contract_sha256']+' '+ident['cpu_evidence_sha256']+' '+uuid+' '+str(gpu_cap)+' '+str(cpu_cap)
+ if not service.confirm(challenge):raise PermissionError('human preflight authorization missing')
+ service.gpu(uuid);out.mkdir(exist_ok=False);write_exclusive(out/'preflight_authorization.json',{'scope':'GPU object preflight only; no formal training or validation','review_commit':commit,'identity':ident,'gpu_uuid':uuid,'gpu_cap':gpu_cap,'cpu_cap':cpu_cap,'authorization':'interactive exact challenge'})
+ # Mutable ledger is per attempt, independently bound to prior immutable audit records.
+ ledger={'history_ledgers':['experiments/EXP-035/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-001/resource_ledger.json','experiments/EXP-035/runs/EXP-035-INTEGRATION-002/resource_ledger.json'],'stage':'RUNNING','gpu_wall_cap':gpu_cap,'cpu_cap':cpu_cap,'start_unix':time.time()};write_exclusive(out/'budget_started.json',ledger)
+ temp=Path('/tmp')/('exp035-'+run_id.lower());temp.mkdir(mode=0o700,exist_ok=False);env=os.environ.copy();env.update(CUDA_VISIBLE_DEVICES=uuid,TMPDIR=str(temp),OMP_NUM_THREADS='1',OPENBLAS_NUM_THREADS='1');start=time.monotonic();before=resource.getrusage(resource.RUSAGE_CHILDREN);p=service.child(out,run_id,env);log=(out/'preflight.log').open('x')
+ def output():
+  for line in p.stdout:log.write(line);log.flush();print(line,end='',flush=True)
+ thread=threading.Thread(target=output,daemon=True);thread.start();timeout=None
+ try:
+  import psutil
+  while p.poll() is None:
+   if time.monotonic()-start>=gpu_cap:timeout='gpu_wall';break
+   try:
+    proc=psutil.Process(p.pid);members=[proc]+proc.children(recursive=True);used=sum(q.cpu_times().user+q.cpu_times().system for q in members if q.is_running())
+    if used>=cpu_cap:timeout='cpu';break
+   except (psutil.Error,ProcessLookupError):pass
+   time.sleep(.25)
+  if timeout:os.killpg(p.pid,signal.SIGTERM)
+  try:rc=p.wait(timeout=5)
+  except subprocess.TimeoutExpired:os.killpg(p.pid,signal.SIGKILL);rc=p.wait()
+ finally:thread.join(timeout=2);log.close()
+ after=resource.getrusage(resource.RUSAGE_CHILDREN);wall=time.monotonic()-start;cpu=after.ru_utime+after.ru_stime-before.ru_utime-before.ru_stime
+ write_exclusive(out/'budget_finished.json',{'stage':'FINISHED','exit_code':rc,'timeout':timeout,'gpu_wall_seconds':wall,'measured_cpu_seconds':cpu,'limitations':'live polling may miss short or already reaped grandchildren; setup, identity, authorization and GPU query excluded','prior_ledgers':ledger['history_ledgers']})
+ if rc or timeout:raise RuntimeError('preflight failed; no automatic retry')
+ return {'output':str(out),'exit_code':rc,'gpu_wall_seconds':wall,'cpu_seconds_measured':cpu}
+if __name__=='__main__':
+ if len(sys.argv)!=6:raise SystemExit('usage: supervisor.py RUN_ID REVIEW_COMMIT GPU_UUID GPU_SECONDS CPU_SECONDS')
+ try:print(json.dumps(run(Real(),sys.argv[1],sys.argv[2],sys.argv[3],int(sys.argv[4]),int(sys.argv[5]))))
+ except Exception as ex:print(type(ex).__name__+': '+str(ex),file=sys.stderr);raise SystemExit(2)
