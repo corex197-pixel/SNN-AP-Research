@@ -1,0 +1,11 @@
+{
+  "mode": "READ_ONLY_ACTUAL_ENTRY_REMOTE_VERIFICATION",
+  "verified_commit": "cba8942917ef4169b89efcb3ef0500e1f76b1f17",
+  "actual_entry_remote_verification": "PASS",
+  "content_paths_verified": 204,
+  "measured_cpu_seconds": 2.334139,
+  "wall_seconds": 5.711705641821027,
+  "limitations": "final resource-accounting commit follows; its changes are limited to ROUND-062 resource records",
+  "gpu_calls": 0,
+  "real_model_forward": 0
+}
