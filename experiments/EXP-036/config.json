@@ -1,0 +1,35 @@
+{
+  "experiment": "EXP-036",
+  "question": "Q-018",
+  "hypothesis": "H-036",
+  "status": "STAGE_A",
+  "parent": "B1",
+  "parent_sha256": "21ad97345e5e738417dd4d0d43439e4cf437c8d171fc4a7acdeec5f827200c3c",
+  "B0_sha256": "19b1312cbaae49ad95a7d001270c4357d7ea23b2584d19698b0084b3da4b094f",
+  "B2_sha256": "f2786fe5c54dda5f8deeb32fdd2e93c93ab2e96621421ef3d107e80c9b62782a",
+  "conv5_delete": 16,
+  "channels": 256,
+  "expected_params": 18754372,
+  "groups": [
+    "B0",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "T": 4,
+  "precision": "strict FP32, AMP/TF32/benchmark off",
+  "batch_size": 64,
+  "workers": 4,
+  "shuffle": false,
+  "drop_last": false,
+  "gate": {
+    "parameters_equal": 18754372,
+    "SOP_reduction_vs_B1_ge": 0.01,
+    "accuracy_drop_vs_B1_pp_le": 0.5
+  },
+  "future_gpu_seconds_suggested": 300,
+  "future_cpu_seconds_suggested": 900,
+  "stage_B_authorized": false,
+  "validation_access": false
+}

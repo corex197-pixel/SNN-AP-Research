@@ -1,0 +1,32 @@
+{
+  "version": "ROUND053-1",
+  "fixed_before_selection": true,
+  "scope": "exploratory train-source screening; neither independent confirmation nor official test",
+  "selection": {
+    "C1": "sum(abs(sign(W)*relu(abs(W)-threshold))) across input and kernel",
+    "C2": "spike sum / total T*N*H*W; per-channel; unequal batch sizes weighted by counts",
+    "tie": "ascending original channel id",
+    "delete": 16,
+    "overlap_policy": "preserve identical sets; never force variation"
+  },
+  "required_object_checks": [
+    "physical_slices_and_parameters",
+    "fc1_64_index_mapping",
+    "neuron_refs_reset",
+    "finite_logits_spikes",
+    "gated_vs_compact_logits",
+    "retained_activation5_and_fc1_spikes",
+    "same_batch_repeatability_reset",
+    "SOP_counting",
+    "data_isolation",
+    "fixed_model_protection"
+  ],
+  "tolerance": "inherit applicable 1e-5 without relaxation",
+  "independent_review": "mandatory after actual object checks and before screening",
+  "no_stage_B_until_explicit_separate_approval": true,
+  "criterion": {
+    "parameters_equal": 18754372,
+    "SOP_reduction_vs_B1_ge": 0.01,
+    "accuracy_drop_vs_B1_pp_le": 0.5
+  }
+}
