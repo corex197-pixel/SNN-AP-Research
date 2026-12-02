@@ -1,0 +1,192 @@
+{
+  "files": {
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/authorization.json": {
+      "bytes": 1107,
+      "sha256": "f0f42404d06274e4e90fd99a6e111a3be10d828626d8986c9d325b3763bb523f"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/budget_finished.json": {
+      "bytes": 188,
+      "sha256": "de3a80bac41e669e4727802f2c9afda052ba406d30049dc5d63ffc35a3956cb9"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/check-01.json": {
+      "bytes": 1043,
+      "sha256": "7671d89022fd7e48f98a1a30516ff59ccce2bb81d13aef02c6842b16c7d5d331"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/evaluate.log": {
+      "bytes": 281,
+      "sha256": "5e1641e4b455c25a6a5e54bb5876fc70e3053f626bb104be6871c10dc4db8877"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/group-A0/COMPLETE.json": {
+      "bytes": 97,
+      "sha256": "bb52f6151602bebd548bf364abdcccc0b3285cca2689edf5f16cd464e0213639"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/group-A0/inference_timing.json": {
+      "bytes": 1783,
+      "sha256": "51aba54bbd4280f0f012b6f6a05858afa7bc15e56bbe4afb047aa92b98a15685"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/group-A0/metrics.json": {
+      "bytes": 1663,
+      "sha256": "feb8845e3edd05df1377652a6531c041a7f07785ae6dcb0f94339c8ec47ef55a"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/group-A0/model_identity.json": {
+      "bytes": 234,
+      "sha256": "5b442ffe21477bd5b40834fc71b8d24e36f5275cde7e14e828d6381381688f6c"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/group-A0/validation_per_sample.csv": {
+      "bytes": 140881,
+      "sha256": "15a62734f17d8f02faac59e39102ab8bed51afc9bedb2f86ce5ed901173fbfed"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/group-A1/COMPLETE.json": {
+      "bytes": 97,
+      "sha256": "3a942ce4fc900a779f0323b3fdd8545dde1dde5dd949d7a0df4d3bf8e7fb852f"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/group-A1/inference_timing.json": {
+      "bytes": 1789,
+      "sha256": "13b0807214805743505a808259a11f925b4badc27eed894ee692e386f6b2454f"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/group-A1/metrics.json": {
+      "bytes": 1658,
+      "sha256": "2a271e97f11297acf46f8d40a91beadf0cd802a18b40c1d6d3830153e9762edc"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/group-A1/model_identity.json": {
+      "bytes": 206,
+      "sha256": "8f95e515f9f68d091050adbd0a540dddff53263944314867cb52d637f57c0375"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/group-A1/validation_per_sample.csv": {
+      "bytes": 147922,
+      "sha256": "e455280a61b2fd60a994957d130a1df0fde7c10511b8e135383c6ffb56efd669"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/group-A2/COMPLETE.json": {
+      "bytes": 97,
+      "sha256": "e93c806fec212b47a88cce86d87c3a2afea7f1f7f2433e7fef7182f49c09986e"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/group-A2/inference_timing.json": {
+      "bytes": 1789,
+      "sha256": "7fe183c957d5ddfaafdff54a1aee61315d63fe9170fa12b3aa7f968c37d81f4e"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/group-A2/metrics.json": {
+      "bytes": 1672,
+      "sha256": "0f9f0d7a215e36f4b125b68944e8188662d3dc211182ff5400b15a5fa9949be1"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/group-A2/model_identity.json": {
+      "bytes": 213,
+      "sha256": "444ad6ada5ad73f8c0c73b8b6679cad36f1b27719723321751865a47752fbe7a"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/group-A2/validation_per_sample.csv": {
+      "bytes": 148106,
+      "sha256": "ba0ea774ffdb2272e4f2f0296ec26a7f412b9d81c32dc9b57b05751ad8d08ccb"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/group-B0/COMPLETE.json": {
+      "bytes": 97,
+      "sha256": "bb57ae7eda379678993c5d8d2cdc6e29cba29a81760aad82ed318587fcd84abd"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/group-B0/inference_timing.json": {
+      "bytes": 1782,
+      "sha256": "f2fbdb47cfe547b8716131719832af421a54d7759c6884084880b9db3fdc8ffc"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/group-B0/metrics.json": {
+      "bytes": 1654,
+      "sha256": "375604e92f2468bd4463f52660fe4c9ee13d60689ab3eeaef01eaeb405f9e920"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/group-B0/model_identity.json": {
+      "bytes": 234,
+      "sha256": "a01da48257b9f8a8d7c717a1f49858d070b931b260cfa8c1da47fb7fe2129334"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/group-B0/validation_per_sample.csv": {
+      "bytes": 142389,
+      "sha256": "21648c2f8acf469b178f8dfcede92b447dd1f51115bc51fb7161a36e3820ac5d"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/group-B1/COMPLETE.json": {
+      "bytes": 97,
+      "sha256": "bf14a954d89df9621f63d508cedabc0be623ca8c44c9d8ff6d490b8db6bce328"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/group-B1/inference_timing.json": {
+      "bytes": 1782,
+      "sha256": "37fb6016c152be9cf83b25aa28597cefd4ffece8cbfeeb00f4331ae65105b357"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/group-B1/metrics.json": {
+      "bytes": 1668,
+      "sha256": "eb1b59533702ec746d38d69d4558c9a8fb365aa244526cf92ea5c36c355ac85a"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/group-B1/model_identity.json": {
+      "bytes": 209,
+      "sha256": "525331147a3e408941da400b288397bcfe3f3731a6da2f0e18871eeda98dc821"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/group-B1/validation_per_sample.csv": {
+      "bytes": 147740,
+      "sha256": "6c0cc62e56200529a4ac6adb2c186faeddd054b12d427f99c0bbfb8e68bb58a5"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/group-B2/COMPLETE.json": {
+      "bytes": 97,
+      "sha256": "80611259ea8f45bf613e3d532ad4d58cc7e9c685d4e31aefd29face3226a4828"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/group-B2/inference_timing.json": {
+      "bytes": 1785,
+      "sha256": "d78a738b2846b6ee16091abaa68c71b1527826a15cecff669d69a613ecc8e148"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/group-B2/metrics.json": {
+      "bytes": 1659,
+      "sha256": "d2cfc225a459d1adff9882c9ce97269d0a69aece450a9f63bfd1d681dcb2fafa"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/group-B2/model_identity.json": {
+      "bytes": 213,
+      "sha256": "ecc9c054722b5baf6ad784fd3b7098e75b9ae8507a80a55e15c3c06478f06566"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/group-B2/validation_per_sample.csv": {
+      "bytes": 148068,
+      "sha256": "d4160ac7a5a9f405a9335d7f4e353385b2e771f4ba6bc423b0b1a64a8c43ad7b"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/group-B3/COMPLETE.json": {
+      "bytes": 97,
+      "sha256": "87d8252d54c32c304a583620afd12c82eb32a8499f43d841f0526ddf1187451d"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/group-B3/inference_timing.json": {
+      "bytes": 1786,
+      "sha256": "828b91003b03dbc4ed8df13d226a0cd7404bd5c918ef9403cbc8d08b06d61108"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/group-B3/metrics.json": {
+      "bytes": 1662,
+      "sha256": "616c3e4020941b32bc544297cb96b7902f661f5e19eefbb8e833141c1cd0bdcc"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/group-B3/model_identity.json": {
+      "bytes": 213,
+      "sha256": "9eb1e15976694a178d215fcb97cdb7bbfce1dd7ffbfa0f2dd60092db1d7c5d87"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/group-B3/validation_per_sample.csv": {
+      "bytes": 148632,
+      "sha256": "f5d6ee0092285a1fcf0fb4c3a4d170fc4b493c260baf452fbb807b2eab795399"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/inference_timing.json": {
+      "bytes": 13366,
+      "sha256": "8886c86dfe8520acc68fbf76f645cc65131bceb2922c8f33fe719ca95017acdf"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/paired_bootstrap.json": {
+      "bytes": 3621,
+      "sha256": "a7969536855458514fe255ecbf3b6f04a5e1c96849ee82413259192ca8581c99"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/performance_gates.json": {
+      "bytes": 419,
+      "sha256": "5175fc0ca093e1b12cfae30f149a5543043e1eece7930b7a76ebfac614188ea9"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/validation_per_sample.csv": {
+      "bytes": 1118016,
+      "sha256": "61d17939b6d27c094a5a42bfe215ae635bb82630fa96fc5388ff72064304a0b9"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/validation_summary.json": {
+      "bytes": 12464,
+      "sha256": "7636fa3124351ccecd09519ba59cfbcc636a7702fb368388f71dfa5a41aa00b0"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/worker_isolation.json": {
+      "bytes": 9922,
+      "sha256": "c83a87eaadcdb58201407931497e10100d3cbd78772d0aeb076241d5d75f5334"
+    },
+    "experiments/EXP-035/runs/EXP-035-EVAL-001/worker_result.json": {
+      "bytes": 1560,
+      "sha256": "46014c0e99a5ceb346067fe0fb1eedf8c7796465bc0e3b8cf347126f3644f0a8"
+    },
+    "experiments/EXP-035/runs/EXP-035-INTEGRATION-007/evaluate_live_ledger.json": {
+      "bytes": 266,
+      "sha256": "52f8d4a5d452ca4e22af3642696a4ad9e5159fabc7d9648828b8a53b127f959f"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "accuracy": 0.9393333333333334,
+  "CE": 0.17936608696949619,
+  "SOP_sample_weighted": 78340358.21466666,
+  "SOP_author": 77581780.80237676,
+  "FR_global": 0.04947454270137805,
+  "layer_FR": {
+    "static_conv.activation": 0.0596354611714681,
+    "conv1.activation": 0.053586457146538626,
+    "activation2": 0.024752620485093857,
+    "conv3.activation": 0.06906629859076606,
+    "conv4.activation": 0.0617591315375434,
+    "activation5": 0.05705578952365451,
+    "activation_fc1": 0.1991555447048611
+  },
+  "layer_sops": {
+    "conv1.conv": 18110956.913777776,
+    "conv2": 15633374.307555556,
+    "conv3.conv": 6236162.896,
+    "conv4.conv": 16864927.79377778,
+    "conv5": 13777358.307555556,
+    "fc1": 7636084.252444444,
+    "fc2": 81493.74355555556
+  },
+  "parameter_count": 19839844,
+  "effective_nonzero": 16062942,
+  "weight_total": 19835648,
+  "peak_allocated_bytes": 5453624320,
+  "peak_reserved_bytes": 6138363904,
+  "runtime": {
+    "parameter_dtypes": [
+      "torch.float32"
+    ],
+    "autocast": false,
+    "cudnn_tf32": false,
+    "matmul_tf32": false,
+    "cudnn_benchmark": false,
+    "cpu_threads": 2,
+    "neuron_backends": {
+      "static_conv.activation": "cupy",
+      "conv1.activation": "cupy",
+      "activation2": "cupy",
+      "conv3.activation": "cupy",
+      "conv4.activation": "cupy",
+      "activation5": "cupy",
+      "activation_fc1": "cupy"
+    }
+  },
+  "group": "B1",
+  "model_sha256": "21ad97345e5e738417dd4d0d43439e4cf437c8d171fc4a7acdeec5f827200c3c",
+  "model_file_bytes": 79403770,
+  "physical_compression_vs_parent": 0.45970635899025736,
+  "training_seconds": null,
+  "effective_nonzero_scope": "SparseConv2d masks only"
+}

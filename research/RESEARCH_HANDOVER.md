@@ -94,3 +94,8 @@ ROUND-049 真实终点记录和只读审核见 EXP-035-INTEGRATION-007/ENDPOINT_
 ## ROUND-050
 
 ROUND-050：endpoint_review.json 记录负责人认可的独立审核；原候选锁保持不变。已批准负责人亲自启动一次固定七组评价，未执行；入口、授权范围及固定配置见 ROUND-050-TASK.md。
+
+
+## ROUND-051
+
+ROUND-051 正式评价七组完成并归档；独立统计与原九项 Bootstrap 一致，报告见 EXP-035-INTEGRATION-007/round051/REPORT.md。H-033 准确率门槛未通过、H-034 数值条件通过、H-035 方向性正面；仍需科学独立审核，不能解释为非劣效证明。

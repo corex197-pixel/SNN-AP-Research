@@ -1,0 +1,387 @@
+{
+  "A0": {
+    "accuracy": 0.9431111111111111,
+    "CE": 0.18072068235184358,
+    "SOP_sample_weighted": 401032230.3973333,
+    "SOP_author": 397148995.77200705,
+    "FR_global": 0.05117471005410459,
+    "layer_FR": {
+      "static_conv.activation": 0.06158987341986762,
+      "conv1.activation": 0.05347397740681966,
+      "activation2": 0.025576510111490886,
+      "conv3.activation": 0.0727995351155599,
+      "conv4.activation": 0.06887194230821397,
+      "activation5": 0.05935087415907118,
+      "activation_fc1": 0.18035408528645833
+    },
+    "layer_sops": {
+      "conv1.conv": 141302982.42844445,
+      "conv2": 124152637.09866667,
+      "conv3.conv": 40468912.469333336,
+      "conv4.conv": 40033390.93333333,
+      "conv5": 38044262.62755556,
+      "fc1": 16882298.773333333,
+      "fc2": 147746.06666666668
+    },
+    "parameter_count": 36720484,
+    "effective_nonzero": 36715260,
+    "weight_total": 36715264,
+    "peak_allocated_bytes": 5521146880,
+    "peak_reserved_bytes": 6339690496,
+    "runtime": {
+      "parameter_dtypes": [
+        "torch.float32"
+      ],
+      "autocast": false,
+      "cudnn_tf32": false,
+      "matmul_tf32": false,
+      "cudnn_benchmark": false,
+      "cpu_threads": 2,
+      "neuron_backends": {
+        "static_conv.activation": "cupy",
+        "conv1.activation": "cupy",
+        "activation2": "cupy",
+        "conv3.activation": "cupy",
+        "conv4.activation": "cupy",
+        "activation5": "cupy",
+        "activation_fc1": "cupy"
+      }
+    },
+    "group": "A0",
+    "model_sha256": "be8d16ba6580ee069fae964686c6989fd737fcbdb369da238c12e68deb6a013f",
+    "model_file_bytes": 293834594,
+    "physical_compression_vs_parent": 0.0,
+    "training_seconds": null,
+    "effective_nonzero_scope": "SparseConv2d masks only"
+  },
+  "A1": {
+    "accuracy": 0.9348888888888889,
+    "CE": 0.1871974005997701,
+    "SOP_sample_weighted": 392528380.104,
+    "SOP_author": 388727489.0994718,
+    "FR_global": 0.051068672475683606,
+    "layer_FR": {
+      "static_conv.activation": 0.06158987341986762,
+      "conv1.activation": 0.05347397740681966,
+      "activation2": 0.025576510111490886,
+      "conv3.activation": 0.0727995351155599,
+      "conv4.activation": 0.06887194230821397,
+      "activation5": 0.05935087415907118,
+      "activation_fc1": 0.20763134765625
+    },
+    "layer_sops": {
+      "conv1.conv": 141302982.42844445,
+      "conv2": 124152637.09866667,
+      "conv3.conv": 40468912.469333336,
+      "conv4.conv": 40033390.93333333,
+      "conv5": 38044262.62755556,
+      "fc1": 8441148.746666666,
+      "fc2": 85045.8
+    },
+    "parameter_count": 19839844,
+    "effective_nonzero": 19835646,
+    "weight_total": 19835648,
+    "peak_allocated_bytes": 5453624320,
+    "peak_reserved_bytes": 6138363904,
+    "runtime": {
+      "parameter_dtypes": [
+        "torch.float32"
+      ],
+      "autocast": false,
+      "cudnn_tf32": false,
+      "matmul_tf32": false,
+      "cudnn_benchmark": false,
+      "cpu_threads": 2,
+      "neuron_backends": {
+        "static_conv.activation": "cupy",
+        "conv1.activation": "cupy",
+        "activation2": "cupy",
+        "conv3.activation": "cupy",
+        "conv4.activation": "cupy",
+        "activation5": "cupy",
+        "activation_fc1": "cupy"
+      }
+    },
+    "group": "A1",
+    "model_sha256": "5105f95524fa50e5a58b1d0b6ffbf64306ecda688ab4fed5a2a063e4642d8f92",
+    "model_file_bytes": 79411210,
+    "physical_compression_vs_parent": 0.45970635899025736,
+    "training_seconds": null,
+    "effective_nonzero_scope": "SparseConv2d masks only"
+  },
+  "A2": {
+    "accuracy": 0.9395555555555556,
+    "CE": 0.17764398742381485,
+    "SOP_sample_weighted": 392528380.104,
+    "SOP_author": 388727489.0994718,
+    "FR_global": 0.051068672475683606,
+    "layer_FR": {
+      "static_conv.activation": 0.06158987341986762,
+      "conv1.activation": 0.05347397740681966,
+      "activation2": 0.025576510111490886,
+      "conv3.activation": 0.0727995351155599,
+      "conv4.activation": 0.06887194230821397,
+      "activation5": 0.05935087415907118,
+      "activation_fc1": 0.20763134765625
+    },
+    "layer_sops": {
+      "conv1.conv": 141302982.42844445,
+      "conv2": 124152637.09866667,
+      "conv3.conv": 40468912.469333336,
+      "conv4.conv": 40033390.93333333,
+      "conv5": 38044262.62755556,
+      "fc1": 8441148.746666666,
+      "fc2": 85045.8
+    },
+    "parameter_count": 19839844,
+    "effective_nonzero": 19835646,
+    "weight_total": 19835648,
+    "peak_allocated_bytes": 5453624320,
+    "peak_reserved_bytes": 6205472768,
+    "runtime": {
+      "parameter_dtypes": [
+        "torch.float32"
+      ],
+      "autocast": false,
+      "cudnn_tf32": false,
+      "matmul_tf32": false,
+      "cudnn_benchmark": false,
+      "cpu_threads": 2,
+      "neuron_backends": {
+        "static_conv.activation": "cupy",
+        "conv1.activation": "cupy",
+        "activation2": "cupy",
+        "conv3.activation": "cupy",
+        "conv4.activation": "cupy",
+        "activation5": "cupy",
+        "activation_fc1": "cupy"
+      }
+    },
+    "group": "A2",
+    "model_sha256": "fa9df3492d4057af3087481a53010df2aeef9b24fe7671cf88ca1035522b546a",
+    "model_file_bytes": 79403530,
+    "physical_compression_vs_parent": 0.45970635899025736,
+    "training_seconds": 73.12296321894974,
+    "effective_nonzero_scope": "SparseConv2d masks only"
+  },
+  "B0": {
+    "accuracy": 0.9422222222222222,
+    "CE": 0.172732863119069,
+    "SOP_sample_weighted": 86009551.08977778,
+    "SOP_author": 85176712.12676056,
+    "FR_global": 0.04957855784345042,
+    "layer_FR": {
+      "static_conv.activation": 0.0596354611714681,
+      "conv1.activation": 0.053586457146538626,
+      "activation2": 0.024752620485093857,
+      "conv3.activation": 0.06906629859076606,
+      "conv4.activation": 0.0617591315375434,
+      "activation5": 0.05705578952365451,
+      "activation_fc1": 0.17434632703993055
+    },
+    "layer_sops": {
+      "conv1.conv": 18110956.913777776,
+      "conv2": 15633374.307555556,
+      "conv3.conv": 6236162.896,
+      "conv4.conv": 16864927.79377778,
+      "conv5": 13777358.307555556,
+      "fc1": 15244090.154666666,
+      "fc2": 142680.71644444444
+    },
+    "parameter_count": 36720484,
+    "effective_nonzero": 31402490,
+    "weight_total": 36715264,
+    "peak_allocated_bytes": 5521146880,
+    "peak_reserved_bytes": 6272581632,
+    "runtime": {
+      "parameter_dtypes": [
+        "torch.float32"
+      ],
+      "autocast": false,
+      "cudnn_tf32": false,
+      "matmul_tf32": false,
+      "cudnn_benchmark": false,
+      "cpu_threads": 2,
+      "neuron_backends": {
+        "static_conv.activation": "cupy",
+        "conv1.activation": "cupy",
+        "activation2": "cupy",
+        "conv3.activation": "cupy",
+        "conv4.activation": "cupy",
+        "activation5": "cupy",
+        "activation_fc1": "cupy"
+      }
+    },
+    "group": "B0",
+    "model_sha256": "19b1312cbaae49ad95a7d001270c4357d7ea23b2584d19698b0084b3da4b094f",
+    "model_file_bytes": 293834594,
+    "physical_compression_vs_parent": 0.0,
+    "training_seconds": null,
+    "effective_nonzero_scope": "SparseConv2d masks only"
+  },
+  "B1": {
+    "accuracy": 0.9393333333333334,
+    "CE": 0.17936608696949619,
+    "SOP_sample_weighted": 78340358.21466666,
+    "SOP_author": 77581780.80237676,
+    "FR_global": 0.04947454270137805,
+    "layer_FR": {
+      "static_conv.activation": 0.0596354611714681,
+      "conv1.activation": 0.053586457146538626,
+      "activation2": 0.024752620485093857,
+      "conv3.activation": 0.06906629859076606,
+      "conv4.activation": 0.0617591315375434,
+      "activation5": 0.05705578952365451,
+      "activation_fc1": 0.1991555447048611
+    },
+    "layer_sops": {
+      "conv1.conv": 18110956.913777776,
+      "conv2": 15633374.307555556,
+      "conv3.conv": 6236162.896,
+      "conv4.conv": 16864927.79377778,
+      "conv5": 13777358.307555556,
+      "fc1": 7636084.252444444,
+      "fc2": 81493.74355555556
+    },
+    "parameter_count": 19839844,
+    "effective_nonzero": 16062942,
+    "weight_total": 19835648,
+    "peak_allocated_bytes": 5453624320,
+    "peak_reserved_bytes": 6138363904,
+    "runtime": {
+      "parameter_dtypes": [
+        "torch.float32"
+      ],
+      "autocast": false,
+      "cudnn_tf32": false,
+      "matmul_tf32": false,
+      "cudnn_benchmark": false,
+      "cpu_threads": 2,
+      "neuron_backends": {
+        "static_conv.activation": "cupy",
+        "conv1.activation": "cupy",
+        "activation2": "cupy",
+        "conv3.activation": "cupy",
+        "conv4.activation": "cupy",
+        "activation5": "cupy",
+        "activation_fc1": "cupy"
+      }
+    },
+    "group": "B1",
+    "model_sha256": "21ad97345e5e738417dd4d0d43439e4cf437c8d171fc4a7acdeec5f827200c3c",
+    "model_file_bytes": 79403770,
+    "physical_compression_vs_parent": 0.45970635899025736,
+    "training_seconds": null,
+    "effective_nonzero_scope": "SparseConv2d masks only"
+  },
+  "B2": {
+    "accuracy": 0.94,
+    "CE": 0.17449513926769508,
+    "SOP_sample_weighted": 78340355.88511111,
+    "SOP_author": 77581778.49537852,
+    "FR_global": 0.04947454270137805,
+    "layer_FR": {
+      "static_conv.activation": 0.0596354611714681,
+      "conv1.activation": 0.053586457146538626,
+      "activation2": 0.024752620485093857,
+      "conv3.activation": 0.06906629859076606,
+      "conv4.activation": 0.0617591315375434,
+      "activation5": 0.05705578952365451,
+      "activation_fc1": 0.1991555447048611
+    },
+    "layer_sops": {
+      "conv1.conv": 18110956.913777776,
+      "conv2": 15633374.307555556,
+      "conv3.conv": 6236162.896,
+      "conv4.conv": 16864927.79377778,
+      "conv5": 13777358.307555556,
+      "fc1": 7636084.252444444,
+      "fc2": 81491.414
+    },
+    "parameter_count": 19839844,
+    "effective_nonzero": 16062938,
+    "weight_total": 19835648,
+    "peak_allocated_bytes": 5453624320,
+    "peak_reserved_bytes": 6205472768,
+    "runtime": {
+      "parameter_dtypes": [
+        "torch.float32"
+      ],
+      "autocast": false,
+      "cudnn_tf32": false,
+      "matmul_tf32": false,
+      "cudnn_benchmark": false,
+      "cpu_threads": 2,
+      "neuron_backends": {
+        "static_conv.activation": "cupy",
+        "conv1.activation": "cupy",
+        "activation2": "cupy",
+        "conv3.activation": "cupy",
+        "conv4.activation": "cupy",
+        "activation5": "cupy",
+        "activation_fc1": "cupy"
+      }
+    },
+    "group": "B2",
+    "model_sha256": "f2786fe5c54dda5f8deeb32fdd2e93c93ab2e96621421ef3d107e80c9b62782a",
+    "model_file_bytes": 79403530,
+    "physical_compression_vs_parent": 0.45970635899025736,
+    "training_seconds": 68.74469429673627,
+    "effective_nonzero_scope": "SparseConv2d masks only"
+  },
+  "B3": {
+    "accuracy": 0.9382222222222222,
+    "CE": 0.18148581882715645,
+    "SOP_sample_weighted": 78997486.87422222,
+    "SOP_author": 78232546.4203345,
+    "FR_global": 0.04983030976079243,
+    "layer_FR": {
+      "static_conv.activation": 0.05960646692911784,
+      "conv1.activation": 0.05372514915466309,
+      "activation2": 0.02500192430284288,
+      "conv3.activation": 0.06997647518581815,
+      "conv4.activation": 0.06042260318332248,
+      "activation5": 0.06105524190266927,
+      "activation_fc1": 0.22046484375
+    },
+    "layer_sops": {
+      "conv1.conv": 18149464.732444443,
+      "conv2": 15744359.552,
+      "conv3.conv": 6332527.168,
+      "conv4.conv": 17110762.730666667,
+      "conv5": 13489345.97688889,
+      "fc1": 8080821.102222222,
+      "fc2": 90205.612
+    },
+    "parameter_count": 19839844,
+    "effective_nonzero": 16065242,
+    "weight_total": 19835648,
+    "peak_allocated_bytes": 5453624320,
+    "peak_reserved_bytes": 6205472768,
+    "runtime": {
+      "parameter_dtypes": [
+        "torch.float32"
+      ],
+      "autocast": false,
+      "cudnn_tf32": false,
+      "matmul_tf32": false,
+      "cudnn_benchmark": false,
+      "cpu_threads": 2,
+      "neuron_backends": {
+        "static_conv.activation": "cupy",
+        "conv1.activation": "cupy",
+        "activation2": "cupy",
+        "conv3.activation": "cupy",
+        "conv4.activation": "cupy",
+        "activation5": "cupy",
+        "activation_fc1": "cupy"
+      }
+    },
+    "group": "B3",
+    "model_sha256": "4972a6870da8f6ea3b59d2e1ec3cf94d1a8ca50a13eedecbd83eecd62b94428d",
+    "model_file_bytes": 79403530,
+    "physical_compression_vs_parent": 0.45970635899025736,
+    "training_seconds": 146.89799169963226,
+    "effective_nonzero_scope": "SparseConv2d masks only"
+  }
+}

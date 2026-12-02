@@ -197,3 +197,8 @@ DEC-049 — ARCHIVE + PREPARE FINAL EVALUATION：负责人批准真实终点只�
 ## ROUND-050
 
 DEC-050 — CONTINUE + EXECUTE FINAL EVALUATION：负责人认可真实终点证据独立审核并批准一次固定七组评价，由负责人交互启动；单 RTX4090，GPU 1800 秒，CPU 5400 秒及共享和磁盘条件。本次仅进行身份核验及审核归档。
+
+
+## ROUND-051
+
+DEC-051 — ARCHIVE + CONTINUE STRONG BASELINE：负责人批准 CPU 归档与统计复核，保留 B2 并披露 H-033 准确率条件未通过、H-034 数值条件通过以及 H-035 方向性结果；不改变原门槛，最终科学结论待独立审核。

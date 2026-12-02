@@ -1,0 +1,19 @@
+{
+  "scope": "EXP-035 evaluate",
+  "authorization": "interactive exact challenge",
+  "review_commit": "2fac6d307a80eed0895a6c2dcb79abef7dc340ce",
+  "identities": {
+    "source_sha256": "97908a6575ed1f30b91f81adcb1d513c96a124e70fcff0259ab6678a72f6b85d",
+    "contract_sha256": "7215195be3ea0267abef5890d6a1570bd24d4b4b6e3ccb29ad211fb5f38fa4c3",
+    "models_sha256": "b97d0050415160a42ad22e8240c73f0d43f7d03c409bb413258554f339c49871",
+    "cpu_sha256": "7130e67fbddfc0e8cab72d77fdd4bcb1a75d9b9eea76bf335fe83e0994f4bed4",
+    "training_raw_manifest_sha256": "b9301134a306526628a96673462c085ec920cd08ae024f26ffa1d4038ac06bca",
+    "endpoint_lock_sha256": "08e00f98bb717654c4eb0bf5bbd7d38e8618fe25d5f6fedfa599fb6cde507253",
+    "endpoint_review_sha256": "10e299968303f4c7cf8408d810d345eda17b748eece8e42f761cedff5f5fb66b",
+    "source_review_sha256": "6d3d17cca3058faf3f68dee1a95ff7dbed133ae51477121685d699648aff2bb9"
+  },
+  "gpu_uuid": "GPU-e682cddd-e16f-7159-1b78-45e674c55ea6",
+  "gpu_cap": 1800,
+  "cpu_cap": 5400,
+  "control_token_sha256": "ece31f165c292b3d9af0cf0dc6eda76ccdd68978e3c2fadb1679abd73b02ecb3"
+}

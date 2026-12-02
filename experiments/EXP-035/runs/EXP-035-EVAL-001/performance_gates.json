@@ -1,0 +1,10 @@
+{
+  "H033_param_reduction_ge_45pct": true,
+  "H033_accuracy_drop_le_0_2pp": false,
+  "H034_accuracy_drop_le_0_3pp": true,
+  "H034_time_reduction_ge_30pct": true,
+  "H034_sop_le_101pct": true,
+  "H035_accuracy_B2_minus_A2_pp": 0.04444444444443585,
+  "H035_sop_reduction_B2_vs_A2": 0.8004211673450085,
+  "scientific_interpretation": "await independent theoretical review; point estimates are not a noninferiority proof"
+}

@@ -1,0 +1,598 @@
+{
+  "status": "COMPLETED_PENDING_INDEPENDENT_SCIENTIFIC_REVIEW",
+  "raw_files_count": 47,
+  "samples_total": 31500,
+  "groups": {
+    "A0": {
+      "samples": 4500,
+      "correct": 4244,
+      "accuracy": 0.9431111111111111,
+      "CE": 0.18072068235184358,
+      "prediction_min": 0,
+      "prediction_max": 9,
+      "SOP_layer_sum": 401032230.3973333,
+      "SOP_sample_weighted": 401032230.3973333,
+      "SOP_author": 397148995.77200705,
+      "FR_global": 0.05117471005410459,
+      "physical_parameters": 36720484,
+      "effective_nonzero": 36715260,
+      "weight_total": 36715264,
+      "evaluation_peak_allocated_bytes": 5521146880,
+      "evaluation_peak_reserved_bytes": 6339690496,
+      "timing_peak_allocated_bytes": 5252696576,
+      "timing_peak_reserved_bytes": 6339690496,
+      "timing_mean_seconds": 0.06046618120744825,
+      "timing_median_seconds": 0.06042860331945121,
+      "timing_min_seconds": 0.06030933978036046,
+      "timing_max_seconds": 0.06092109018936753,
+      "device_load_start": {
+        "status": "recorded",
+        "uuid": "GPU-e682cddd-e16f-7159-1b78-45e674c55ea6",
+        "utilization_percent": 99.0,
+        "memory_used_mib": 13184,
+        "memory_free_mib": 11028,
+        "interpretation": "total device utilization includes this experiment; cannot attribute other workloads"
+      },
+      "device_load_end": {
+        "status": "recorded",
+        "uuid": "GPU-e682cddd-e16f-7159-1b78-45e674c55ea6",
+        "utilization_percent": 93.0,
+        "memory_used_mib": 13184,
+        "memory_free_mib": 11028,
+        "interpretation": "total device utilization includes this experiment; cannot attribute other workloads"
+      }
+    },
+    "A1": {
+      "samples": 4500,
+      "correct": 4207,
+      "accuracy": 0.9348888888888889,
+      "CE": 0.1871974005997701,
+      "prediction_min": 0,
+      "prediction_max": 9,
+      "SOP_layer_sum": 392528380.10400003,
+      "SOP_sample_weighted": 392528380.104,
+      "SOP_author": 388727489.0994718,
+      "FR_global": 0.051068672475683606,
+      "physical_parameters": 19839844,
+      "effective_nonzero": 19835646,
+      "weight_total": 19835648,
+      "evaluation_peak_allocated_bytes": 5453624320,
+      "evaluation_peak_reserved_bytes": 6138363904,
+      "timing_peak_allocated_bytes": 5185174016,
+      "timing_peak_reserved_bytes": 6138363904,
+      "timing_mean_seconds": 0.05900979723470907,
+      "timing_median_seconds": 0.05899198236875236,
+      "timing_min_seconds": 0.05889657698571682,
+      "timing_max_seconds": 0.05945253884419799,
+      "device_load_start": {
+        "status": "recorded",
+        "uuid": "GPU-e682cddd-e16f-7159-1b78-45e674c55ea6",
+        "utilization_percent": 90.0,
+        "memory_used_mib": 12992,
+        "memory_free_mib": 11220,
+        "interpretation": "total device utilization includes this experiment; cannot attribute other workloads"
+      },
+      "device_load_end": {
+        "status": "recorded",
+        "uuid": "GPU-e682cddd-e16f-7159-1b78-45e674c55ea6",
+        "utilization_percent": 85.0,
+        "memory_used_mib": 12992,
+        "memory_free_mib": 11220,
+        "interpretation": "total device utilization includes this experiment; cannot attribute other workloads"
+      }
+    },
+    "A2": {
+      "samples": 4500,
+      "correct": 4228,
+      "accuracy": 0.9395555555555556,
+      "CE": 0.17764398742381485,
+      "prediction_min": 0,
+      "prediction_max": 9,
+      "SOP_layer_sum": 392528380.10400003,
+      "SOP_sample_weighted": 392528380.104,
+      "SOP_author": 388727489.0994718,
+      "FR_global": 0.051068672475683606,
+      "physical_parameters": 19839844,
+      "effective_nonzero": 19835646,
+      "weight_total": 19835648,
+      "evaluation_peak_allocated_bytes": 5453624320,
+      "evaluation_peak_reserved_bytes": 6205472768,
+      "timing_peak_allocated_bytes": 5185174016,
+      "timing_peak_reserved_bytes": 6205472768,
+      "timing_mean_seconds": 0.059130218671634795,
+      "timing_median_seconds": 0.059112696908414364,
+      "timing_min_seconds": 0.05901797395199537,
+      "timing_max_seconds": 0.05957350833341479,
+      "device_load_start": {
+        "status": "recorded",
+        "uuid": "GPU-e682cddd-e16f-7159-1b78-45e674c55ea6",
+        "utilization_percent": 99.0,
+        "memory_used_mib": 13056,
+        "memory_free_mib": 11156,
+        "interpretation": "total device utilization includes this experiment; cannot attribute other workloads"
+      },
+      "device_load_end": {
+        "status": "recorded",
+        "uuid": "GPU-e682cddd-e16f-7159-1b78-45e674c55ea6",
+        "utilization_percent": 99.0,
+        "memory_used_mib": 13056,
+        "memory_free_mib": 11156,
+        "interpretation": "total device utilization includes this experiment; cannot attribute other workloads"
+      }
+    },
+    "B0": {
+      "samples": 4500,
+      "correct": 4240,
+      "accuracy": 0.9422222222222222,
+      "CE": 0.172732863119069,
+      "prediction_min": 0,
+      "prediction_max": 9,
+      "SOP_layer_sum": 86009551.08977778,
+      "SOP_sample_weighted": 86009551.08977778,
+      "SOP_author": 85176712.12676056,
+      "FR_global": 0.04957855784345042,
+      "physical_parameters": 36720484,
+      "effective_nonzero": 31402490,
+      "weight_total": 36715264,
+      "evaluation_peak_allocated_bytes": 5521146880,
+      "evaluation_peak_reserved_bytes": 6272581632,
+      "timing_peak_allocated_bytes": 5252696576,
+      "timing_peak_reserved_bytes": 6272581632,
+      "timing_mean_seconds": 0.06038780235685408,
+      "timing_median_seconds": 0.06036582333035767,
+      "timing_min_seconds": 0.06030421378090978,
+      "timing_max_seconds": 0.06093586701899767,
+      "device_load_start": {
+        "status": "recorded",
+        "uuid": "GPU-e682cddd-e16f-7159-1b78-45e674c55ea6",
+        "utilization_percent": 99.0,
+        "memory_used_mib": 13120,
+        "memory_free_mib": 11092,
+        "interpretation": "total device utilization includes this experiment; cannot attribute other workloads"
+      },
+      "device_load_end": {
+        "status": "recorded",
+        "uuid": "GPU-e682cddd-e16f-7159-1b78-45e674c55ea6",
+        "utilization_percent": 99.0,
+        "memory_used_mib": 13120,
+        "memory_free_mib": 11092,
+        "interpretation": "total device utilization includes this experiment; cannot attribute other workloads"
+      }
+    },
+    "B1": {
+      "samples": 4500,
+      "correct": 4227,
+      "accuracy": 0.9393333333333334,
+      "CE": 0.17936608696949619,
+      "prediction_min": 0,
+      "prediction_max": 9,
+      "SOP_layer_sum": 78340358.21466668,
+      "SOP_sample_weighted": 78340358.21466666,
+      "SOP_author": 77581780.80237676,
+      "FR_global": 0.04947454270137805,
+      "physical_parameters": 19839844,
+      "effective_nonzero": 16062942,
+      "weight_total": 19835648,
+      "evaluation_peak_allocated_bytes": 5453624320,
+      "evaluation_peak_reserved_bytes": 6138363904,
+      "timing_peak_allocated_bytes": 5185174016,
+      "timing_peak_reserved_bytes": 6138363904,
+      "timing_mean_seconds": 0.05899114844699701,
+      "timing_median_seconds": 0.05895726289600134,
+      "timing_min_seconds": 0.05884035397320986,
+      "timing_max_seconds": 0.059504366014152765,
+      "device_load_start": {
+        "status": "recorded",
+        "uuid": "GPU-e682cddd-e16f-7159-1b78-45e674c55ea6",
+        "utilization_percent": 99.0,
+        "memory_used_mib": 12992,
+        "memory_free_mib": 11220,
+        "interpretation": "total device utilization includes this experiment; cannot attribute other workloads"
+      },
+      "device_load_end": {
+        "status": "recorded",
+        "uuid": "GPU-e682cddd-e16f-7159-1b78-45e674c55ea6",
+        "utilization_percent": 75.0,
+        "memory_used_mib": 12992,
+        "memory_free_mib": 11220,
+        "interpretation": "total device utilization includes this experiment; cannot attribute other workloads"
+      }
+    },
+    "B2": {
+      "samples": 4500,
+      "correct": 4230,
+      "accuracy": 0.94,
+      "CE": 0.17449513926769508,
+      "prediction_min": 0,
+      "prediction_max": 9,
+      "SOP_layer_sum": 78340355.88511112,
+      "SOP_sample_weighted": 78340355.88511111,
+      "SOP_author": 77581778.49537852,
+      "FR_global": 0.04947454270137805,
+      "physical_parameters": 19839844,
+      "effective_nonzero": 16062938,
+      "weight_total": 19835648,
+      "evaluation_peak_allocated_bytes": 5453624320,
+      "evaluation_peak_reserved_bytes": 6205472768,
+      "timing_peak_allocated_bytes": 5185174016,
+      "timing_peak_reserved_bytes": 6205472768,
+      "timing_mean_seconds": 0.05907347866644462,
+      "timing_median_seconds": 0.059030241100117564,
+      "timing_min_seconds": 0.058945766184479,
+      "timing_max_seconds": 0.05950852204114199,
+      "device_load_start": {
+        "status": "recorded",
+        "uuid": "GPU-e682cddd-e16f-7159-1b78-45e674c55ea6",
+        "utilization_percent": 99.0,
+        "memory_used_mib": 13056,
+        "memory_free_mib": 11156,
+        "interpretation": "total device utilization includes this experiment; cannot attribute other workloads"
+      },
+      "device_load_end": {
+        "status": "recorded",
+        "uuid": "GPU-e682cddd-e16f-7159-1b78-45e674c55ea6",
+        "utilization_percent": 99.0,
+        "memory_used_mib": 13056,
+        "memory_free_mib": 11156,
+        "interpretation": "total device utilization includes this experiment; cannot attribute other workloads"
+      }
+    },
+    "B3": {
+      "samples": 4500,
+      "correct": 4222,
+      "accuracy": 0.9382222222222222,
+      "CE": 0.18148581882715645,
+      "prediction_min": 0,
+      "prediction_max": 9,
+      "SOP_layer_sum": 78997486.87422222,
+      "SOP_sample_weighted": 78997486.87422222,
+      "SOP_author": 78232546.4203345,
+      "FR_global": 0.04983030976079243,
+      "physical_parameters": 19839844,
+      "effective_nonzero": 16065242,
+      "weight_total": 19835648,
+      "evaluation_peak_allocated_bytes": 5453624320,
+      "evaluation_peak_reserved_bytes": 6205472768,
+      "timing_peak_allocated_bytes": 5185174016,
+      "timing_peak_reserved_bytes": 6205472768,
+      "timing_mean_seconds": 0.059142734529450534,
+      "timing_median_seconds": 0.05907216155901551,
+      "timing_min_seconds": 0.059008965734392405,
+      "timing_max_seconds": 0.060534991789609194,
+      "device_load_start": {
+        "status": "recorded",
+        "uuid": "GPU-e682cddd-e16f-7159-1b78-45e674c55ea6",
+        "utilization_percent": 93.0,
+        "memory_used_mib": 13056,
+        "memory_free_mib": 11156,
+        "interpretation": "total device utilization includes this experiment; cannot attribute other workloads"
+      },
+      "device_load_end": {
+        "status": "recorded",
+        "uuid": "GPU-e682cddd-e16f-7159-1b78-45e674c55ea6",
+        "utilization_percent": 99.0,
+        "memory_used_mib": 13056,
+        "memory_free_mib": 11156,
+        "interpretation": "total device utilization includes this experiment; cannot attribute other workloads"
+      }
+    }
+  },
+  "paired_recomputed": {
+    "A1-A0": {
+      "accuracy_delta_pp": -0.8222222222222223,
+      "accuracy_ci95_pp": [
+        -1.2449999999999999,
+        -0.37777777777777777
+      ],
+      "CE_delta": 0.006476718247926988,
+      "CE_ci95": [
+        -0.003924288571094083,
+        0.015831531216036015
+      ],
+      "reference_wrong_candidate_right": 35,
+      "reference_right_candidate_wrong": 72,
+      "prediction_disagree": 128,
+      "SOP_ci": "NA"
+    },
+    "A2-A1": {
+      "accuracy_delta_pp": 0.46666666666666673,
+      "accuracy_ci95_pp": [
+        0.1327777777777778,
+        0.8222222222222223
+      ],
+      "CE_delta": -0.009553413175955238,
+      "CE_ci95": [
+        -0.012891417293509209,
+        -0.006204297232602125
+      ],
+      "reference_wrong_candidate_right": 45,
+      "reference_right_candidate_wrong": 24,
+      "prediction_disagree": 83,
+      "SOP_ci": "NA"
+    },
+    "A2-A0": {
+      "accuracy_delta_pp": -0.35555555555555557,
+      "accuracy_ci95_pp": [
+        -0.7111111111111111,
+        0.0
+      ],
+      "CE_delta": -0.0030766949280282493,
+      "CE_ci95": [
+        -0.011939559028350871,
+        0.005023841710349774
+      ],
+      "reference_wrong_candidate_right": 27,
+      "reference_right_candidate_wrong": 43,
+      "prediction_disagree": 88,
+      "SOP_ci": "NA"
+    },
+    "B1-B0": {
+      "accuracy_delta_pp": -0.28888888888888886,
+      "accuracy_ci95_pp": [
+        -0.7555555555555555,
+        0.13388888888888584
+      ],
+      "CE_delta": 0.0066332238504275,
+      "CE_ci95": [
+        -0.0022108802733177718,
+        0.015138425463009891
+      ],
+      "reference_wrong_candidate_right": 46,
+      "reference_right_candidate_wrong": 59,
+      "prediction_disagree": 116,
+      "SOP_ci": "NA"
+    },
+    "B2-B1": {
+      "accuracy_delta_pp": 0.06666666666666667,
+      "accuracy_ci95_pp": [
+        -0.26666666666666666,
+        0.42222222222222217
+      ],
+      "CE_delta": -0.00487094770180112,
+      "CE_ci95": [
+        -0.008040074277760406,
+        -0.001803674596992314
+      ],
+      "reference_wrong_candidate_right": 33,
+      "reference_right_candidate_wrong": 30,
+      "prediction_disagree": 72,
+      "SOP_ci": "NA"
+    },
+    "B2-B0": {
+      "accuracy_delta_pp": -0.2222222222222222,
+      "accuracy_ci95_pp": [
+        -0.6222222222222222,
+        0.2
+      ],
+      "CE_delta": 0.0017622761486263793,
+      "CE_ci95": [
+        -0.006069240259510083,
+        0.009138039030508338
+      ],
+      "reference_wrong_candidate_right": 40,
+      "reference_right_candidate_wrong": 50,
+      "prediction_disagree": 95,
+      "SOP_ci": "NA"
+    },
+    "B3-B1": {
+      "accuracy_delta_pp": -0.1111111111111111,
+      "accuracy_ci95_pp": [
+        -0.6222222222222222,
+        0.4444444444444444
+      ],
+      "CE_delta": 0.002119731857660268,
+      "CE_ci95": [
+        -0.006275790411459128,
+        0.011564887262905964
+      ],
+      "reference_wrong_candidate_right": 76,
+      "reference_right_candidate_wrong": 81,
+      "prediction_disagree": 179,
+      "SOP_ci": "NA"
+    },
+    "B2-B3": {
+      "accuracy_delta_pp": 0.17777777777777778,
+      "accuracy_ci95_pp": [
+        -0.3111111111111111,
+        0.7111111111111111
+      ],
+      "CE_delta": -0.006990679559461388,
+      "CE_ci95": [
+        -0.015069742763613938,
+        0.0007937002100663994
+      ],
+      "reference_wrong_candidate_right": 73,
+      "reference_right_candidate_wrong": 65,
+      "prediction_disagree": 156,
+      "SOP_ci": "NA"
+    },
+    "B2-A2": {
+      "accuracy_delta_pp": 0.044444444444444446,
+      "accuracy_ci95_pp": [
+        -0.5777777777777777,
+        0.6888888888888889
+      ],
+      "CE_delta": -0.003148848156119811,
+      "CE_ci95": [
+        -0.014259147176768848,
+        0.008237839542493047
+      ],
+      "reference_wrong_candidate_right": 104,
+      "reference_right_candidate_wrong": 102,
+      "prediction_disagree": 248,
+      "SOP_ci": "NA"
+    }
+  },
+  "bootstrap_discrepancies": [],
+  "numeric_gate_values": {
+    "H033_parameter_compression": 0.45970635899025736,
+    "H033_B0_minus_B2_pp": 0.22222222222222365,
+    "H034_B3_minus_B2_pp": -0.1777777777777767,
+    "H034_training_reduction": 0.5320242741146449,
+    "H034_B2_to_B1_SOP": 0.9999999702636596,
+    "H035_B2_minus_A2_pp": 0.04444444444443585,
+    "H035_SOP_reduction": 0.8004211673450085,
+    "SOP_reduction_B2_vs_B0": 0.08916678563595193,
+    "SOP_reduction_B2_vs_A0": 0.804653217504505,
+    "B2_conv_fraction": 0.9014865891372446,
+    "pruning_loss_difference_pp": 0.5333333333333412,
+    "training_compute_reduction": 0.542594404329587,
+    "training_allocated_reduction": 0.7694441564314216,
+    "training_reserved_reduction": 0.6725608810299364
+  },
+  "gates_original": {
+    "H033_param_reduction_ge_45pct": true,
+    "H033_accuracy_drop_le_0_2pp": false,
+    "H034_accuracy_drop_le_0_3pp": true,
+    "H034_time_reduction_ge_30pct": true,
+    "H034_sop_le_101pct": true,
+    "H035_accuracy_B2_minus_A2_pp": 0.04444444444443585,
+    "H035_sop_reduction_B2_vs_A2": 0.8004211673450085,
+    "scientific_interpretation": "await independent theoretical review; point estimates are not a noninferiority proof"
+  },
+  "training_costs": {
+    "groups": [
+      {
+        "group": "A2",
+        "train_seconds": 73.12296321894974,
+        "data_wait_seconds": 1.2700544320978224,
+        "training_compute_seconds": 68.19094469677657,
+        "checkpoint_write_seconds": 2.6666268510743976,
+        "other_in_group_seconds": 0.9953372390009463,
+        "allocated_peak": 2773376000,
+        "reserved_peak": 4963958784,
+        "group_start": {
+          "utc": "2026-12-01T13:28:01.309596+00:00",
+          "device_load": {
+            "status": "recorded",
+            "uuid": "GPU-1118b368-bc7d-543a-1b80-f79a13730e24",
+            "utilization_percent": 2.0,
+            "memory_used_mib": 488,
+            "memory_free_mib": 23723,
+            "interpretation": "total device utilization; includes this experiment and cannot attribute other workloads"
+          }
+        },
+        "group_end": {
+          "utc": "2026-12-01T13:29:14.614575+00:00",
+          "device_load": {
+            "status": "recorded",
+            "uuid": "GPU-1118b368-bc7d-543a-1b80-f79a13730e24",
+            "utilization_percent": 0.0,
+            "memory_used_mib": 5212,
+            "memory_free_mib": 18999,
+            "interpretation": "total device utilization; includes this experiment and cannot attribute other workloads"
+          }
+        },
+        "timing_scope": "same synchronized boundary all groups; data wait, computation, checkpoint and other separately recorded; includes synchronization overhead"
+      },
+      {
+        "group": "B2",
+        "train_seconds": 68.74469429673627,
+        "data_wait_seconds": 1.2590658557601273,
+        "training_compute_seconds": 63.980367618612945,
+        "checkpoint_write_seconds": 2.483646903652698,
+        "other_in_group_seconds": 1.0216139187105,
+        "allocated_peak": 2773376000,
+        "reserved_peak": 4427087872,
+        "group_start": {
+          "utc": "2026-12-01T13:29:16.278693+00:00",
+          "device_load": {
+            "status": "recorded",
+            "uuid": "GPU-1118b368-bc7d-543a-1b80-f79a13730e24",
+            "utilization_percent": 0.0,
+            "memory_used_mib": 564,
+            "memory_free_mib": 23647,
+            "interpretation": "total device utilization; includes this experiment and cannot attribute other workloads"
+          }
+        },
+        "group_end": {
+          "utc": "2026-12-01T13:30:25.207035+00:00",
+          "device_load": {
+            "status": "recorded",
+            "uuid": "GPU-1118b368-bc7d-543a-1b80-f79a13730e24",
+            "utilization_percent": 0.0,
+            "memory_used_mib": 4700,
+            "memory_free_mib": 19511,
+            "interpretation": "total device utilization; includes this experiment and cannot attribute other workloads"
+          }
+        },
+        "timing_scope": "same synchronized boundary all groups; data wait, computation, checkpoint and other separately recorded; includes synchronization overhead"
+      },
+      {
+        "group": "B3",
+        "train_seconds": 146.89799169963226,
+        "data_wait_seconds": 1.312103321775794,
+        "training_compute_seconds": 139.87666137935594,
+        "checkpoint_write_seconds": 5.115799278020859,
+        "other_in_group_seconds": 0.5934277204796672,
+        "allocated_peak": 12029085696,
+        "reserved_peak": 13520338944,
+        "group_start": {
+          "utc": "2026-12-01T13:30:26.740669+00:00",
+          "device_load": {
+            "status": "recorded",
+            "uuid": "GPU-1118b368-bc7d-543a-1b80-f79a13730e24",
+            "utilization_percent": 0.0,
+            "memory_used_mib": 564,
+            "memory_free_mib": 23647,
+            "interpretation": "total device utilization; includes this experiment and cannot attribute other workloads"
+          }
+        },
+        "group_end": {
+          "utc": "2026-12-01T13:32:53.822884+00:00",
+          "device_load": {
+            "status": "recorded",
+            "uuid": "GPU-1118b368-bc7d-543a-1b80-f79a13730e24",
+            "utilization_percent": 0.0,
+            "memory_used_mib": 13374,
+            "memory_free_mib": 10837,
+            "interpretation": "total device utilization; includes this experiment and cannot attribute other workloads"
+          }
+        },
+        "timing_scope": "same synchronized boundary all groups; data wait, computation, checkpoint and other separately recorded; includes synchronization overhead"
+      }
+    ],
+    "R_time": 0.5320242741146449,
+    "limitations": "sequential groups; one seed; GPU total utilization includes this experiment; do not attribute to other users"
+  },
+  "evaluation_budget": {
+    "exit_code": 0,
+    "timeout": null,
+    "gpu_wall_seconds": 102.53922038292512,
+    "measured_cpu_seconds": 142.343329,
+    "limitations": "CPU polling can miss short or reaped descendants"
+  },
+  "isolation": {
+    "stage": "evaluate",
+    "abi": 4,
+    "before": {
+      "threads": 1,
+      "protected_fds": []
+    },
+    "after": {
+      "threads": 1,
+      "protected_fds": []
+    },
+    "main_denials": 8,
+    "workers": 4,
+    "denials_per_worker": [
+      8,
+      8,
+      8,
+      8
+    ],
+    "errno": 13
+  },
+  "expected_validation_sha256": "a66be8c1c9c0b52154fa9be71bed249df4e1bac4c37d03ab5fc5fd1d2e6cb545",
+  "cpu_seconds_self": 0.8419039999999999,
+  "wall_seconds": 0.8419462661258876,
+  "limits": [
+    "Actual validation SHA is checked by worker but not independently recorded; success follows worker control flow, not a saved actual digest.",
+    "Result batch-size list is emitted as a fixed list after aggregate validates actual batch sequence.",
+    "Landlock covers read and directory enumeration, not write isolation.",
+    "First GPU resource refusal only reported by user; no original standalone log or metered CPU record is available.",
+    "Device load includes this experiment; cannot attribute to others.",
+    "GPU CPU polling can miss short or reaped descendants.",
+    "Sample bootstrap is not across-training-seed stability."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "cpu_budget_seconds": 600,
+  "recorded_statistics_process_cpu_seconds": 0.8419039999999999,
+  "limitations": "statistics process only; other shell, imports, Git and short-lived processes unmetered",
+  "new_gpu_seconds": 0,
+  "real_model_forward": 0,
+  "validation_images_read": false,
+  "actual_evaluation_budget": {
+    "exit_code": 0,
+    "timeout": null,
+    "gpu_wall_seconds": 102.53922038292512,
+    "measured_cpu_seconds": 142.343329,
+    "limitations": "CPU polling can miss short or reaped descendants"
+  },
+  "first_resource_rejection": "user-reported; separate raw log and CPU accounting unavailable"
+}
