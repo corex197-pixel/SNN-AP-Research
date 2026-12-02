@@ -1,0 +1,207 @@
+{
+  "backend": "backend",
+  "synthetic": true,
+  "records": [
+    {
+      "name": "data_isolation_4_workers",
+      "status": "PASSED",
+      "actual": {
+        "main_denials": [
+          {
+            "path": "/home/hym/keyan1/experiments/EXP-035/data/validation.npz",
+            "errno": 13
+          },
+          {
+            "path": "/home/hym/keyan1/experiments/EXP-035/data/diagnostic.npz",
+            "errno": 13
+          },
+          {
+            "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_1",
+            "errno": 13
+          },
+          {
+            "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_2",
+            "errno": 13
+          },
+          {
+            "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_3",
+            "errno": 13
+          },
+          {
+            "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_4",
+            "errno": 13
+          },
+          {
+            "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_5",
+            "errno": 13
+          },
+          {
+            "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/test_batch",
+            "errno": 13
+          }
+        ],
+        "workers": {
+          "0": {
+            "pid": 1269940,
+            "denials": [
+              {
+                "path": "/home/hym/keyan1/experiments/EXP-035/data/validation.npz",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/keyan1/experiments/EXP-035/data/diagnostic.npz",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_1",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_2",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_3",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_4",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_5",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/test_batch",
+                "errno": 13
+              }
+            ]
+          },
+          "1": {
+            "pid": 1269971,
+            "denials": [
+              {
+                "path": "/home/hym/keyan1/experiments/EXP-035/data/validation.npz",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/keyan1/experiments/EXP-035/data/diagnostic.npz",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_1",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_2",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_3",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_4",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_5",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/test_batch",
+                "errno": 13
+              }
+            ]
+          },
+          "2": {
+            "pid": 1270035,
+            "denials": [
+              {
+                "path": "/home/hym/keyan1/experiments/EXP-035/data/validation.npz",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/keyan1/experiments/EXP-035/data/diagnostic.npz",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_1",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_2",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_3",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_4",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_5",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/test_batch",
+                "errno": 13
+              }
+            ]
+          },
+          "3": {
+            "pid": 1270079,
+            "denials": [
+              {
+                "path": "/home/hym/keyan1/experiments/EXP-035/data/validation.npz",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/keyan1/experiments/EXP-035/data/diagnostic.npz",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_1",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_2",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_3",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_4",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_5",
+                "errno": 13
+              },
+              {
+                "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/test_batch",
+                "errno": 13
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "synthetic_only",
+      "status": "PASSED",
+      "actual": {
+        "synthetic": true,
+        "real_model_calls": 0
+      }
+    }
+  ],
+  "result": {
+    "status": "SYNTHETIC_ONLY"
+  }
+}

@@ -306,3 +306,7 @@ ROUND-059：专项诊断入口限定范围独立审核经负责人认可并归�
 ## ROUND-060
 
 ROUND-060：EXP-036-DIAG-001 COMPLETED，已离线复核，数值微扰经LIF阈值传播获得较强支持，根因 NOT_ESTABLISHED。新前瞻性合同已固定，工程仅部分完成，真实对象和筛选 BLOCKED；原对象 FAILED，H-036 UNTESTED，PD-TKD STOPPED，v0.3.3。
+
+## ROUND-060 续执行
+
+ROUND-060 续执行仍 PARTIAL；C2只读和实际受限 worker 合成验证有进展，但真实监督器、候选锁和筛选链尚未接通，GPU不可启动；H-036 UNTESTED、v0.3.3、PD-TKD STOPPED。

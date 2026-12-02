@@ -1,0 +1,85 @@
+{
+  "mode": "READ_ONLY_FIXED_IDENTITY",
+  "files": {
+    "experiments/EXP-036/runs/EXP-036-OBJECTS-001/C1-batch-00.json": {
+      "sha256": "341af8ecae651eb1531c7c1e522e5847455a9a56a15196a6cb3298d67b3136a0",
+      "expected": "341af8ecae651eb1531c7c1e522e5847455a9a56a15196a6cb3298d67b3136a0",
+      "matches": true
+    },
+    "experiments/EXP-036/runs/EXP-036-OBJECTS-001/C1-batch-01.json": {
+      "sha256": "823570c75a7bcbb6b87f903cc862ed2282e8d3a8b813401260dff9e0799fc0c6",
+      "expected": "823570c75a7bcbb6b87f903cc862ed2282e8d3a8b813401260dff9e0799fc0c6",
+      "matches": true
+    },
+    "experiments/EXP-036/runs/EXP-036-OBJECTS-001/C2.pth": {
+      "sha256": "102773611cc5608f3f80aaec8bc718d2e313191d5df9daf034126e2156c23ed1",
+      "expected": "102773611cc5608f3f80aaec8bc718d2e313191d5df9daf034126e2156c23ed1",
+      "matches": true
+    },
+    "experiments/EXP-036/runs/EXP-036-OBJECTS-001/C2_activity.json": {
+      "sha256": "9275ff2ec45301a3199eaf339919ba32097f9176a61a95735cce1966e3f41a6e",
+      "expected": "9275ff2ec45301a3199eaf339919ba32097f9176a61a95735cce1966e3f41a6e",
+      "matches": true
+    },
+    "experiments/EXP-036/runs/EXP-036-OBJECTS-001/authorization.json": {
+      "sha256": "51280c91b99ab7ab95133ae56ea59f820cd9426a6ed1c3d6fb1a297b78e953ed",
+      "expected": "51280c91b99ab7ab95133ae56ea59f820cd9426a6ed1c3d6fb1a297b78e953ed",
+      "matches": true
+    },
+    "experiments/EXP-036/runs/EXP-036-OBJECTS-001/budget_finished.json": {
+      "sha256": "da491f53a859878b806d8dea63b246a7d66b7ee9e6ea40375c5aaa30537d2cef",
+      "expected": "da491f53a859878b806d8dea63b246a7d66b7ee9e6ea40375c5aaa30537d2cef",
+      "matches": true
+    },
+    "experiments/EXP-036/runs/EXP-036-OBJECTS-001/candidate_models.json": {
+      "sha256": "fb15a5d139f2cee7cc44ae507a3bf52afc3fc44207eb237a821cf6e3011b8eba",
+      "expected": "fb15a5d139f2cee7cc44ae507a3bf52afc3fc44207eb237a821cf6e3011b8eba",
+      "matches": true
+    },
+    "experiments/EXP-036/runs/EXP-036-OBJECTS-001/check-01.json": {
+      "sha256": "e3b8621b2f68b2c5168fddf1ea9327e3d1e76b201eeccfbc1f256189e72f9a45",
+      "expected": "e3b8621b2f68b2c5168fddf1ea9327e3d1e76b201eeccfbc1f256189e72f9a45",
+      "matches": true
+    },
+    "experiments/EXP-036/runs/EXP-036-OBJECTS-001/failure.json": {
+      "sha256": "fae01248834616bd5dc08eff8f3f82f1c19b6a10d319d63178c419dc50235566",
+      "expected": "fae01248834616bd5dc08eff8f3f82f1c19b6a10d319d63178c419dc50235566",
+      "matches": true
+    },
+    "experiments/EXP-036/runs/EXP-036-OBJECTS-001/objects.log": {
+      "sha256": "43d40b8f1d97d316b428e30c83972a01ae63821ceecd921017de6bb431677118",
+      "expected": "43d40b8f1d97d316b428e30c83972a01ae63821ceecd921017de6bb431677118",
+      "matches": true
+    },
+    "experiments/EXP-036/runs/EXP-036-OBJECTS-001/worker_isolation.json": {
+      "sha256": "7068a6702d5863b8c344ab55a78eb85d0001d2dfa3bd148b3867249536a4c058",
+      "expected": "7068a6702d5863b8c344ab55a78eb85d0001d2dfa3bd148b3867249536a4c058",
+      "matches": true
+    },
+    "experiments/EXP-036/runs/EXP-036-INTEGRATION-001/objects_live_ledger.json": {
+      "sha256": "a2c68e45c9ba6cfaa1c75bd1a947461101f8e3aa6a33afc079ca7db3ea0a4279",
+      "expected": "a2c68e45c9ba6cfaa1c75bd1a947461101f8e3aa6a33afc079ca7db3ea0a4279",
+      "matches": true
+    },
+    "experiments/EXP-036/models/C1.pth": {
+      "sha256": "3d99b1e2006c3abcf8339218bc6233930f7f004e4e82850749b363a2e3a9462b",
+      "expected": "3d99b1e2006c3abcf8339218bc6233930f7f004e4e82850749b363a2e3a9462b",
+      "matches": true
+    },
+    "experiments/EXP-036/runs/EXP-036-INTEGRATION-002/object_contract.json": {
+      "sha256": "412b2399e3dd748e4e4f90ccdbf04b61fdd2dc74faf4e8be061968520eb5603b",
+      "expected": "412b2399e3dd748e4e4f90ccdbf04b61fdd2dc74faf4e8be061968520eb5603b",
+      "matches": true
+    },
+    "experiments/EXP-036/runs/EXP-036-INTEGRATION-001/object_contract.json": {
+      "sha256": "1694f9ee22594feaf5fb6b5d41df313fb530cdee3d35ee8ddf915ffd6411a73d",
+      "expected": "1694f9ee22594feaf5fb6b5d41df313fb530cdee3d35ee8ddf915ffd6411a73d",
+      "matches": true
+    }
+  },
+  "all_match": true,
+  "cpu_seconds": 0.18894299999999997,
+  "real_model_forward": 0,
+  "gpu_calls": 0,
+  "real_images_read": false
+}

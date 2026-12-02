@@ -1,0 +1,119 @@
+{
+  "mode": "SYNTHETIC_CPU_TARGETED_PARTIAL",
+  "tests": [
+    {
+      "name": "actual_landlock_read_scope",
+      "passed": true,
+      "actual": {
+        "actual_landlock": {
+          "mode": "SYNTHETIC_CPU_LANDLOCK_READ_ONLY",
+          "allowed_names": [
+            "C2.pth",
+            "C2_activity.json",
+            "candidate_models.json"
+          ],
+          "denied": [
+            {
+              "path": "/home/hym/keyan1/experiments/EXP-036/runs/EXP-036-OBJECTS-001/C1-batch-00.json",
+              "errno": 13
+            },
+            {
+              "path": "/home/hym/keyan1/experiments/EXP-035/data/validation.npz",
+              "errno": 13
+            },
+            {
+              "path": "/home/hym/keyan1/experiments/EXP-035/data/diagnostic.npz",
+              "errno": 13
+            },
+            {
+              "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_1",
+              "errno": 13
+            },
+            {
+              "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_2",
+              "errno": 13
+            },
+            {
+              "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_3",
+              "errno": 13
+            },
+            {
+              "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_4",
+              "errno": 13
+            },
+            {
+              "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_5",
+              "errno": 13
+            },
+            {
+              "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/test_batch",
+              "errno": 13
+            }
+          ],
+          "abi": 4,
+          "scope": "read and directory enumeration only; not write isolation",
+          "no_real_images_read": true,
+          "no_model_forward": true,
+          "no_gpu": true
+        },
+        "exit_code": 0,
+        "stderr": "/home/heiyuming/.local/lib/python3.11/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models\n  warnings.warn(f\"Importing from {__name__} is deprecated, please import via timm.models\", FutureWarning)\nException ignored in atexit callback: <function dump_compile_times at 0x712f3e59aac0>\nTraceback (most recent call last):\n  File \"/opt/conda/lib/python3.11/site-packages/torch/_dynamo/utils.py\", line 335, in dump_compile_times\n  File \"/opt/conda/lib/python3.11/site-packages/torch/_dynamo/utils.py\", line 322, in compile_times\n  File \"/opt/conda/lib/python3.11/site-packages/torch/_dynamo/utils.py\", line 127, in tabulate\n  File \"<frozen importlib._bootstrap>\", line 1176, in _find_and_load\n  File \"<frozen importlib._bootstrap>\", line 1147, in _find_and_load_unlocked\n  File \"<frozen importlib._bootstrap>\", line 690, in _load_unlocked\n  File \"<frozen importlib._bootstrap_external>\", line 936, in exec_module\n  File \"<frozen importlib._bootstrap_external>\", line 1073, in get_code\n  File \"<frozen importlib._bootstrap_external>\", line 1130, in get_data\nPermissionError: [Errno 13] Permission denied: '/home/heiyuming/.local/lib/python3.11/site-packages/tabulate/__init__.py'\n",
+        "write_isolation_claimed": false
+      }
+    },
+    {
+      "name": "production_import_resolution",
+      "passed": true,
+      "actual": {
+        "production_worker_imported": true,
+        "round054_object_source": "/home/hym/keyan1/experiments/ROUND-054/object_workload.py",
+        "round060_numeric_source": "/home/hym/keyan1/experiments/ROUND-060/core.py",
+        "actual_GPU_calls": 0
+      }
+    },
+    {
+      "name": "fixed_C2_permission_scope",
+      "passed": true,
+      "actual": {
+        "three_historical_files_read_only_grant": true,
+        "history_directory_rejected": true,
+        "real_landlock_called": false,
+        "model_forward": 0
+      }
+    },
+    {
+      "name": "second_batch_evidence_persistence",
+      "passed": true,
+      "actual": {
+        "second_batch_persisted": true,
+        "failure_saved_before_refusal": true,
+        "synthetic_only": true
+      }
+    },
+    {
+      "name": "direct_worker_rejected",
+      "passed": true,
+      "actual": {
+        "direct_worker_rejected": true,
+        "exit_code": 1
+      }
+    },
+    {
+      "name": "unfinished_workload_rejected",
+      "passed": true,
+      "actual": {
+        "incomplete_actual_workload_refused": true,
+        "model_calls": 0
+      }
+    }
+  ],
+  "passed": 6,
+  "all_passed": true,
+  "cpu_seconds_self": 3.2987159999999998,
+  "cpu_seconds_waited_children": 7.922841,
+  "wall_seconds": 11.31783696077764,
+  "gpu_calls": 0,
+  "real_model_forward": 0,
+  "real_images_read": false,
+  "limitations": "partial targeted tests only; independent real Landlock read scope fixture executed, not the production supervisor or four-worker path; Landlock is not write isolation; no actual object or screen workload; fixed C2 file read and hashed only"
+}

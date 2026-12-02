@@ -1,0 +1,59 @@
+{
+  "mode": "SYNTHETIC_CPU_TARGETED_PARTIAL",
+  "tests": [
+    {
+      "name": "production_import_resolution",
+      "passed": true,
+      "actual": {
+        "production_worker_imported": true,
+        "round054_object_source": "/home/hym/keyan1/experiments/ROUND-054/object_workload.py",
+        "round060_numeric_source": "/home/hym/keyan1/experiments/ROUND-060/core.py",
+        "actual_GPU_calls": 0
+      }
+    },
+    {
+      "name": "fixed_C2_permission_scope",
+      "passed": true,
+      "actual": {
+        "three_historical_files_read_only_grant": true,
+        "history_directory_rejected": true,
+        "real_landlock_called": false,
+        "model_forward": 0
+      }
+    },
+    {
+      "name": "second_batch_evidence_persistence",
+      "passed": true,
+      "actual": {
+        "second_batch_persisted": true,
+        "failure_saved_before_refusal": true,
+        "synthetic_only": true
+      }
+    },
+    {
+      "name": "direct_worker_rejected",
+      "passed": true,
+      "actual": {
+        "direct_worker_rejected": true,
+        "exit_code": 1
+      }
+    },
+    {
+      "name": "unfinished_workload_rejected",
+      "passed": true,
+      "actual": {
+        "incomplete_actual_workload_refused": true,
+        "model_calls": 0
+      }
+    }
+  ],
+  "passed": 5,
+  "all_passed": true,
+  "cpu_seconds_self": 3.278632,
+  "cpu_seconds_waited_children": 4.056134,
+  "wall_seconds": 7.395679909735918,
+  "gpu_calls": 0,
+  "real_model_forward": 0,
+  "real_images_read": false,
+  "limitations": "partial targeted tests only; no actual supervisor chain, no real Landlock enforcement in C2 permission test, no actual object or screen workload; fixed C2 file hashed only"
+}

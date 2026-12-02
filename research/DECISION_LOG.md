@@ -241,3 +241,7 @@ DEC-059 IMPLEMENT + LIMITED DIAGNOSE：接受限定范围独立审核及已披�
 ## ROUND-060
 
 DEC-060 REFINE + RESUME OBJECT ADMISSION：保留原失败，固定事后前瞻性修订合同；当前仅部分工程，未达到对象准入启动条件。
+
+## ROUND-060 续执行
+
+DEC-060 续执行：原预算累计、原合同不变；部分 CPU 适配未达到 CPU_OBJECT_ENTRY_READY_PENDING_REVIEW。

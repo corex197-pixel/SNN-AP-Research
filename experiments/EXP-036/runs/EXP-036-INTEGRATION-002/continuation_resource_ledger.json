@@ -1,0 +1,66 @@
+{
+  "round": "ROUND-060_CONTINUATION",
+  "original_total_cpu_cap_seconds": 300,
+  "prior_measured_cpu_seconds": 6.494276,
+  "tests": [
+    {
+      "file": "cpu_continuation_tests_v1.json",
+      "cpu_seconds_self_and_waited_children": 7.334766,
+      "passed": 5,
+      "total": 5
+    },
+    {
+      "file": "cpu_continuation_tests_v2.json",
+      "cpu_seconds_self_and_waited_children": 11.221557,
+      "passed": 6,
+      "total": 6
+    },
+    {
+      "file": "cpu_continuation_tests_v3.json",
+      "cpu_seconds_self_and_waited_children": 11.210965,
+      "passed": 6,
+      "total": 6
+    },
+    {
+      "file": "cpu_continuation_tests_v4.json",
+      "cpu_seconds_self_and_waited_children": 11.163301,
+      "passed": 7,
+      "total": 7
+    },
+    {
+      "file": "cpu_continuation_tests_v5.json",
+      "cpu_seconds_self_and_waited_children": 11.040352,
+      "passed": 8,
+      "total": 8
+    },
+    {
+      "file": "cpu_continuation_tests_v6.json",
+      "cpu_seconds_self_and_waited_children": 16.003139,
+      "passed": 9,
+      "total": 9
+    },
+    {
+      "file": "cpu_continuation_tests_v7.json",
+      "cpu_seconds_self_and_waited_children": 16.47218,
+      "passed": 9,
+      "total": 9
+    },
+    {
+      "file": "cpu_continuation_tests_v8.json",
+      "cpu_seconds_self_and_waited_children": 16.1955,
+      "passed": 10,
+      "total": 10
+    },
+    {
+      "file": "cpu_continuation_tests_v9.json",
+      "cpu_seconds_self_and_waited_children": 16.621549,
+      "passed": 11,
+      "total": 11
+    }
+  ],
+  "measured_cumulative_subtotal_seconds": 123.75758499999999,
+  "limitations": "prior and continuation imports, standalone Landlock fixture, shell, file hash, git and short or reaped descendants not fully counted; exact total or remaining budget unknown",
+  "gpu_calls": 0,
+  "real_model_forwards": 0,
+  "real_dataset_images_or_labels_read": false
+}

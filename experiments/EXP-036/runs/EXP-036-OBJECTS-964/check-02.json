@@ -1,0 +1,8 @@
+{
+  "name": "synthetic_only",
+  "status": "PASSED",
+  "actual": {
+    "synthetic": true,
+    "real_model_calls": 0
+  }
+}
