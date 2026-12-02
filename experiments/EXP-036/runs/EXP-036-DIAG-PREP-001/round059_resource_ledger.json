@@ -1,0 +1,9 @@
+{
+  "round": "ROUND-059",
+  "cpu_budget_seconds": 60,
+  "measured_hash_audit_process_cpu_seconds": 0.391019562,
+  "limitations": "only read-only hash audit Python process was measured; shell, Git, serialization and short process overhead excluded, exact total unknown",
+  "gpu_seconds": 0,
+  "real_model_forward": 0,
+  "real_images_read": false
+}

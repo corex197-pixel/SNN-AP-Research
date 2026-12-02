@@ -130,3 +130,7 @@ ROUND-057：入口独立审核已获负责人认可并归档，entry_review.json
 ## ROUND-058
 
 ROUND-058：原失败第二批 activation5 不一致3、activation_fc1不一致4；C2 102773611cc5608f3f80aaec8bc718d2e313191d5df9daf034126e2156c23ed1 静态切片通过但未准入。专项合同 6370301d1b0dc67690351db6973197a9cf422b1d96a64a7977e81ddc59cc19dc，源码清单 2ec1ea7d1264aecf4373c19f50889cc8e3b4f1fbec87844a286e039dccbc1b8b，CPU 证据 0d29140c348d5fd8e1a69ff8c2f9c1dd5bf4a785dadb7596638c33a377df19a1；GPU 诊断未执行，入口端到端未验证。
+
+## ROUND-059
+
+ROUND-059：独立审核 SHA256 3d483ac63c2f24250ad58267116b157aa50ab3f9b318a2ad262a5d3fa4655dd8；原失败保留，固定批次诊断尚未运行。CPU 测试未覆盖完整监督及 Landlock；提前返回状态检查、未复现分支 activation_fc1 和 hook 一致性有限制。

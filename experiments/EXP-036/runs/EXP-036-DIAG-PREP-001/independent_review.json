@@ -1,0 +1,13 @@
+{
+  "status": "INDEPENDENT_REVIEW_PASSED",
+  "contract_sha256": "6370301d1b0dc67690351db6973197a9cf422b1d96a64a7977e81ddc59cc19dc",
+  "source_sha256": "2ec1ea7d1264aecf4373c19f50889cc8e3b4f1fbec87844a286e039dccbc1b8b",
+  "cpu_sha256": "0d29140c348d5fd8e1a69ff8c2f9c1dd5bf4a785dadb7596638c33a377df19a1",
+  "prior_ledger_sha256": "a2c68e45c9ba6cfaa1c75bd1a947461101f8e3aa6a33afc079ca7db3ea0a4279",
+  "audit_sha256": "59dbaa887a00e935cfe3a27e0b022e616415410189917766047989dda1d81aba",
+  "reviewed_commit": "be05e3b7c4e727a882871329c266908bd94a894f",
+  "reviewer_statement": "理论研究员声明已实际访问 GitHub，审查 ROUND-058 固定提交差异、失败归档、C2 活动及静态审计、候选清单、数据计划、专项合同、CPU v2 证据、源码清单和实际专项及继承生产代码。其独立复核确认原失败及资源记录已归档；512 个 ID 与 D_cal 一致；256 项活动计数为合法整数且除以 524288 后与分数一致；完整排序、最低16通道和无边界平局；C1/C2 交集 [32,56,65,211,221]、Jaccard 5/27；服务器记录支持 C2 身份与68项静态切片通过；诊断固定原第二批64样本，逐层观察和离线参考 LIF 已实现，CPU 合成检查4/4。正式审核仅适用于一次固定失败批次的源码及有限 CPU 准备，不证明 GPU 运行、完整受限生产链、预算或原对象合同通过。理论研究员未在服务器实际运行诊断、未直接读取 C2 大型权重，也未逐一复算全部继承源码哈希。CPU 合成测试未覆盖完整新监督器及 Landlock 生产链；真实耗时和输出规模未知；离线 LIF 不是 CUDA 实际膜电位；可选独立连续卷积对照未实现；未复现分支未完整检查 activation_fc1 差异；部分提前返回分支未最终检查持久状态；带 hook 与不带 hook 的 Logits 若不一致，逐层证据不得直接用于原失败机制归因。负责人已明确认可该限定审核；证据不足应为 INCONCLUSIVE。",
+  "review_date_utc": "2026-12-02",
+  "recorded_utc": "2026-12-02T12:32:01.233002+00:00",
+  "scope": "one fixed failed batch exploratory diagnosis source and limited synthetic CPU preparation"
+}

@@ -233,3 +233,7 @@ DEC-057 IMPLEMENT + GPU OBJECT PREFLIGHT：接受有限范围入口独立审核�
 ## ROUND-058
 
 DEC-058 ARCHIVE + TARGETED DIAGNOSE：保存对象失败、C2 活动和静态身份；固定原失败批次专项诊断，不放宽合同，不自动筛选。
+
+## ROUND-059
+
+DEC-059 IMPLEMENT + LIMITED DIAGNOSE：接受限定范围独立审核及已披露局限，仅授权负责人交互启动固定原失败批次诊断一次；不授权筛选。

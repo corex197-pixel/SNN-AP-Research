@@ -298,3 +298,7 @@ ROUND-057：负责人认可 EXP-036 固定版本入口独立审核，批准本�
 ## ROUND-058
 
 ROUND-058：EXP-036-OBJECTS-001 FAILED，C1 原第二批门控等价失败；C2 512 样本活动及 CPU 静态切片复核通过但对象准入未完成。专项诊断准备受合成测试范围限制，等待独立审核和新 GPU 授权；筛选 BLOCKED，H-036 UNTESTED，PD-TKD STOPPED，v0.3.3。
+
+## ROUND-059
+
+ROUND-059：专项诊断入口限定范围独立审核经负责人认可并归档，批准负责人亲自启动一次固定批次诊断，实际诊断 PENDING；原对象 FAILED、筛选 BLOCKED，H-036 UNTESTED，PD-TKD STOPPED、v0.3.3。
