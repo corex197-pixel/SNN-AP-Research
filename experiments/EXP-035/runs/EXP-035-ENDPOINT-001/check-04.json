@@ -1,0 +1,26 @@
+{
+  "name": "reload_exact_A2",
+  "status": "PASSED",
+  "actual": {
+    "group": "A2",
+    "samples": 512,
+    "batch_sizes": [
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64
+    ],
+    "ids_sha256": "a20db5f227cb08ce106b055c48b6508e94fde95ed5b238c40ab7fe600fec2c28",
+    "recovery_sha256": "617094220bd0a86c454b0602524039f796140a73de650df733065480d85e23ab",
+    "inference_sha256": "fa9df3492d4057af3087481a53010df2aeef9b24fe7671cf88ca1035522b546a",
+    "logits_exact": true,
+    "spikes_exact": true,
+    "feature_mismatch": 0,
+    "all_finite": true,
+    "persistent_state_unchanged": true
+  }
+}

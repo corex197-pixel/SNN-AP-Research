@@ -1,0 +1,10 @@
+{
+  "round": "ROUND-049",
+  "cpu_cap_seconds": 300,
+  "recorded_audit_cpu_seconds": 1.919173,
+  "recorded_audit_wall_seconds": 1.9193488010205328,
+  "accounting_limitation": "hash audit process only; other inspection, shell, git and short-lived processes are not fully measured; exact remaining CPU unknown",
+  "additional_gpu_seconds": 0,
+  "additional_model_forward": 0,
+  "validation_access": 0
+}

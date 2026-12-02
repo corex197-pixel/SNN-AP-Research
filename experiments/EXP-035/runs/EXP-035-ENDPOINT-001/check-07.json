@@ -1,0 +1,26 @@
+{
+  "name": "frozen_feature_B2",
+  "status": "PASSED",
+  "actual": {
+    "group": "B2",
+    "samples": 512,
+    "batch_sizes": [
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64
+    ],
+    "ids_sha256": "a20db5f227cb08ce106b055c48b6508e94fde95ed5b238c40ab7fe600fec2c28",
+    "recovery_sha256": "954d2c2bf2e45a4fd1b427c6f967177194bd2489d6591c3ef12c9d025fbd4485",
+    "inference_sha256": "f2786fe5c54dda5f8deeb32fdd2e93c93ab2e96621421ef3d107e80c9b62782a",
+    "logits_exact": true,
+    "spikes_exact": true,
+    "feature_mismatch": 0,
+    "all_finite": true,
+    "persistent_state_unchanged": true
+  }
+}

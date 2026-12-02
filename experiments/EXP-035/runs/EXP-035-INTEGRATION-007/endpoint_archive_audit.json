@@ -1,0 +1,230 @@
+{
+  "status": "AUDIT_PASSED_PENDING_INDEPENDENT_REVIEW",
+  "contract_coverage": [
+    {
+      "file": "check-01.json",
+      "name": "train_only_isolation",
+      "status": "PASSED"
+    },
+    {
+      "file": "check-02.json",
+      "name": "training_identity",
+      "status": "PASSED"
+    },
+    {
+      "file": "check-03.json",
+      "name": "load_all_fixed_models",
+      "status": "PASSED"
+    },
+    {
+      "file": "check-04.json",
+      "name": "reload_exact_A2",
+      "status": "PASSED"
+    },
+    {
+      "file": "check-05.json",
+      "name": "frozen_feature_A2",
+      "status": "PASSED"
+    },
+    {
+      "file": "check-06.json",
+      "name": "reload_exact_B2",
+      "status": "PASSED"
+    },
+    {
+      "file": "check-07.json",
+      "name": "frozen_feature_B2",
+      "status": "PASSED"
+    },
+    {
+      "file": "check-08.json",
+      "name": "reload_exact_B3",
+      "status": "PASSED"
+    },
+    {
+      "file": "check-09.json",
+      "name": "finite_logits_spikes",
+      "status": "PASSED"
+    },
+    {
+      "file": "check-10.json",
+      "name": "state_and_file_protection",
+      "status": "PASSED"
+    }
+  ],
+  "candidate_lock_sha256": "08e00f98bb717654c4eb0bf5bbd7d38e8618fe25d5f6fedfa599fb6cde507253",
+  "gpu_uuid": "GPU-e682cddd-e16f-7159-1b78-45e674c55ea6",
+  "budget": {
+    "exit_code": 0,
+    "timeout": null,
+    "gpu_wall_seconds": 33.921216558199376,
+    "measured_cpu_seconds": 46.559881,
+    "limitations": "CPU polling can miss short or reaped descendants"
+  },
+  "train_sha256": "adc25cc0aa6e14ade6e1900573f96fa8e28da0cf8d9475f3f17234b0290be69d",
+  "objects": {
+    "A0": {
+      "path": "/home/hym/keyan1/experiments/EXP-018/runs/EXP-018-CONTINUE-001/U0/epoch-300.pth",
+      "sha256": "be8d16ba6580ee069fae964686c6989fd737fcbdb369da238c12e68deb6a013f",
+      "params": 36720484,
+      "recovery": null
+    },
+    "A1": {
+      "path": "/home/hym/keyan1/experiments/EXP-035/models/A1.pth",
+      "sha256": "5105f95524fa50e5a58b1d0b6ffbf64306ecda688ab4fed5a2a063e4642d8f92",
+      "params": 19839844,
+      "recovery": null
+    },
+    "A2": {
+      "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/A2/epoch-005-inference.pth",
+      "sha256": "fa9df3492d4057af3087481a53010df2aeef9b24fe7671cf88ca1035522b546a",
+      "params": 19839844,
+      "recovery": {
+        "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/A2/epoch-005-recovery.pth",
+        "sha256": "617094220bd0a86c454b0602524039f796140a73de650df733065480d85e23ab"
+      }
+    },
+    "B0": {
+      "path": "/home/hym/keyan1/experiments/EXP-018/runs/EXP-018-CONTINUE-001/U2/epoch-300.pth",
+      "sha256": "19b1312cbaae49ad95a7d001270c4357d7ea23b2584d19698b0084b3da4b094f",
+      "params": 36720484,
+      "recovery": null
+    },
+    "B1": {
+      "path": "/home/hym/keyan1/experiments/EXP-026/models/50-R1.pth",
+      "sha256": "21ad97345e5e738417dd4d0d43439e4cf437c8d171fc4a7acdeec5f827200c3c",
+      "params": 19839844,
+      "recovery": null
+    },
+    "B2": {
+      "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/B2/epoch-005-inference.pth",
+      "sha256": "f2786fe5c54dda5f8deeb32fdd2e93c93ab2e96621421ef3d107e80c9b62782a",
+      "params": 19839844,
+      "recovery": {
+        "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/B2/epoch-005-recovery.pth",
+        "sha256": "954d2c2bf2e45a4fd1b427c6f967177194bd2489d6591c3ef12c9d025fbd4485"
+      }
+    },
+    "B3": {
+      "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/B3/epoch-005-inference.pth",
+      "sha256": "4972a6870da8f6ea3b59d2e1ec3cf94d1a8ca50a13eedecbd83eecd62b94428d",
+      "params": 19839844,
+      "recovery": {
+        "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/B3/epoch-005-recovery.pth",
+        "sha256": "b917b715278010bbee2049e51e117c7e511df0cfec863b1b42503adac8ebd096"
+      }
+    }
+  },
+  "group_results": {
+    "A2": {
+      "group": "A2",
+      "samples": 512,
+      "batch_sizes": [
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "ids_sha256": "a20db5f227cb08ce106b055c48b6508e94fde95ed5b238c40ab7fe600fec2c28",
+      "recovery_sha256": "617094220bd0a86c454b0602524039f796140a73de650df733065480d85e23ab",
+      "inference_sha256": "fa9df3492d4057af3087481a53010df2aeef9b24fe7671cf88ca1035522b546a",
+      "logits_exact": true,
+      "spikes_exact": true,
+      "feature_mismatch": 0,
+      "all_finite": true,
+      "persistent_state_unchanged": true
+    },
+    "B2": {
+      "group": "B2",
+      "samples": 512,
+      "batch_sizes": [
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "ids_sha256": "a20db5f227cb08ce106b055c48b6508e94fde95ed5b238c40ab7fe600fec2c28",
+      "recovery_sha256": "954d2c2bf2e45a4fd1b427c6f967177194bd2489d6591c3ef12c9d025fbd4485",
+      "inference_sha256": "f2786fe5c54dda5f8deeb32fdd2e93c93ab2e96621421ef3d107e80c9b62782a",
+      "logits_exact": true,
+      "spikes_exact": true,
+      "feature_mismatch": 0,
+      "all_finite": true,
+      "persistent_state_unchanged": true
+    },
+    "B3": {
+      "group": "B3",
+      "samples": 512,
+      "batch_sizes": [
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "ids_sha256": "a20db5f227cb08ce106b055c48b6508e94fde95ed5b238c40ab7fe600fec2c28",
+      "recovery_sha256": "b917b715278010bbee2049e51e117c7e511df0cfec863b1b42503adac8ebd096",
+      "inference_sha256": "4972a6870da8f6ea3b59d2e1ec3cf94d1a8ca50a13eedecbd83eecd62b94428d",
+      "logits_exact": true,
+      "spikes_exact": true,
+      "feature_mismatch": 0,
+      "all_finite": true,
+      "persistent_state_unchanged": true
+    }
+  },
+  "runtime": {
+    "parameter_precision": "FP32",
+    "autocast": false,
+    "cudnn_tf32": false,
+    "matmul_tf32": false,
+    "cudnn_benchmark": false,
+    "cpu_threads": 2
+  },
+  "isolation": {
+    "stage": "endpoint",
+    "landlock_abi": 4,
+    "before": {
+      "threads": 1,
+      "protected_fds": []
+    },
+    "after": {
+      "threads": 1,
+      "protected_fds": []
+    },
+    "main_denials": 8,
+    "worker_count": 4,
+    "worker_denials_each": [
+      8,
+      8,
+      8,
+      8
+    ],
+    "errno": 13
+  },
+  "source_manifest_sha256": "97908a6575ed1f30b91f81adcb1d513c96a124e70fcff0259ab6678a72f6b85d",
+  "contract_sha256": "7215195be3ea0267abef5890d6a1570bd24d4b4b6e3ccb29ad211fb5f38fa4c3",
+  "models_sha256": "b97d0050415160a42ad22e8240c73f0d43f7d03c409bb413258554f339c49871",
+  "cpu_seconds_self": 1.919173,
+  "wall_seconds": 1.9193488010205328,
+  "limits": [
+    "No independent saved logits or spikes tensors; equality is recorded boolean evidence.",
+    "Spikes captured at activation_fc1 only; B3 feature_mismatch is initialized default, not a comparison to B1.",
+    "Batch sizes are emitted as [64]*count by source rather than independently logged each batch; 512 IDs and 8 batches were checked.",
+    "Runtime records do not include independent neuron backend details; parameter precision string is a recorded setting and actual per-object dtype check applies to A2/B2/B3 recovery/inference and A1/B1 bases.",
+    "Landlock record covers read and directory enumeration, not write isolation.",
+    "CPU polling may miss short or already-reaped descendants.",
+    "Supervisor process exit confirmation still requires independent external audit; candidate lock remains unchanged.",
+    "No independent log of validation.npz hash; no validation data read in this audit."
+  ]
+}

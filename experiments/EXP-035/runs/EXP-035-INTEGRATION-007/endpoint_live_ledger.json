@@ -1,0 +1,10 @@
+{
+  "state": "FINISHED",
+  "stage": "endpoint",
+  "run_id": "EXP-035-ENDPOINT-001",
+  "exit_code": 0,
+  "timeout": null,
+  "gpu_wall_seconds": 33.921216558199376,
+  "measured_cpu_seconds": 46.559881,
+  "limitations": "CPU polling can miss short or reaped descendants"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "reload_exact_B3",
+  "status": "PASSED",
+  "actual": {
+    "group": "B3",
+    "samples": 512,
+    "batch_sizes": [
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64
+    ],
+    "ids_sha256": "a20db5f227cb08ce106b055c48b6508e94fde95ed5b238c40ab7fe600fec2c28",
+    "recovery_sha256": "b917b715278010bbee2049e51e117c7e511df0cfec863b1b42503adac8ebd096",
+    "inference_sha256": "4972a6870da8f6ea3b59d2e1ec3cf94d1a8ca50a13eedecbd83eecd62b94428d",
+    "logits_exact": true,
+    "spikes_exact": true,
+    "feature_mismatch": 0,
+    "all_finite": true,
+    "persistent_state_unchanged": true
+  }
+}

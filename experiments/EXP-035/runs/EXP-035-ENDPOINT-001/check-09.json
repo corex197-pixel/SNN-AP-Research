@@ -1,0 +1,13 @@
+{
+  "name": "finite_logits_spikes",
+  "status": "PASSED",
+  "actual": {
+    "all_groups": [
+      "A2",
+      "B2",
+      "B3"
+    ],
+    "samples_each": 512,
+    "finite": true
+  }
+}

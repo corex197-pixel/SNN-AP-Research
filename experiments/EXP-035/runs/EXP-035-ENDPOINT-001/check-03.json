@@ -1,0 +1,60 @@
+{
+  "name": "load_all_fixed_models",
+  "status": "PASSED",
+  "actual": {
+    "A0": {
+      "group": "A0",
+      "path": "/home/hym/keyan1/experiments/EXP-018/runs/EXP-018-CONTINUE-001/U0/epoch-300.pth",
+      "sha256": "be8d16ba6580ee069fae964686c6989fd737fcbdb369da238c12e68deb6a013f",
+      "parameters": 36720484,
+      "epoch": 300
+    },
+    "A1": {
+      "group": "A1",
+      "path": "/home/hym/keyan1/experiments/EXP-035/models/A1.pth",
+      "sha256": "5105f95524fa50e5a58b1d0b6ffbf64306ecda688ab4fed5a2a063e4642d8f92",
+      "parameters": 19839844,
+      "epoch": null
+    },
+    "A2": {
+      "group": "A2",
+      "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/A2/epoch-005-inference.pth",
+      "sha256": "fa9df3492d4057af3087481a53010df2aeef9b24fe7671cf88ca1035522b546a",
+      "epoch": 5
+    },
+    "B0": {
+      "group": "B0",
+      "path": "/home/hym/keyan1/experiments/EXP-018/runs/EXP-018-CONTINUE-001/U2/epoch-300.pth",
+      "sha256": "19b1312cbaae49ad95a7d001270c4357d7ea23b2584d19698b0084b3da4b094f",
+      "parameters": 36720484,
+      "epoch": 300
+    },
+    "B1": {
+      "group": "B1",
+      "path": "/home/hym/keyan1/experiments/EXP-026/models/50-R1.pth",
+      "sha256": "21ad97345e5e738417dd4d0d43439e4cf437c8d171fc4a7acdeec5f827200c3c",
+      "parameters": 19839844,
+      "epoch": null
+    },
+    "B2": {
+      "group": "B2",
+      "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/B2/epoch-005-inference.pth",
+      "sha256": "f2786fe5c54dda5f8deeb32fdd2e93c93ab2e96621421ef3d107e80c9b62782a",
+      "epoch": 5
+    },
+    "B3": {
+      "group": "B3",
+      "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/B3/epoch-005-inference.pth",
+      "sha256": "4972a6870da8f6ea3b59d2e1ec3cf94d1a8ca50a13eedecbd83eecd62b94428d",
+      "epoch": 5
+    },
+    "_runtime": {
+      "parameter_precision": "FP32",
+      "autocast": false,
+      "cudnn_tf32": false,
+      "matmul_tf32": false,
+      "cudnn_benchmark": false,
+      "cpu_threads": 2
+    }
+  }
+}

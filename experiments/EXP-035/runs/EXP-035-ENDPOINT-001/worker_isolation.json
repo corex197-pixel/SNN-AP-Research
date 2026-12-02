@@ -1,0 +1,354 @@
+{
+  "stage": "endpoint",
+  "policy": {
+    "abi": 4,
+    "architecture": "x86_64",
+    "allowed": [
+      {
+        "path": "/home/hym/keyan1/experiments/EXP-035/data/train.npz",
+        "access": "read_file"
+      },
+      {
+        "path": "/home/hym/keyan1/experiments/EXP-004/splits/indices.json",
+        "access": "read_file"
+      },
+      {
+        "path": "/home/hym/keyan1/experiments/EXP-035/A1_selection_manifest.json",
+        "access": "read_file"
+      },
+      {
+        "path": "/home/hym/keyan1/experiments/EXP-026/selected_neurons.json",
+        "access": "read_file"
+      },
+      {
+        "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-INTEGRATION-007/fixed_models.json",
+        "access": "read_file"
+      },
+      {
+        "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-INTEGRATION-007/endpoint_evaluation_contract.json",
+        "access": "read_file"
+      },
+      {
+        "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/training_manifest.json",
+        "access": "read_file"
+      },
+      {
+        "path": "/home/hym/keyan1/experiments/EXP-018/runs/EXP-018-CONTINUE-001/U0/epoch-300.pth",
+        "access": "read_file"
+      },
+      {
+        "path": "/home/hym/keyan1/experiments/EXP-035/models/A1.pth",
+        "access": "read_file"
+      },
+      {
+        "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/A2/epoch-005-inference.pth",
+        "access": "read_file"
+      },
+      {
+        "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/A2/epoch-005-recovery.pth",
+        "access": "read_file"
+      },
+      {
+        "path": "/home/hym/keyan1/experiments/EXP-018/runs/EXP-018-CONTINUE-001/U2/epoch-300.pth",
+        "access": "read_file"
+      },
+      {
+        "path": "/home/hym/keyan1/experiments/EXP-026/models/50-R1.pth",
+        "access": "read_file"
+      },
+      {
+        "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/B2/epoch-005-inference.pth",
+        "access": "read_file"
+      },
+      {
+        "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/B2/epoch-005-recovery.pth",
+        "access": "read_file"
+      },
+      {
+        "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/B3/epoch-005-inference.pth",
+        "access": "read_file"
+      },
+      {
+        "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/B3/epoch-005-recovery.pth",
+        "access": "read_file"
+      },
+      {
+        "path": "/opt/conda",
+        "access": "read_file_and_dir"
+      },
+      {
+        "path": "/usr",
+        "access": "read_file_and_dir"
+      },
+      {
+        "path": "/usr/lib",
+        "access": "read_file_and_dir"
+      },
+      {
+        "path": "/usr/lib64",
+        "access": "read_file_and_dir"
+      },
+      {
+        "path": "/dev",
+        "access": "read_file_and_dir"
+      },
+      {
+        "path": "/proc",
+        "access": "read_file_and_dir"
+      },
+      {
+        "path": "/etc",
+        "access": "read_file_and_dir"
+      },
+      {
+        "path": "/sys",
+        "access": "read_file_and_dir"
+      },
+      {
+        "path": "/home/heiyuming/.local/lib/python3.11/site-packages",
+        "access": "read_file_and_dir"
+      },
+      {
+        "path": "/home/hym/keyan1/.local/round014-venv/lib/python3.11/site-packages",
+        "access": "read_file_and_dir"
+      },
+      {
+        "path": "/tmp/exp035-exp-035-endpoint-001",
+        "access": "read_file_and_dir"
+      },
+      {
+        "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-ENDPOINT-001",
+        "access": "read_file_and_dir"
+      },
+      {
+        "path": "/home/hym/keyan1/vendor/UniSparse",
+        "access": "read_file_and_dir"
+      },
+      {
+        "path": "/home/hym/keyan1/experiments/ROUND-014",
+        "access": "read_file_and_dir"
+      },
+      {
+        "path": "/home/hym/keyan1/experiments/ROUND-022",
+        "access": "read_file_and_dir"
+      },
+      {
+        "path": "/home/hym/keyan1/experiments/ROUND-035",
+        "access": "read_file_and_dir"
+      },
+      {
+        "path": "/home/hym/keyan1/experiments/ROUND-036",
+        "access": "read_file_and_dir"
+      },
+      {
+        "path": "/home/hym/keyan1/experiments/ROUND-037",
+        "access": "read_file_and_dir"
+      },
+      {
+        "path": "/home/hym/keyan1/experiments/ROUND-040",
+        "access": "read_file_and_dir"
+      },
+      {
+        "path": "/home/hym/keyan1/experiments/ROUND-043",
+        "access": "read_file_and_dir"
+      },
+      {
+        "path": "/home/hym/keyan1/experiments/ROUND-047",
+        "access": "read_file_and_dir"
+      }
+    ],
+    "scope": "read and directory enumeration only; not write isolation"
+  },
+  "main_denials": [
+    {
+      "path": "/home/hym/keyan1/experiments/EXP-035/data/validation.npz",
+      "errno": 13
+    },
+    {
+      "path": "/home/hym/keyan1/experiments/EXP-035/data/diagnostic.npz",
+      "errno": 13
+    },
+    {
+      "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_1",
+      "errno": 13
+    },
+    {
+      "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_2",
+      "errno": 13
+    },
+    {
+      "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_3",
+      "errno": 13
+    },
+    {
+      "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_4",
+      "errno": 13
+    },
+    {
+      "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_5",
+      "errno": 13
+    },
+    {
+      "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/test_batch",
+      "errno": 13
+    }
+  ],
+  "workers": {
+    "0": {
+      "pid": 1244864,
+      "denials": [
+        {
+          "path": "/home/hym/keyan1/experiments/EXP-035/data/validation.npz",
+          "errno": 13
+        },
+        {
+          "path": "/home/hym/keyan1/experiments/EXP-035/data/diagnostic.npz",
+          "errno": 13
+        },
+        {
+          "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_1",
+          "errno": 13
+        },
+        {
+          "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_2",
+          "errno": 13
+        },
+        {
+          "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_3",
+          "errno": 13
+        },
+        {
+          "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_4",
+          "errno": 13
+        },
+        {
+          "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_5",
+          "errno": 13
+        },
+        {
+          "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/test_batch",
+          "errno": 13
+        }
+      ]
+    },
+    "1": {
+      "pid": 1244915,
+      "denials": [
+        {
+          "path": "/home/hym/keyan1/experiments/EXP-035/data/validation.npz",
+          "errno": 13
+        },
+        {
+          "path": "/home/hym/keyan1/experiments/EXP-035/data/diagnostic.npz",
+          "errno": 13
+        },
+        {
+          "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_1",
+          "errno": 13
+        },
+        {
+          "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_2",
+          "errno": 13
+        },
+        {
+          "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_3",
+          "errno": 13
+        },
+        {
+          "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_4",
+          "errno": 13
+        },
+        {
+          "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_5",
+          "errno": 13
+        },
+        {
+          "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/test_batch",
+          "errno": 13
+        }
+      ]
+    },
+    "2": {
+      "pid": 1244972,
+      "denials": [
+        {
+          "path": "/home/hym/keyan1/experiments/EXP-035/data/validation.npz",
+          "errno": 13
+        },
+        {
+          "path": "/home/hym/keyan1/experiments/EXP-035/data/diagnostic.npz",
+          "errno": 13
+        },
+        {
+          "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_1",
+          "errno": 13
+        },
+        {
+          "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_2",
+          "errno": 13
+        },
+        {
+          "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_3",
+          "errno": 13
+        },
+        {
+          "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_4",
+          "errno": 13
+        },
+        {
+          "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_5",
+          "errno": 13
+        },
+        {
+          "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/test_batch",
+          "errno": 13
+        }
+      ]
+    },
+    "3": {
+      "pid": 1245031,
+      "denials": [
+        {
+          "path": "/home/hym/keyan1/experiments/EXP-035/data/validation.npz",
+          "errno": 13
+        },
+        {
+          "path": "/home/hym/keyan1/experiments/EXP-035/data/diagnostic.npz",
+          "errno": 13
+        },
+        {
+          "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_1",
+          "errno": 13
+        },
+        {
+          "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_2",
+          "errno": 13
+        },
+        {
+          "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_3",
+          "errno": 13
+        },
+        {
+          "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_4",
+          "errno": 13
+        },
+        {
+          "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/data_batch_5",
+          "errno": 13
+        },
+        {
+          "path": "/home/hym/dataset/cifar10/cifar-10-batches-py/test_batch",
+          "errno": 13
+        }
+      ]
+    }
+  },
+  "before": {
+    "threads": 1,
+    "protected_fds": []
+  },
+  "after": {
+    "threads": 1,
+    "protected_fds": []
+  }
+}

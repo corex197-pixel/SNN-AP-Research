@@ -187,3 +187,8 @@ DEC-047 — ARCHIVE + PREPARE EVALUATION：接受用户对训练归档及限额 
 ## ROUND-048
 
 DEC-048 — CONTINUE + EXECUTE ENDPOINT：负责人认可限定范围独立源码审核，批准一次负责人交互启动的固定 GPU 终点准入，单 RTX 4090、GPU 600 秒、CPU 1200 秒及共享与空间条件；本次仅归档审核并准备入口，正式评价不在授权范围。
+
+
+## ROUND-049
+
+DEC-049 — ARCHIVE + PREPARE FINAL EVALUATION：负责人批准真实终点只读归档及 CPU 300 秒；10 项实际证据与锁、资源账本已核验，等待理论研究员独立审核及正式评价新授权。

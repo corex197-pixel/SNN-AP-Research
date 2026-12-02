@@ -84,3 +84,8 @@ ROUND-047 续执行：修正独立计时显存及逐组结果保护，v8 CPU 合
 ## ROUND-048
 
 ROUND-048：源码独立审核已获负责人认可并归档于 EXP-035-INTEGRATION-007/entry_review.json。固定终点已批准由负责人亲自交互启动，尚未运行；正式评价未授权。入口、合同、证据及资源限制见 ROUND-048-TASK.md。
+
+
+## ROUND-049
+
+ROUND-049 真实终点记录和只读审核见 EXP-035-INTEGRATION-007/ENDPOINT_ARCHIVE_REPORT.md；10 项通过但候选锁不是正式评价授权，endpoint_review.json 尚不存在。无 GPU 重跑或正式验证。
