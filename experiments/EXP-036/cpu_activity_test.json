@@ -1,0 +1,14 @@
+{
+  "actual_hook_with_synthetic_model": true,
+  "weighted_activity": true,
+  "bad_id_rejected": true,
+  "synthetic_batch_sizes": [
+    2,
+    1
+  ],
+  "denominator": 12,
+  "real_model_forward": 0,
+  "gpu_calls": 0,
+  "cpu_seconds": 0.005384999999999973,
+  "wall_seconds": 0.00242011621594429
+}

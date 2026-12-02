@@ -1,0 +1,8 @@
+{
+  "prior_recorded_cpu_seconds": 6.136462999999999,
+  "additional_recorded_cpu_seconds": 0.005384999999999973,
+  "cumulative_recorded_cpu_seconds": 6.1418479999999995,
+  "limitations": "only named Python process counters after imports; shell, Git, imports and subprocesses unmetered; exact total unknown",
+  "gpu_seconds": 0,
+  "real_model_forward": 0
+}
