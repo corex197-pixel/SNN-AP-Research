@@ -1,0 +1,70 @@
+{
+  "batch": 1,
+  "ids": [
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91
+  ],
+  "size": 20,
+  "layers": {
+    "conv1.conv": {
+      "actual": 380847168.0,
+      "reference": 380847177,
+      "error": 9.0,
+      "tolerance": 380.857177
+    },
+    "conv2": {
+      "actual": 328252736.0,
+      "reference": 328252715,
+      "error": 21.0,
+      "tolerance": 328.26271499999996
+    },
+    "conv3.conv": {
+      "actual": 127638464.0,
+      "reference": 127638460,
+      "error": 4.0,
+      "tolerance": 127.64846
+    },
+    "conv4.conv": {
+      "actual": 336968704.0,
+      "reference": 336968687,
+      "error": 17.0,
+      "tolerance": 336.978687
+    },
+    "conv5": {
+      "actual": 264181296.0,
+      "reference": 264181291,
+      "error": 5.0,
+      "tolerance": 264.191291
+    },
+    "fc1": {
+      "actual": 145099056.0,
+      "reference": 145099055,
+      "error": 1.0,
+      "tolerance": 145.10905499999998
+    },
+    "fc2": {
+      "actual": 1593258.0,
+      "reference": 1593258,
+      "error": 0.0,
+      "tolerance": 1.6032579999999998
+    }
+  }
+}

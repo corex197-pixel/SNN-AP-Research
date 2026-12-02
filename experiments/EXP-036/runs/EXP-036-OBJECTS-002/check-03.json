@@ -1,0 +1,36 @@
+{
+  "name": "physical_slices_buffers_effective_weights_masks_and_indices",
+  "status": "PASSED",
+  "actual": {
+    "C1": {
+      "passed": true,
+      "mismatches": [],
+      "tensors_checked": 68,
+      "parameter_count": 18754372,
+      "keep_count": 240,
+      "fc1_input_count": 15360,
+      "refs": {
+        "conv4_next": true,
+        "activation5_prev": true,
+        "activation5_next": true,
+        "activation5_flatten": true
+      }
+    },
+    "C2": {
+      "passed": true,
+      "mismatches": [],
+      "tensors_checked": 68,
+      "parameter_count": 18754372,
+      "keep_count": 240,
+      "fc1_input_count": 15360,
+      "refs": {
+        "conv4_next": true,
+        "activation5_prev": true,
+        "activation5_next": true,
+        "activation5_flatten": true
+      }
+    },
+    "effective_weights_and_masks_exact": true,
+    "fc1_indices_per_retained_channel": 64
+  }
+}

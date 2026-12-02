@@ -1,0 +1,434 @@
+{
+  "name": "upstream_same_batch_exact_batch_01",
+  "status": "PASSED",
+  "actual": {
+    "C1": {
+      "group": "C1",
+      "batch_index": 1,
+      "ids": [
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        133,
+        134,
+        135,
+        136,
+        137
+      ],
+      "input_sha256": "f3012b0efd45a0302933162a2bb12ea5f812f6e9e1aea5623797f54f50dd5331",
+      "upstream_equal": true,
+      "upstream_observation": {
+        "parent_calls": 1,
+        "candidate_calls": 2,
+        "comparison": "torch.equal",
+        "parent_shapes": [
+          [
+            4,
+            64,
+            256,
+            16,
+            16
+          ]
+        ],
+        "candidate_shapes": [
+          [
+            4,
+            64,
+            256,
+            16,
+            16
+          ],
+          [
+            4,
+            64,
+            256,
+            16,
+            16
+          ]
+        ],
+        "finite": true,
+        "max_abs": 0.0
+      },
+      "operators": {
+        "conv5": [
+          {
+            "equal": true,
+            "max_abs": 0.0,
+            "input_sha256": "05daf0df00ef577f467eeb01a275171cd241349c5a6519eec4d47a61824a4ebc",
+            "input_shape": [
+              4,
+              64,
+              256,
+              16,
+              16
+            ],
+            "dtype": "torch.float32",
+            "stride": [
+              1,
+              1
+            ],
+            "padding": [
+              1,
+              1
+            ],
+            "dilation": [
+              1,
+              1
+            ],
+            "groups": 1
+          },
+          {
+            "equal": true,
+            "max_abs": 0.0,
+            "input_sha256": "05daf0df00ef577f467eeb01a275171cd241349c5a6519eec4d47a61824a4ebc",
+            "input_shape": [
+              4,
+              64,
+              256,
+              16,
+              16
+            ],
+            "dtype": "torch.float32",
+            "stride": [
+              1,
+              1
+            ],
+            "padding": [
+              1,
+              1
+            ],
+            "dilation": [
+              1,
+              1
+            ],
+            "groups": 1
+          }
+        ],
+        "fc1": [
+          {
+            "equal": true,
+            "max_abs": 0.0,
+            "input_sha256": "d40c92dcbf131692ad2461c8721c9e5404333bb004c937dd3a32622f195002fe",
+            "input_shape": [
+              4,
+              64,
+              15360,
+              1,
+              1
+            ],
+            "dtype": "torch.float32",
+            "stride": [
+              1,
+              1
+            ],
+            "padding": [
+              0,
+              0
+            ],
+            "dilation": [
+              1,
+              1
+            ],
+            "groups": 1
+          },
+          {
+            "equal": true,
+            "max_abs": 0.0,
+            "input_sha256": "d40c92dcbf131692ad2461c8721c9e5404333bb004c937dd3a32622f195002fe",
+            "input_shape": [
+              4,
+              64,
+              15360,
+              1,
+              1
+            ],
+            "dtype": "torch.float32",
+            "stride": [
+              1,
+              1
+            ],
+            "padding": [
+              0,
+              0
+            ],
+            "dilation": [
+              1,
+              1
+            ],
+            "groups": 1
+          }
+        ]
+      }
+    },
+    "C2": {
+      "group": "C2",
+      "batch_index": 1,
+      "ids": [
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        133,
+        134,
+        135,
+        136,
+        137
+      ],
+      "input_sha256": "f3012b0efd45a0302933162a2bb12ea5f812f6e9e1aea5623797f54f50dd5331",
+      "upstream_equal": true,
+      "upstream_observation": {
+        "parent_calls": 1,
+        "candidate_calls": 2,
+        "comparison": "torch.equal",
+        "parent_shapes": [
+          [
+            4,
+            64,
+            256,
+            16,
+            16
+          ]
+        ],
+        "candidate_shapes": [
+          [
+            4,
+            64,
+            256,
+            16,
+            16
+          ],
+          [
+            4,
+            64,
+            256,
+            16,
+            16
+          ]
+        ],
+        "finite": true,
+        "max_abs": 0.0
+      },
+      "operators": {
+        "conv5": [
+          {
+            "equal": true,
+            "max_abs": 0.0,
+            "input_sha256": "05daf0df00ef577f467eeb01a275171cd241349c5a6519eec4d47a61824a4ebc",
+            "input_shape": [
+              4,
+              64,
+              256,
+              16,
+              16
+            ],
+            "dtype": "torch.float32",
+            "stride": [
+              1,
+              1
+            ],
+            "padding": [
+              1,
+              1
+            ],
+            "dilation": [
+              1,
+              1
+            ],
+            "groups": 1
+          },
+          {
+            "equal": true,
+            "max_abs": 0.0,
+            "input_sha256": "05daf0df00ef577f467eeb01a275171cd241349c5a6519eec4d47a61824a4ebc",
+            "input_shape": [
+              4,
+              64,
+              256,
+              16,
+              16
+            ],
+            "dtype": "torch.float32",
+            "stride": [
+              1,
+              1
+            ],
+            "padding": [
+              1,
+              1
+            ],
+            "dilation": [
+              1,
+              1
+            ],
+            "groups": 1
+          }
+        ],
+        "fc1": [
+          {
+            "equal": true,
+            "max_abs": 0.0,
+            "input_sha256": "ba3a6eb7448b0d4d359b075b8e1d4371664fb1fb8db54baf8a295cb2188aeb63",
+            "input_shape": [
+              4,
+              64,
+              15360,
+              1,
+              1
+            ],
+            "dtype": "torch.float32",
+            "stride": [
+              1,
+              1
+            ],
+            "padding": [
+              0,
+              0
+            ],
+            "dilation": [
+              1,
+              1
+            ],
+            "groups": 1
+          },
+          {
+            "equal": true,
+            "max_abs": 0.0,
+            "input_sha256": "ba3a6eb7448b0d4d359b075b8e1d4371664fb1fb8db54baf8a295cb2188aeb63",
+            "input_shape": [
+              4,
+              64,
+              15360,
+              1,
+              1
+            ],
+            "dtype": "torch.float32",
+            "stride": [
+              1,
+              1
+            ],
+            "padding": [
+              0,
+              0
+            ],
+            "dilation": [
+              1,
+              1
+            ],
+            "groups": 1
+          }
+        ]
+      }
+    }
+  }
+}

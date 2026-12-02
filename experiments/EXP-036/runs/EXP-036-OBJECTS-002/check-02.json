@@ -1,0 +1,22 @@
+{
+  "name": "fixed_identities_history_protection",
+  "status": "PASSED",
+  "actual": {
+    "before": {
+      "B0": "19b1312cbaae49ad95a7d001270c4357d7ea23b2584d19698b0084b3da4b094f",
+      "B1": "21ad97345e5e738417dd4d0d43439e4cf437c8d171fc4a7acdeec5f827200c3c",
+      "B2": "f2786fe5c54dda5f8deeb32fdd2e93c93ab2e96621421ef3d107e80c9b62782a",
+      "C1": "3d99b1e2006c3abcf8339218bc6233930f7f004e4e82850749b363a2e3a9462b",
+      "C2": "102773611cc5608f3f80aaec8bc718d2e313191d5df9daf034126e2156c23ed1"
+    },
+    "after": {
+      "B0": "19b1312cbaae49ad95a7d001270c4357d7ea23b2584d19698b0084b3da4b094f",
+      "B1": "21ad97345e5e738417dd4d0d43439e4cf437c8d171fc4a7acdeec5f827200c3c",
+      "B2": "f2786fe5c54dda5f8deeb32fdd2e93c93ab2e96621421ef3d107e80c9b62782a",
+      "C1": "3d99b1e2006c3abcf8339218bc6233930f7f004e4e82850749b363a2e3a9462b",
+      "C2": "102773611cc5608f3f80aaec8bc718d2e313191d5df9daf034126e2156c23ed1"
+    },
+    "C2_activity_file": "9275ff2ec45301a3199eaf339919ba32097f9176a61a95735cce1966e3f41a6e",
+    "candidate_manifest_file": "fb15a5d139f2cee7cc44ae507a3bf52afc3fc44207eb237a821cf6e3011b8eba"
+  }
+}

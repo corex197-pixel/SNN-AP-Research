@@ -1,0 +1,136 @@
+{
+  "name": "structure_neuron_configuration_and_references",
+  "status": "PASSED",
+  "actual": {
+    "C1": {
+      "static_conv.activation": {
+        "tau": 2.0,
+        "decay_input": true,
+        "v_threshold": 1.0,
+        "v_reset": 0.0,
+        "step_mode": "m",
+        "backend": "cupy"
+      },
+      "conv1.activation": {
+        "tau": 2.0,
+        "decay_input": true,
+        "v_threshold": 1.0,
+        "v_reset": 0.0,
+        "step_mode": "m",
+        "backend": "cupy"
+      },
+      "activation2": {
+        "tau": 2.0,
+        "decay_input": true,
+        "v_threshold": 1.0,
+        "v_reset": 0.0,
+        "step_mode": "m",
+        "backend": "cupy"
+      },
+      "conv3.activation": {
+        "tau": 2.0,
+        "decay_input": true,
+        "v_threshold": 1.0,
+        "v_reset": 0.0,
+        "step_mode": "m",
+        "backend": "cupy"
+      },
+      "conv4.activation": {
+        "tau": 2.0,
+        "decay_input": true,
+        "v_threshold": 1.0,
+        "v_reset": 0.0,
+        "step_mode": "m",
+        "backend": "cupy"
+      },
+      "activation5": {
+        "tau": 2.0,
+        "decay_input": true,
+        "v_threshold": 1.0,
+        "v_reset": 0.0,
+        "step_mode": "m",
+        "backend": "cupy"
+      },
+      "activation_fc1": {
+        "tau": 2.0,
+        "decay_input": true,
+        "v_threshold": 1.0,
+        "v_reset": 0.0,
+        "step_mode": "m",
+        "backend": "cupy"
+      }
+    },
+    "C2": {
+      "static_conv.activation": {
+        "tau": 2.0,
+        "decay_input": true,
+        "v_threshold": 1.0,
+        "v_reset": 0.0,
+        "step_mode": "m",
+        "backend": "cupy"
+      },
+      "conv1.activation": {
+        "tau": 2.0,
+        "decay_input": true,
+        "v_threshold": 1.0,
+        "v_reset": 0.0,
+        "step_mode": "m",
+        "backend": "cupy"
+      },
+      "activation2": {
+        "tau": 2.0,
+        "decay_input": true,
+        "v_threshold": 1.0,
+        "v_reset": 0.0,
+        "step_mode": "m",
+        "backend": "cupy"
+      },
+      "conv3.activation": {
+        "tau": 2.0,
+        "decay_input": true,
+        "v_threshold": 1.0,
+        "v_reset": 0.0,
+        "step_mode": "m",
+        "backend": "cupy"
+      },
+      "conv4.activation": {
+        "tau": 2.0,
+        "decay_input": true,
+        "v_threshold": 1.0,
+        "v_reset": 0.0,
+        "step_mode": "m",
+        "backend": "cupy"
+      },
+      "activation5": {
+        "tau": 2.0,
+        "decay_input": true,
+        "v_threshold": 1.0,
+        "v_reset": 0.0,
+        "step_mode": "m",
+        "backend": "cupy"
+      },
+      "activation_fc1": {
+        "tau": 2.0,
+        "decay_input": true,
+        "v_threshold": 1.0,
+        "v_reset": 0.0,
+        "step_mode": "m",
+        "backend": "cupy"
+      }
+    },
+    "references": {
+      "C1": {
+        "conv4_next": true,
+        "activation5_prev": true,
+        "activation5_next": true,
+        "activation5_flatten": true
+      },
+      "C2": {
+        "conv4_next": true,
+        "activation5_prev": true,
+        "activation5_next": true,
+        "activation5_flatten": true
+      }
+    }
+  }
+}

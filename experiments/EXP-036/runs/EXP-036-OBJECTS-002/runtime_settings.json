@@ -1,0 +1,9 @@
+{
+  "autocast": false,
+  "cudnn_tf32": false,
+  "matmul_tf32": false,
+  "cudnn_benchmark": false,
+  "manual_sparse_update_attempts": 0,
+  "manual_sparse_updates_forbidden": true,
+  "synthetic": false
+}

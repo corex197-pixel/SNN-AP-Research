@@ -1,0 +1,10 @@
+{
+  "name": "fp32_finite_binary_state_and_zero_manual_updates",
+  "status": "PASSED",
+  "actual": {
+    "models_fp32_eval": true,
+    "binary_and_finite_spikes_checked": true,
+    "parent_and_candidates_state_unchanged": true,
+    "manual_sparse_updates": "FORBIDDEN_BY_WORKER"
+  }
+}
