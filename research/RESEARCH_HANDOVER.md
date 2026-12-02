@@ -104,3 +104,8 @@ ROUND-051 正式评价七组完成并归档；独立统计与原九项 Bootstrap
 ## ROUND-052
 
 ROUND-052：EXP-035 已科学结项（限定单种子探索），三个假设判定见 HYPOTHESES.md；B0 原对照、B2 后续组合强基线。历史失败不变。静态结构、物理参数账本和两个未授权候选见 ROUND-052-FEASIBILITY.md，等待理论研究员方法筛选及实验设计。
+
+
+## ROUND-053
+
+ROUND-053 EXP-036 阶段 A PARTIAL：C1 真实 CPU 检查点 18754372 参数、C2 活动/切片合成测试通过；screen_entry.py 为拒绝运行占位。生产受限 worker、准入、独立审核锁、筛选与预算监督仍未集成；见 EXP-036/REPORT.md。

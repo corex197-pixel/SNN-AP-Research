@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "mismatches": [],
+  "tensors_checked": 68,
+  "parameter_count": 18754372,
+  "keep_count": 240,
+  "fc1_input_count": 15360,
+  "refs": {
+    "conv4_next": true,
+    "activation5_prev": true,
+    "activation5_next": true,
+    "activation5_flatten": true
+  },
+  "parent_state_unchanged": true,
+  "cpu_seconds": 1.8396539999999997,
+  "wall_seconds": 1.6229565949179232,
+  "gpu_calls": 0,
+  "real_forward": 0
+}

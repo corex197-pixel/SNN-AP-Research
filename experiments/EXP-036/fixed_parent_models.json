@@ -1,0 +1,28 @@
+{
+  "parent_manifest_path": "experiments/EXP-035/runs/EXP-035-INTEGRATION-007/fixed_models.json",
+  "parent_manifest_sha256": "b97d0050415160a42ad22e8240c73f0d43f7d03c409bb413258554f339c49871",
+  "models": {
+    "B0": {
+      "path": "/home/hym/keyan1/experiments/EXP-018/runs/EXP-018-CONTINUE-001/U2/epoch-300.pth",
+      "sha256": "19b1312cbaae49ad95a7d001270c4357d7ea23b2584d19698b0084b3da4b094f",
+      "params": 36720484
+    },
+    "B1": {
+      "path": "/home/hym/keyan1/experiments/EXP-026/models/50-R1.pth",
+      "sha256": "21ad97345e5e738417dd4d0d43439e4cf437c8d171fc4a7acdeec5f827200c3c",
+      "params": 19839844
+    },
+    "B2": {
+      "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/B2/epoch-005-inference.pth",
+      "sha256": "f2786fe5c54dda5f8deeb32fdd2e93c93ab2e96621421ef3d107e80c9b62782a",
+      "recovery": {
+        "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/B2/epoch-005-recovery.pth",
+        "sha256": "954d2c2bf2e45a4fd1b427c6f967177194bd2489d6591c3ef12c9d025fbd4485"
+      },
+      "parent": "B1",
+      "params": 19839844
+    }
+  },
+  "C1_parent": "B1",
+  "C2_parent": "B1"
+}

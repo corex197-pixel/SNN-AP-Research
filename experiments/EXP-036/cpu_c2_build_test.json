@@ -1,0 +1,39 @@
+{
+  "synthetic_activity_only": true,
+  "deleted": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "slice_audit": {
+    "passed": true,
+    "mismatches": [],
+    "tensors_checked": 68,
+    "parameter_count": 18754372,
+    "keep_count": 240,
+    "fc1_input_count": 15360,
+    "refs": {
+      "conv4_next": true,
+      "activation5_prev": true,
+      "activation5_next": true,
+      "activation5_flatten": true
+    }
+  },
+  "not_a_real_C2_candidate": true,
+  "real_model_forward": 0,
+  "cpu_seconds": 1.6329609999999997,
+  "wall_seconds": 1.2903199349530041
+}

@@ -1,0 +1,19 @@
+{
+  "synthetic_only_for_activity": true,
+  "checks": {
+    "weighted_unequal_batches": true,
+    "stable_tie_by_original_id": true,
+    "reject_nonfinite": true,
+    "reject_nonbinary": true,
+    "flatten_mapping_exact": true,
+    "reject_duplicate_deletion": true,
+    "actual_C1_disk_roundtrip": true,
+    "fixed_ids_disjoint_sorted": true
+  },
+  "all_passed": true,
+  "gpu_calls": 0,
+  "real_model_forward": 0,
+  "image_data_read": false,
+  "cpu_seconds": 0.3259749999999999,
+  "wall_seconds": 0.19674762804061174
+}

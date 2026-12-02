@@ -1,0 +1,9 @@
+{
+  "D_cal_count": 512,
+  "D_cal_sha256": "a20db5f227cb08ce106b055c48b6508e94fde95ed5b238c40ab7fe600fec2c28",
+  "D_screen_count": 4096,
+  "D_screen_sha256": "2336400fe0118c89fe03c803a8ea661ecb346cdca82cca48545c766d32c6aad3",
+  "data_plan_sha256": "0322e098f95583c515ac6b76d70c275602ac965ecb905b48d247c3288760acea",
+  "serialization": "JSON compact separators on integer list, no whitespace",
+  "actual_train_npz_ID_verification": "PENDING stage B; only train split metadata read"
+}

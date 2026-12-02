@@ -1,0 +1,25 @@
+{
+  "models": {
+    "B0": {
+      "path": "/home/hym/keyan1/experiments/EXP-018/runs/EXP-018-CONTINUE-001/U2/epoch-300.pth",
+      "expected": "19b1312cbaae49ad95a7d001270c4357d7ea23b2584d19698b0084b3da4b094f",
+      "actual": "19b1312cbaae49ad95a7d001270c4357d7ea23b2584d19698b0084b3da4b094f",
+      "matches": true
+    },
+    "B1": {
+      "path": "/home/hym/keyan1/experiments/EXP-026/models/50-R1.pth",
+      "expected": "21ad97345e5e738417dd4d0d43439e4cf437c8d171fc4a7acdeec5f827200c3c",
+      "actual": "21ad97345e5e738417dd4d0d43439e4cf437c8d171fc4a7acdeec5f827200c3c",
+      "matches": true
+    },
+    "B2": {
+      "path": "/home/hym/keyan1/experiments/EXP-035/runs/EXP-035-TRAIN-001/B2/epoch-005-inference.pth",
+      "expected": "f2786fe5c54dda5f8deeb32fdd2e93c93ab2e96621421ef3d107e80c9b62782a",
+      "actual": "f2786fe5c54dda5f8deeb32fdd2e93c93ab2e96621421ef3d107e80c9b62782a",
+      "matches": true
+    }
+  },
+  "all_match": true,
+  "cpu_seconds": 0.5901469999999999,
+  "wall_seconds": 0.5901612457819283
+}

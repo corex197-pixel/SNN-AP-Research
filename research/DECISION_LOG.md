@@ -207,3 +207,8 @@ DEC-051 — ARCHIVE + CONTINUE STRONG BASELINE：负责人批准 CPU 归档与�
 ## ROUND-052
 
 DEC-052 — CONTINUE + REFINE：科研负责人认可 EXP-035 限定范围独立科学审核及 H-033 CONTRADICTED、H-034 SUPPORTED、H-035 方向性 SUPPORTED；保留 B0/B2，探索成熟结构剪枝与恢复组合。不能仅凭组合声明原创；本轮只有静态审查。
+
+
+## ROUND-053
+
+DEC-053 — IMPLEMENT + SCREEN（仅阶段 A）：负责人批准固定 B1、conv5 16/256 的有效 L1 与活动候选，CPU 600 秒、GPU 0。C1 与合成 C2 已进行 CPU 检查；生产入口尚未完成，阶段 A PARTIAL，阶段 B 未授权。

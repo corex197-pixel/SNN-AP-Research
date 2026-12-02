@@ -1,0 +1,17 @@
+{
+  "stage": "ROUND-053-A",
+  "cpu_budget_seconds": 600,
+  "recorded_cpu_seconds": 6.136462999999999,
+  "components": [
+    "C1 construction",
+    "8 synthetic/identity checks",
+    "synthetic C2 structure build",
+    "C1 loader check",
+    "parent file hashing"
+  ],
+  "limitations": "only named Python process counters after imports; other imports, shell, Git and subprocesses unmetered; exact total and remaining unknown",
+  "gpu_seconds": 0,
+  "real_model_forward": 0,
+  "image_data_read": false,
+  "real_C2_constructed": false
+}

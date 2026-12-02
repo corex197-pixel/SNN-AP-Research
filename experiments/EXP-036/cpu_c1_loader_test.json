@@ -1,0 +1,22 @@
+{
+  "load_passed": true,
+  "candidate_sha256": "3d99b1e2006c3abcf8339218bc6233930f7f004e4e82850749b363a2e3a9462b",
+  "slice_audit": {
+    "passed": true,
+    "mismatches": [],
+    "tensors_checked": 68,
+    "parameter_count": 18754372,
+    "keep_count": 240,
+    "fc1_input_count": 15360,
+    "refs": {
+      "conv4_next": true,
+      "activation5_prev": true,
+      "activation5_next": true,
+      "activation5_flatten": true
+    }
+  },
+  "real_model_forward": 0,
+  "gpu_calls": 0,
+  "cpu_seconds": 1.7477260000000003,
+  "wall_seconds": 1.3963739736936986
+}
