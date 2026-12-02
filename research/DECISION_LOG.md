@@ -221,3 +221,7 @@ DEC-054 — REPAIR + INTEGRATE：负责人批准 900 秒 CPU、GPU 0；真实两
 ## ROUND-055
 
 DEC-055 REPAIR — TARGETED PATCH：限定 CPU 修复导入冲突、模型清单身份及 SOP 后状态保护；保留 ROUND-054 证据，未执行真实 GPU。
+
+## ROUND-056
+
+DEC-056 REPAIR — MINIMAL BUGFIX：将固定模型身份与训练 ID 分开，实际生产数据分支以合成替身连续测试。

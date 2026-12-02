@@ -1,0 +1,262 @@
+{
+  "mode": "SYNTHETIC_CPU_ENTRY",
+  "tests": [
+    {
+      "name": "missing_human",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "reason": "human authorization missing",
+        "real_loader_calls": 0,
+        "real_gpu_calls": 0
+      }
+    },
+    {
+      "name": "remote_identity",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "reason": "remote branch mismatch",
+        "real_loader_calls": 0,
+        "real_gpu_calls": 0
+      }
+    },
+    {
+      "name": "fixed_tamper",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "tamper_cases": {
+          "config": true,
+          "contract": true,
+          "data_plan": true,
+          "model": true,
+          "source": true
+        },
+        "real_loader_calls": 0,
+        "real_gpu_calls": 0
+      }
+    },
+    {
+      "name": "object_missing",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "reason": "missing object evidence or independent review",
+        "real_loader_calls": 0,
+        "real_gpu_calls": 0
+      }
+    },
+    {
+      "name": "synthetic_refused",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "synthetic_and_failed_rejected": true,
+        "real_loader_calls": 0,
+        "real_gpu_calls": 0
+      }
+    },
+    {
+      "name": "screen_missing_review",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "reason": "missing object evidence or independent review",
+        "real_loader_calls": 0,
+        "real_gpu_calls": 0
+      }
+    },
+    {
+      "name": "direct_worker",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "real_loader_calls": 0,
+        "real_gpu_calls": 0,
+        "exit_code": 1
+      }
+    },
+    {
+      "name": "budget_conflict",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "reason": "cumulative budget conflict",
+        "real_loader_calls": 0,
+        "real_gpu_calls": 0
+      }
+    },
+    {
+      "name": "output_protection",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "existing_output_unchanged": true,
+        "real_loader_calls": 0,
+        "real_gpu_calls": 0
+      }
+    },
+    {
+      "name": "positive_objects",
+      "passed": true,
+      "actual": {
+        "workers": 4,
+        "denied_each": 8,
+        "synthetic_only": true,
+        "candidate_lock_exists": false,
+        "output": "/home/hym/keyan1/experiments/EXP-036/runs/EXP-036-OBJECTS-979"
+      }
+    },
+    {
+      "name": "positive_screen",
+      "passed": true,
+      "actual": {
+        "workers": 4,
+        "denied_each": 8,
+        "synthetic_only": true,
+        "candidate_lock_exists": false,
+        "output": "/home/hym/keyan1/experiments/EXP-036/runs/EXP-036-SCREEN-979"
+      }
+    },
+    {
+      "name": "screen_gate_integers",
+      "passed": true,
+      "actual": {
+        "minus20_pass_minus21_fail": true,
+        "no_admission_rejected": true,
+        "synthetic_only": true
+      }
+    },
+    {
+      "name": "supervisor_failure",
+      "passed": true,
+      "actual": {
+        "failed_worker_preserved": true,
+        "candidate_lock_exists": false,
+        "real_gpu_calls": 0
+      }
+    },
+    {
+      "name": "sample_id_mapping",
+      "passed": true,
+      "actual": {
+        "nonpositional_mapping": true,
+        "duplicates_rejected": true,
+        "synthetic_only": true
+      }
+    },
+    {
+      "name": "isolation",
+      "passed": true,
+      "actual": {
+        "both_actual_workers_passed": true
+      }
+    },
+    {
+      "name": "production_imports",
+      "passed": true,
+      "actual": {
+        "objects_and_screen_imported": true,
+        "metrics_path": "/home/hym/keyan1/experiments/ROUND-054/metrics.py",
+        "synthetic_only": true
+      }
+    },
+    {
+      "name": "adapter_equivalence",
+      "passed": true,
+      "actual": {
+        "samples": 3,
+        "nonpositional_ids": [
+          91,
+          7,
+          1003
+        ],
+        "bitwise_equal_to_historical_transform_false": true,
+        "synthetic_only": true
+      }
+    },
+    {
+      "name": "historical_manifest_tamper",
+      "passed": true,
+      "actual": {
+        "tamper_rejected": true,
+        "synthetic_only": true
+      }
+    },
+    {
+      "name": "post_sop_state",
+      "passed": true,
+      "actual": {
+        "unchanged_accepted": true,
+        "post_sop_mutation_rejected": true,
+        "synthetic_only": true
+      }
+    },
+    {
+      "name": "fixed_loader_identity",
+      "passed": true,
+      "actual": {
+        "B0_B1_B2_match": true,
+        "manifest_sha256": "b97d0050415160a42ad22e8240c73f0d43f7d03c409bb413258554f339c49871"
+      }
+    },
+    {
+      "name": "production_data_control_flow",
+      "passed": true,
+      "actual": {
+        "production_branch_without_synthetic_data_argument": true,
+        "actual_worker_run": true,
+        "adapter_executed": true,
+        "valid_backend_calls": 1,
+        "check_argument_types": [
+          "dict",
+          "dict"
+        ],
+        "wrong_ids_rejected": true,
+        "wrong_manifest_rejected": true,
+        "wrong_type_rejected": true,
+        "gpu_boundary_is_mock": true,
+        "data_are_synthetic": true,
+        "candidate_lock_created": false
+      }
+    }
+  ],
+  "passed": [
+    "missing_human",
+    "remote_identity",
+    "fixed_tamper",
+    "object_missing",
+    "synthetic_refused",
+    "screen_missing_review",
+    "direct_worker",
+    "budget_conflict",
+    "output_protection",
+    "positive_objects",
+    "positive_screen",
+    "screen_gate_integers",
+    "supervisor_failure",
+    "sample_id_mapping",
+    "isolation",
+    "production_imports",
+    "adapter_equivalence",
+    "historical_manifest_tamper",
+    "post_sop_state",
+    "fixed_loader_identity",
+    "production_data_control_flow"
+  ],
+  "identities": {
+    "source_sha256": "e35b5412e71841d3867d44c6f5ab51b09035a9fc477a0560640c7ad654fa40e1",
+    "contract_sha256": "1694f9ee22594feaf5fb6b5d41df313fb530cdee3d35ee8ddf915ffd6411a73d",
+    "config_sha256": "8f1d2d4c3326eec8fe22c0555e570d05026e0dee8f09de626bc6612d2e06d1fd",
+    "data_plan_sha256": "0322e098f95583c515ac6b76d70c275602ac965ecb905b48d247c3288760acea",
+    "C1_sha256": "3d99b1e2006c3abcf8339218bc6233930f7f004e4e82850749b363a2e3a9462b"
+  },
+  "gpu_calls": 0,
+  "real_model_forward": 0,
+  "real_images": 0,
+  "cpu_seconds_self": 9.096205000000001,
+  "cpu_seconds_children": 14.235143,
+  "wall_seconds": 20.36794045381248,
+  "limitations": "supervisor human, remote, GPU, and workload boundaries are synthetic fixtures; actual worker and Landlock run on synthetic data; no real model/image forward"
+}

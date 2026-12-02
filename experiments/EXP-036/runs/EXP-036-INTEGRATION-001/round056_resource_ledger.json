@@ -1,0 +1,14 @@
+{
+  "round": "ROUND-056",
+  "cpu_budget_seconds": 120,
+  "measured_cpu_seconds_by_test": {
+    "v6": 23.025148,
+    "v7": 23.331348000000002
+  },
+  "measured_test_cpu_seconds": 46.35649600000001,
+  "prior_round055_measured_test_cpu_seconds": 22.643717,
+  "limitations": "CPU measures test process and waited children only; reproduction, imports, hashing, shell, Git and short or reaped processes are incompletely counted; exact total/remaining unknown",
+  "gpu_seconds": 0,
+  "real_model_forward": 0,
+  "real_images_read": false
+}

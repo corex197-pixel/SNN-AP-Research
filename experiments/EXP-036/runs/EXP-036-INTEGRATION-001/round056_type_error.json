@@ -1,0 +1,9 @@
+{
+  "mode": "SYNTHETIC_REPRODUCTION",
+  "operation": "fixed={'models':{}}; fixed=[0,1,2]; fixed_identity.check(fixed)",
+  "error_type": "TypeError",
+  "actual_error": "list indices must be integers or slices, not str",
+  "real_model_forward": 0,
+  "real_images_read": false,
+  "gpu_calls": 0
+}

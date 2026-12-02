@@ -1,7 +1,7 @@
 """EXP-036 separate one-shot object/screen supervision; never auto-authorize."""
 import os,sys,json,time,hashlib,subprocess,re,resource,shutil,signal,threading,math
 from pathlib import Path
-R=Path(__file__).resolve().parents[2];BASE=R/'experiments/EXP-036';I=BASE/'runs/EXP-036-INTEGRATION-001';SOURCE=I/'source_manifest_v5.json';CPU=I/'cpu_entry_evidence_v5.json';CONTRACT=I/'object_contract.json';BRANCH='research/round-053-conv5-structured-screening';RUNS=BASE/'runs';ENTRY_REVIEW=I/'entry_review.json';OBJECT_REVIEW=I/'object_review.json';OBJECT=RUNS/'EXP-036-OBJECTS-001'
+R=Path(__file__).resolve().parents[2];BASE=R/'experiments/EXP-036';I=BASE/'runs/EXP-036-INTEGRATION-001';SOURCE=I/'source_manifest_v7.json';CPU=I/'cpu_entry_evidence_v7.json';CONTRACT=I/'object_contract.json';BRANCH='research/round-053-conv5-structured-screening';RUNS=BASE/'runs';ENTRY_REVIEW=I/'entry_review.json';OBJECT_REVIEW=I/'object_review.json';OBJECT=RUNS/'EXP-036-OBJECTS-001'
 def sha(p):
  h=hashlib.sha256()
  with Path(p).open('rb') as f:
@@ -30,7 +30,7 @@ def identity():
   if sha(v['path'])!=v['sha256']:raise PermissionError('parent mismatch '+name)
  return {'source_sha256':sha(SOURCE),'contract_sha256':sha(CONTRACT),'config_sha256':sha(BASE/'config.json'),'data_plan_sha256':sha(BASE/'data_id_plan.json'),'C1_sha256':c['C1_sha256'],'cpu_sha256':sha(CPU)}
 def verify_cpu(ids):
- x=read(CPU);required={'missing_human','remote_identity','fixed_tamper','object_missing','synthetic_refused','screen_missing_review','direct_worker','isolation','budget_conflict','output_protection','positive_objects','positive_screen','screen_gate_integers','sample_id_mapping','supervisor_failure','production_imports','adapter_equivalence','historical_manifest_tamper','post_sop_state','fixed_loader_identity'}
+ x=read(CPU);required={'missing_human','remote_identity','fixed_tamper','object_missing','synthetic_refused','screen_missing_review','direct_worker','isolation','budget_conflict','output_protection','positive_objects','positive_screen','screen_gate_integers','sample_id_mapping','supervisor_failure','production_imports','adapter_equivalence','historical_manifest_tamper','post_sop_state','fixed_loader_identity','production_data_control_flow'}
  if x.get('mode')!='SYNTHETIC_CPU_ENTRY' or set(x.get('passed',[]))!=required or len(x.get('tests',[]))!=len(required) or any(not v.get('passed') for v in x['tests']) or x.get('gpu_calls')!=0 or x.get('real_model_forward')!=0 or x.get('real_images')!=0 or x.get('identities')!={k:ids[k] for k in ['source_sha256','contract_sha256','config_sha256','data_plan_sha256','C1_sha256']}:raise PermissionError('CPU integration evidence incomplete')
 def object_evidence(ids):
  lock=OBJECT/'candidate_screening_lock.json';result=OBJECT/'worker_result.json';budget=OBJECT/'budget_finished.json';ledger=I/'objects_live_ledger.json';auth=OBJECT/'authorization.json';manifest=OBJECT/'candidate_models.json';activity=OBJECT/'C2_activity.json';isolation=OBJECT/'worker_isolation.json'

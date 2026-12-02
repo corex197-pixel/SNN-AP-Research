@@ -1,0 +1,1 @@
+{"backend": "run", "synthetic": true, "records": [{"name": "synthetic_check", "status": "PASSED", "actual": {"fixture": true}}], "result": {"status": "OBJECTS_COMPLETED"}}

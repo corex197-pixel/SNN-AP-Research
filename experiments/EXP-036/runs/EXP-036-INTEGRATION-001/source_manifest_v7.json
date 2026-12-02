@@ -1,0 +1,610 @@
+{
+  "scope": "EXP-036 production source v7 and inherited dependencies",
+  "sources": [
+    {
+      "path": "experiments/EXP-004/splits/indices.json",
+      "sha256": "69dccfe992236766aea575a0a66495802ca889ca329d61f51e8de3c1ab7f3165"
+    },
+    {
+      "path": "experiments/EXP-026/selected_neurons.json",
+      "sha256": "56e4d123717a6937ee9b0f9772821c99e266239bcd356a115675643cd21a0736"
+    },
+    {
+      "path": "experiments/EXP-035/A1_selection_manifest.json",
+      "sha256": "7b3729991f2aef1b4287fa361531078aec88f475ae3bdb0edcae8c10cbd3a951"
+    },
+    {
+      "path": "experiments/EXP-035/config.json",
+      "sha256": "6a5d2ff909cb09a789d2c1a384fc4fb4356f4f59502e634d482fd2faf00c3d00"
+    },
+    {
+      "path": "experiments/EXP-035/data_preparation_manifest.json",
+      "sha256": "b35bfa9fa5c8114ce2859a5f65cb8fb5928415432b1a5c6896d539f7eedd26f0"
+    },
+    {
+      "path": "experiments/EXP-035/runs/EXP-035-INTEGRATION-007/checkpoint_manifest.json",
+      "sha256": "681a0f8e8f1c1fdbf9782b94c97f08a65faf63d9bd6e3c46c769f1c6ce69ab33"
+    },
+    {
+      "path": "experiments/EXP-035/runs/EXP-035-INTEGRATION-007/epoch_metrics.csv",
+      "sha256": "4e386e44d64e706830a3c5bf4d8312f0c783bc4fc5c35034c7c501b8e33210df"
+    },
+    {
+      "path": "experiments/EXP-035/runs/EXP-035-INTEGRATION-007/recovery_completeness_audit.json",
+      "sha256": "fc416af4ab700c687e46081cfe8569e9f821e9c30dd5faaf2eba1ef335f77c3e"
+    },
+    {
+      "path": "experiments/EXP-035/runs/EXP-035-INTEGRATION-007/training_costs.json",
+      "sha256": "5a386f86f52e6c969ed69239b9850667b93668b8204ddf550c22fa89ae527b92"
+    },
+    {
+      "path": "experiments/EXP-036/C1_cpu_slice_audit.json",
+      "sha256": "eecfb8e82e3baeae81c07a15fafce6d229c1d4f91993c0e19c085e9bc45efa75"
+    },
+    {
+      "path": "experiments/EXP-036/C1_manifest.json",
+      "sha256": "06d74d0c4cc42aa9836e97431d02a8a42ab329803a13cc45eb6041eed1b0aadb"
+    },
+    {
+      "path": "experiments/EXP-036/candidate_contract.json",
+      "sha256": "ded16b73fc8d761203812813eba46677e5b6e733f56908a30ea2de5ff4446c69"
+    },
+    {
+      "path": "experiments/EXP-036/config.json",
+      "sha256": "8f1d2d4c3326eec8fe22c0555e570d05026e0dee8f09de626bc6612d2e06d1fd"
+    },
+    {
+      "path": "experiments/EXP-036/cpu_activity_test.json",
+      "sha256": "291823c69926ecd0810117d0e081382d4f69578afefcefbaa211ebdeecf42451"
+    },
+    {
+      "path": "experiments/EXP-036/cpu_c1_loader_test.json",
+      "sha256": "c97cb19f53df845d90686f7df0c48ba4632cea43230d0fc6ab7aca237e601be0"
+    },
+    {
+      "path": "experiments/EXP-036/cpu_c2_build_test.json",
+      "sha256": "165d5c86f3ec9fd573629b7b5c3620d00ef4b9b28cad8cd2c617d5e5c2d3e6ee"
+    },
+    {
+      "path": "experiments/EXP-036/cpu_tests.json",
+      "sha256": "caba8e3558aa3e5af5f410e6262601c9409863626b817965f511f3dc5b18fdf4"
+    },
+    {
+      "path": "experiments/EXP-036/data_id_manifest.json",
+      "sha256": "317203647dc337234704e9a10761307393badedb370f44caacd66d9883737a56"
+    },
+    {
+      "path": "experiments/EXP-036/data_id_plan.json",
+      "sha256": "0322e098f95583c515ac6b76d70c275602ac965ecb905b48d247c3288760acea"
+    },
+    {
+      "path": "experiments/EXP-036/fixed_parent_models.json",
+      "sha256": "31ab00ee7e8d5324ea76ff54b0c7625e3ceda0afcd2b65ecaf032bc59eaaea68"
+    },
+    {
+      "path": "experiments/EXP-036/parent_hash_audit.json",
+      "sha256": "d1f58d6f1816e8b5efa0ffaf22bcf233868b024fa20ddcf2ed8a5f9e18363578"
+    },
+    {
+      "path": "experiments/EXP-036/runs/EXP-036-INTEGRATION-001/object_contract.json",
+      "sha256": "1694f9ee22594feaf5fb6b5d41df313fb530cdee3d35ee8ddf915ffd6411a73d"
+    },
+    {
+      "path": "experiments/ROUND-014/controlled_data.py",
+      "sha256": "6cd794b252ad7219e2e9f880533aa8d41e832f03a6f8629bf3c8c2b9b8e52792"
+    },
+    {
+      "path": "experiments/ROUND-014/supplement.py",
+      "sha256": "0f1bf23ebfe03765042e17d1579dbf0542e1915e60bf22c34cea0556f2e78b35"
+    },
+    {
+      "path": "experiments/ROUND-014/unit_tests.py",
+      "sha256": "22efdbdad3ac53d6655daf5bdc2264eaee86310219285bd52df0ea1e6f028e32"
+    },
+    {
+      "path": "experiments/ROUND-022/core.py",
+      "sha256": "5cd1fce2cf5a125efa60eb0e48b56756fd3e9371bcdbcfc88d22befbeaca6622"
+    },
+    {
+      "path": "experiments/ROUND-022/finalize.py",
+      "sha256": "f5650a7ce6beaf92585a1f8504e778ec5bc1deb0c159d0f576f6d6037dad7f4a"
+    },
+    {
+      "path": "experiments/ROUND-022/run.py",
+      "sha256": "c5651c3451d35a8a9587911f21f80a4bd03d464ce1d26970eb81781c08e4fecf"
+    },
+    {
+      "path": "experiments/ROUND-022/supervise.py",
+      "sha256": "2f5dc0e41f8fe04b7578b2c874205eb4d5bb1c38f4d8d36b688f7b5ea7855476"
+    },
+    {
+      "path": "experiments/ROUND-035/build_a1.py",
+      "sha256": "bbfe65a4a5a009e6f3e8d0ceff65b138de2221d3906b4e3d6a947765226f04f2"
+    },
+    {
+      "path": "experiments/ROUND-035/cpu_tests.py",
+      "sha256": "2feaa47bd14e35c1153b1a2bec1b2b28291b185e93072f0a5a817037bf04337c"
+    },
+    {
+      "path": "experiments/ROUND-035/data_prepare.py",
+      "sha256": "e26cf05b89aa4f73568bd54fd29438bac3d26269c36011db45b3655bc0f2a289"
+    },
+    {
+      "path": "experiments/ROUND-035/entry.py",
+      "sha256": "02ce8087808196112a7d79ca856eed8173e64d5cf5553ea7784281b5151acd57"
+    },
+    {
+      "path": "experiments/ROUND-035/isolated_data.py",
+      "sha256": "5adc8c1afa50ef83d0eb0c0fe75d8d8932d44b48b2300ee1568d4bd1d3be9b9e"
+    },
+    {
+      "path": "experiments/ROUND-035/landlock_loader_probe.py",
+      "sha256": "acfbfd12fe84c1b3d5919d62074150ab6e4f1d603274be261a0c843ac250aac6"
+    },
+    {
+      "path": "experiments/ROUND-035/landlock_probe.py",
+      "sha256": "1f53342365c7a2bf1587b6af24e77c63373f1a5e5381e78024dddcfc7c54dbc4"
+    },
+    {
+      "path": "experiments/ROUND-036/confinement.py",
+      "sha256": "4f1c941232e69901a40f431466fcb55fd5eaa003dd4e82c73246f8c9f936d547"
+    },
+    {
+      "path": "experiments/ROUND-036/cpu_synthetic.py",
+      "sha256": "5ab188382ef5c9836799eb80733c3fa555477bff0c84075e29954f84b0e96050"
+    },
+    {
+      "path": "experiments/ROUND-036/eval_engine.py",
+      "sha256": "703ba55b119f2734c2bea3987975f2db031a26d2616d4c36b89d6f69e0d942ca"
+    },
+    {
+      "path": "experiments/ROUND-036/sampling.py",
+      "sha256": "8b037d23d18dac9cb802964d627b486bc410fb5c79d1fbe71d67c160cc2cb3e0"
+    },
+    {
+      "path": "experiments/ROUND-036/statistics.py",
+      "sha256": "1cb6001ac77ac66439556cf038f9fcbd2da69129b922bfa018e624e1f9c62f44"
+    },
+    {
+      "path": "experiments/ROUND-036/train_engine.py",
+      "sha256": "baf030d34805caebea10909ee6cb1a098f89166245b1f23220621b0ad4c61754"
+    },
+    {
+      "path": "experiments/ROUND-036/worker_probe.py",
+      "sha256": "1d996e55e4ec58d0c4b66735bf3bdafdb9c7dbc26c12086e5e29b122e259e0be"
+    },
+    {
+      "path": "experiments/ROUND-037/check_models.py",
+      "sha256": "9d4e824b5f7d186e98da3830e21e2252ee8997bfdb76735283421ce53f317c65"
+    },
+    {
+      "path": "experiments/ROUND-037/checkpoint.py",
+      "sha256": "f1e816b877fb389bf62d94a3dde3b341c5507caf6afbd79d38aaa0a22f54e5bb"
+    },
+    {
+      "path": "experiments/ROUND-037/checkpoint_test.py",
+      "sha256": "bb37fc121532fe5dfc19ae61fe656ec9a025d02bb1bc8abec16c0f44fbb54ea3"
+    },
+    {
+      "path": "experiments/ROUND-037/data_policy.py",
+      "sha256": "83a26bb45bba50ad33ceaf506a5e11a19fbdfc163971fe8d33639561bd2b1726"
+    },
+    {
+      "path": "experiments/ROUND-037/dispatcher_worker_test.py",
+      "sha256": "e01e2510d89509936c87c90ddafb8a548af3f94444449c451800d4f6ffee8144"
+    },
+    {
+      "path": "experiments/ROUND-037/entry.py",
+      "sha256": "f6338706fc6185a1a47cabaad1fdf78816e55b227bad1955aad0cc3e1f9dbe34"
+    },
+    {
+      "path": "experiments/ROUND-037/entry_synthetic_test.py",
+      "sha256": "13a52d8fbd0dae1af84b15fd53a419dcda364d33fa9b8ae276a2612c0069bd7d"
+    },
+    {
+      "path": "experiments/ROUND-037/evaluation.py",
+      "sha256": "9afd545172a03870a821a3a393b633db14a8e966c8fcbf0bea1d381f9451a90e"
+    },
+    {
+      "path": "experiments/ROUND-037/model_loader.py",
+      "sha256": "67e07385293869d371fe3cb2e10286da35c5441128b7fedf0a8ce6d00855cee7"
+    },
+    {
+      "path": "experiments/ROUND-037/resource_guard.py",
+      "sha256": "26d5f696235ab01945a458f0e3ce0bbeeaab39d1979acef3eabaf406c7e2ae44"
+    },
+    {
+      "path": "experiments/ROUND-037/resource_test.py",
+      "sha256": "8de96fdbab97af6bf8417d1c29ad8a9bfffe466b78a58e9dc73d15e7d2f8f343"
+    },
+    {
+      "path": "experiments/ROUND-037/sampler_cpu_test.py",
+      "sha256": "66686a74db57d252b35c14d1b53607ba619a28370239d3aa06410f96239c3692"
+    },
+    {
+      "path": "experiments/ROUND-037/sampling.py",
+      "sha256": "8b037d23d18dac9cb802964d627b486bc410fb5c79d1fbe71d67c160cc2cb3e0"
+    },
+    {
+      "path": "experiments/ROUND-037/statistics.py",
+      "sha256": "1cb6001ac77ac66439556cf038f9fcbd2da69129b922bfa018e624e1f9c62f44"
+    },
+    {
+      "path": "experiments/ROUND-037/train_stage.py",
+      "sha256": "fcbd8ed99db13a0255b3a0217073b3582a0b5f9c0ee846938284faa0a70b47c5"
+    },
+    {
+      "path": "experiments/ROUND-037/training.py",
+      "sha256": "03b9b181e28e5292fade40895de45324576dfef884413c848bc30626738f803f"
+    },
+    {
+      "path": "experiments/ROUND-037/worker_probe.py",
+      "sha256": "618126de902bf8c512b4194f1c0bf31630fc12966a145f556b8b1a80f41cdc87"
+    },
+    {
+      "path": "experiments/ROUND-038/cpu_integration_tests.py",
+      "sha256": "4ad82c315834e8432935011e1bd92f848c08a6217e35781a0ed4059d9b70e981"
+    },
+    {
+      "path": "experiments/ROUND-038/cpu_worker.py",
+      "sha256": "11b3462b63de8585551828afd441d911dd1ff5dd36bd56caf8f1a33392e5107c"
+    },
+    {
+      "path": "experiments/ROUND-038/finalizer.py",
+      "sha256": "d02919accda03f193bad08f3fbf9601454f95f4cefed3b08d7501aa97b6bc7b3"
+    },
+    {
+      "path": "experiments/ROUND-038/policy.py",
+      "sha256": "fa507a67b60b166718223f8cf9b1979c9e3da126665023994ac1cc59631a39bf"
+    },
+    {
+      "path": "experiments/ROUND-038/recovery_utils.py",
+      "sha256": "0be375de0db57d478fb67342dfbf2693935a27257b0e482d4bd8c7ab80621652"
+    },
+    {
+      "path": "experiments/ROUND-038/supervisor.py",
+      "sha256": "d7c91aa7813f71f21a18782bca9aa66fd7acbf035ec3035638baea8cd8162321"
+    },
+    {
+      "path": "experiments/ROUND-038/targeted_cpu_tests.py",
+      "sha256": "e636837771048d907966897ff8c0fc67f34ead035e0bd4ca5b493c3720d6f176"
+    },
+    {
+      "path": "experiments/ROUND-038/worker.py",
+      "sha256": "08d137a9e34ed1c2673e0a314843dd541b09265c0411e4b9b334c7d023b15d9a"
+    },
+    {
+      "path": "experiments/ROUND-038/workload.py",
+      "sha256": "8a5577a285304b28417a260b2ee594a9a9a6f87318b9c0ea8c6b714eb5f0cb75"
+    },
+    {
+      "path": "experiments/ROUND-040/cpu_integration_tests.py",
+      "sha256": "77bf1e0136b5ec64ada88dfab7c16cf0fde7fbe20296c8eca5130590e5caa4e2"
+    },
+    {
+      "path": "experiments/ROUND-040/cpu_tests.py",
+      "sha256": "cc0629b3270f54ff0ce80e3b15d7b519a545d32077686cf3864fbe91a8e5dd99"
+    },
+    {
+      "path": "experiments/ROUND-040/cpu_worker.py",
+      "sha256": "f826ff051d5bd373664ddfcebae50d2d48544526d3b433cbc2db338766d3ebae"
+    },
+    {
+      "path": "experiments/ROUND-040/diagnostic.py",
+      "sha256": "7c20c25331c347a9a483c9eee9a9ddb51ea3ecd2f7389211b4728c154c805cd0"
+    },
+    {
+      "path": "experiments/ROUND-040/metrics.py",
+      "sha256": "0333a2443ff62a8c8797fdc3a2bcd28a5a280d137a8d91b4b9cbfc2dc2a4565a"
+    },
+    {
+      "path": "experiments/ROUND-040/supervisor.py",
+      "sha256": "52561fa96d0e54eac875b01cd61493868bd10923aa0f4f72dbf3804f28aa1f35"
+    },
+    {
+      "path": "experiments/ROUND-040/worker.py",
+      "sha256": "8dec15578b072001fe90fc5e8c88130aa74339cdbff75dc310cd6c65363fec78"
+    },
+    {
+      "path": "experiments/ROUND-043/aggregate.py",
+      "sha256": "486342bf042aaf1e5f9a954673ff549e8b991b857decd0df574d1df5193c6ccf"
+    },
+    {
+      "path": "experiments/ROUND-043/continuation_tests.py",
+      "sha256": "2a37f117cb7d374bf88f32bfa6b2c346ea705fe435c68500e5fd2507ab92debf"
+    },
+    {
+      "path": "experiments/ROUND-043/cpu_integration_tests.py",
+      "sha256": "df539115c8d1bca48c158257fbd622c222455356fafd81446eb6f2eefd3b0c31"
+    },
+    {
+      "path": "experiments/ROUND-043/cpu_reference.py",
+      "sha256": "403e060e860145e1f396544660cd46aca82371d01fd2b80acebe8388d6a1f3ad"
+    },
+    {
+      "path": "experiments/ROUND-043/cpu_tests.py",
+      "sha256": "7aadb56c572ff5429dc5fa1330f49093fde1f33aba83f2dcceafff9076f078c9"
+    },
+    {
+      "path": "experiments/ROUND-043/cpu_tests_extra.py",
+      "sha256": "b7bb05e349d25f4a6f0c16107f2931c95afcf314afbfe20dfb9c12968814ef00"
+    },
+    {
+      "path": "experiments/ROUND-043/cpu_tests_finite.py",
+      "sha256": "e7f18ed468a0636b418b5113a2d5c6e7619933cc65be3f805710ab66fbb56141"
+    },
+    {
+      "path": "experiments/ROUND-043/cpu_worker.py",
+      "sha256": "11b3462b63de8585551828afd441d911dd1ff5dd36bd56caf8f1a33392e5107c"
+    },
+    {
+      "path": "experiments/ROUND-043/evaluation.py",
+      "sha256": "06a8093ce22c8d35b58dc38eeed11517503a2a7650ca5ac73d55fc42f6e01afd"
+    },
+    {
+      "path": "experiments/ROUND-043/evidence.py",
+      "sha256": "7ffe096a494bff963698d0d678dbd6c9817db033d4d877fb78e0635bc47d97aa"
+    },
+    {
+      "path": "experiments/ROUND-043/finalizer.py",
+      "sha256": "ec5c48edb98b1105686239aadb7a6d0f54e5d4a6400af134b0e625724f0d07f7"
+    },
+    {
+      "path": "experiments/ROUND-043/finite_guard.py",
+      "sha256": "ec7b814a6b920a359c28fb66c7ad3ad441d40e2bbeee3b2abffb3c574cfe6c15"
+    },
+    {
+      "path": "experiments/ROUND-043/prospective.py",
+      "sha256": "f309da49db49670a9ca15f4eaaae0b5804efea95ac142dd5cf03835688727b65"
+    },
+    {
+      "path": "experiments/ROUND-043/sop_reference.py",
+      "sha256": "7313597aeac28ad3d96eda8aeb68dd0d09408792f854864d90b189008ee3adb6"
+    },
+    {
+      "path": "experiments/ROUND-043/supervisor.py",
+      "sha256": "fa3068738e7edb7d31551e6f8e522aafe1727f6b7c6019b001d45c517c723e6a"
+    },
+    {
+      "path": "experiments/ROUND-043/worker.py",
+      "sha256": "6ffd7baf17fc975743f02d69d8fabf13253fb9a773f18f03d9b9ae5cdbaff155"
+    },
+    {
+      "path": "experiments/ROUND-043/workload.py",
+      "sha256": "7e6349efd3d862fd7f4ae5b6a628f3c2def8bb925f902e7bb71cb777eed0b462"
+    },
+    {
+      "path": "experiments/ROUND-045/admission.py",
+      "sha256": "d345f62ede2906e9ec8343cd42a54f25cfe171c0b3578a8b32912068d41a482e"
+    },
+    {
+      "path": "experiments/ROUND-045/cpu_deny_worker.py",
+      "sha256": "b804e894c24bf4cd410c16fe43f84b387ef12bfc90a81a7e4af1b69f738e4d9d"
+    },
+    {
+      "path": "experiments/ROUND-045/cpu_entry_tests.py",
+      "sha256": "642b76b57c8ff5ea11f6b950a0826f224c377e4d9b5a2f03d73ff1b31f0f1fbf"
+    },
+    {
+      "path": "experiments/ROUND-045/cpu_worker.py",
+      "sha256": "74542a7e68b233fc86b0b8fb7167fd72a8e8b0cd2083fa367983e992d99c786e"
+    },
+    {
+      "path": "experiments/ROUND-045/policy.py",
+      "sha256": "fa507a67b60b166718223f8cf9b1979c9e3da126665023994ac1cc59631a39bf"
+    },
+    {
+      "path": "experiments/ROUND-045/runtime.py",
+      "sha256": "372fe6335755d74d549f631b1dba6b26f991b8d749b8da0c225b0aa8f06e5dfd"
+    },
+    {
+      "path": "experiments/ROUND-045/supervisor.py",
+      "sha256": "0717ce781f1ecdb6422aafda2f28b9b1ab32b18e2397f1d489886a71231cf5d5"
+    },
+    {
+      "path": "experiments/ROUND-045/train_stage.py",
+      "sha256": "dc0c76d8d0d5caee09ad0c3f72e63e6053b275103dca28cf19ff9ef235445a7c"
+    },
+    {
+      "path": "experiments/ROUND-045/training.py",
+      "sha256": "fe8e30a50a328813776422773133ae7cf3fa80f2546a0a3cde7a28b2b2233212"
+    },
+    {
+      "path": "experiments/ROUND-045/worker.py",
+      "sha256": "75226ba295a679ce58426cb0800d5148250ece13ab881ca783b87dbedaef807c"
+    },
+    {
+      "path": "experiments/ROUND-047/cpu_entry_tests.py",
+      "sha256": "7527b071813e1cf3368bbeb190ac4479bef5572d61390251964ad2c21be89624"
+    },
+    {
+      "path": "experiments/ROUND-047/cpu_followup_tests.py",
+      "sha256": "72831db38ad0f224f2fc3769b87a337ddd0c6c7818706fc67201c52bdde021e0"
+    },
+    {
+      "path": "experiments/ROUND-047/cpu_worker.py",
+      "sha256": "12a517ea600be9c1e0716298745ff67cb042e0f56672e59bd00d0fcd6e46aece"
+    },
+    {
+      "path": "experiments/ROUND-047/endpoint.py",
+      "sha256": "e40ecc79a066d3eb6d23954f157eedc4a10a357b0554dcbe12ccb4f3f9a087b4"
+    },
+    {
+      "path": "experiments/ROUND-047/evaluate.py",
+      "sha256": "cb5ebb035345986cd4999cebfc4159e658bc13d28b6cffc2bbf2136f2fa5ad6f"
+    },
+    {
+      "path": "experiments/ROUND-047/evaluation_core.py",
+      "sha256": "c380d4eb4ec7268cd43ee69a744d4621ac9c9a4f54037e1f6d4a201d3c54bd4f"
+    },
+    {
+      "path": "experiments/ROUND-047/model_access.py",
+      "sha256": "ad1e8354fdcc2c443d177074f7da8524c527b830ed379bf2d2684405c9ea6bee"
+    },
+    {
+      "path": "experiments/ROUND-047/policy.py",
+      "sha256": "33be7cc422e04d6ad5d979af50eba731528073f36e9a82f2f5e6e47a4236ebce"
+    },
+    {
+      "path": "experiments/ROUND-047/supervisor.py",
+      "sha256": "8f5bd559192401db848cc37cadc92a4d5232de4288eb009e475aad1a38bd8989"
+    },
+    {
+      "path": "experiments/ROUND-047/worker.py",
+      "sha256": "66f9e5483a4c3dfb78b76d636ac99a55b8c11c96597c686a71da96a987568747"
+    },
+    {
+      "path": "experiments/ROUND-053/activity.py",
+      "sha256": "043b86aca49b61e4f2d8e46527f866f3d21e0f8c4dea1f8a35f198b7cf6a7580"
+    },
+    {
+      "path": "experiments/ROUND-053/build_c1.py",
+      "sha256": "90f25ec847d247bedb3dadb8bed35cdb910e4174bcbc6a9b129af01f35af3d3b"
+    },
+    {
+      "path": "experiments/ROUND-053/candidate_loader.py",
+      "sha256": "cd7f0fa06fe5ba6818620d842d7038f697ccc8c2916a12e9cc2990a927b336dc"
+    },
+    {
+      "path": "experiments/ROUND-053/compact.py",
+      "sha256": "1c054ec8d31142d2702a1ba4c03144e16c9e13c96f93cc609ac4d540939844c5"
+    },
+    {
+      "path": "experiments/ROUND-053/cpu_activity_test.py",
+      "sha256": "6de77564e0795769819055fb2dccfac3d81ed085d9e106003fff6c7d6db50d10"
+    },
+    {
+      "path": "experiments/ROUND-053/cpu_c1_loader_test.py",
+      "sha256": "c3159e35f9d3b0f95e4a3dd250c7e039d08110b1a522e2bec8181bb866125903"
+    },
+    {
+      "path": "experiments/ROUND-053/cpu_c2_build_test.py",
+      "sha256": "356a1eb72ed15e38178c32e6e5b8920c63e873e568dc0a953e8e54a0015be79b"
+    },
+    {
+      "path": "experiments/ROUND-053/cpu_tests.py",
+      "sha256": "f6dba4ee7e6c487889343bb8204ac51c6a7241157a65c34678f03a882a67a764"
+    },
+    {
+      "path": "experiments/ROUND-053/screen_entry.py",
+      "sha256": "66c747a50419683e21f9aec021434b9e2fcdf39c5ee5c31ebdc1293a2fcf722e"
+    },
+    {
+      "path": "experiments/ROUND-054/cpu_entry_tests.py",
+      "sha256": "99b9ccad2687b128b8effe6f1d8a28a4d8243b40a8585acf725a7417811b37bd"
+    },
+    {
+      "path": "experiments/ROUND-054/cpu_entry_tests_v2.py",
+      "sha256": "59824602c0424fc01f4e2d1e03d34f4b7ec9455e84c82604d04e25f01be82f7a"
+    },
+    {
+      "path": "experiments/ROUND-054/cpu_entry_tests_v3.py",
+      "sha256": "438c977535bdc1feafa91ff2749e4cd9f3f550225f602770ed81764a075bcc6c"
+    },
+    {
+      "path": "experiments/ROUND-054/cpu_entry_tests_v4.py",
+      "sha256": "d0620191fda1bb4cec9b4786d8d7308251798670c71f1565bb1e21f4f96ce720"
+    },
+    {
+      "path": "experiments/ROUND-054/cpu_entry_tests_v5.py",
+      "sha256": "2fbae07ccc522f3b7aa357a5a34b082da00f2d1de52ba9d9295149d1b139fbb3"
+    },
+    {
+      "path": "experiments/ROUND-054/cpu_entry_tests_v6.py",
+      "sha256": "84b17401851dfebe15e10f29297b5a9b291ff4dc3c4b2e830fd4bc2cd94880ee"
+    },
+    {
+      "path": "experiments/ROUND-054/cpu_entry_tests_v7.py",
+      "sha256": "cc3c98fcd975f314b1516aaeb9a3a0f41dee9fb13ee538787c32e471ddee6cab"
+    },
+    {
+      "path": "experiments/ROUND-054/cpu_worker.py",
+      "sha256": "9fe394e20a8f289913286ad61d70ad9106817b4bb8f29cd22e0ed9385bb9e741"
+    },
+    {
+      "path": "experiments/ROUND-054/data_map.py",
+      "sha256": "4ca9b9c5362afa9ab6a18414ee9e5c73b3cea93bbd05d787bd34f7d59b3b3d69"
+    },
+    {
+      "path": "experiments/ROUND-054/deterministic_data.py",
+      "sha256": "ded2c3dfec71db6d04c2519b274002a1064bf8bfa3ed66d0aac8376f11cdbc28"
+    },
+    {
+      "path": "experiments/ROUND-054/fixed_identity.py",
+      "sha256": "4d432999f5b2538820d5eef1430cc7c67a65808946b0cfeb34524e74387b5613"
+    },
+    {
+      "path": "experiments/ROUND-054/metrics.py",
+      "sha256": "aa1ce3c32698640f13c397e8d66adbf99fcc2988654061a55c71ec58dfb5a734"
+    },
+    {
+      "path": "experiments/ROUND-054/object_workload.py",
+      "sha256": "b5a4aa1b56e7595bef7e2804b30440eb4c80d8a2963c61961eff201ed31ffc37"
+    },
+    {
+      "path": "experiments/ROUND-054/screen_workload.py",
+      "sha256": "c379ea276dc75c7d54c2b4e88d63037c07a288af32ad3251ef821e9611846cf3"
+    },
+    {
+      "path": "experiments/ROUND-054/supervisor.py",
+      "sha256": "04fb5633f06aaf547ec22c3fdf1496b55f82435e84dc2e0504dab9c246caa060"
+    },
+    {
+      "path": "experiments/ROUND-054/worker.py",
+      "sha256": "2595b647d519a4a842ccfe0c33953a6fd1c8addcb166fe4a658e8211d85efb4a"
+    },
+    {
+      "path": "research/ROUND-047-TASK.md",
+      "sha256": "2172e058642fe4ac65351cfb61dc9da037a42ab64116feb8635010ff724bb3ac"
+    },
+    {
+      "path": "vendor/UniSparse/main.py",
+      "sha256": "205b1e70e8ced5705349c2895b5ba00f8e7c052b3d8e4ffd528870a9d1249b8e"
+    },
+    {
+      "path": "vendor/UniSparse/models/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "vendor/UniSparse/models/cifarnet.py",
+      "sha256": "a118aa4cb8d317b9b5eda533531de1f078975bd67d401aae3f998b6bd70b4a6d"
+    },
+    {
+      "path": "vendor/UniSparse/models/resnet.py",
+      "sha256": "2d050435534dd7560d287853a6eb872581033f9328914a61fef02ddde73f033a"
+    },
+    {
+      "path": "vendor/UniSparse/models/spikformer.py",
+      "sha256": "6deae21e6f6cc8385e0580c3aa4c39fe928425f8d51f6e998efd7de77101f218"
+    },
+    {
+      "path": "vendor/UniSparse/models/submodules/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "vendor/UniSparse/models/submodules/blocks.py",
+      "sha256": "5d0f098977359ea4783b3a778c3c2e2519180a4c6c3b452be93c92f93d0c361b"
+    },
+    {
+      "path": "vendor/UniSparse/models/submodules/layers.py",
+      "sha256": "5e609d9388a794fdabff0778b4e26c6d9140fcbb1c3138333ca52752f90ab414"
+    },
+    {
+      "path": "vendor/UniSparse/models/vggsnn.py",
+      "sha256": "37cb20c592941884f58e5c8890cd6bd726a3762ec056c7cca59e2ded1c355da3"
+    },
+    {
+      "path": "vendor/UniSparse/utils/augment.py",
+      "sha256": "766aae497a35c8a22eb4c18257941621c3c978ce915aae29d222cd01c1648efa"
+    },
+    {
+      "path": "vendor/UniSparse/utils/scheduler.py",
+      "sha256": "38c4dc14a7f9605d6bb4d4517b81e7eaade4745a15f457ad96e2d72e0f3fafce"
+    },
+    {
+      "path": "vendor/UniSparse/utils/utils.py",
+      "sha256": "b53b4c4d41aeac5a5a393e28d6ba25ea3a1e68f84370bc6f6bf8ee2de4d6963f"
+    }
+  ],
+  "C1_sha256": "3d99b1e2006c3abcf8339218bc6233930f7f004e4e82850749b363a2e3a9462b"
+}

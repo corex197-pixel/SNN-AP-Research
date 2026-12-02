@@ -1,0 +1,18 @@
+{
+  "scope": "EXP-036 objects",
+  "authorization": "SYNTHETIC_TEST_ONLY",
+  "review_commit": "0000000000000000000000000000000000000000",
+  "identities": {
+    "source_sha256": "e35b5412e71841d3867d44c6f5ab51b09035a9fc477a0560640c7ad654fa40e1",
+    "contract_sha256": "1694f9ee22594feaf5fb6b5d41df313fb530cdee3d35ee8ddf915ffd6411a73d",
+    "config_sha256": "8f1d2d4c3326eec8fe22c0555e570d05026e0dee8f09de626bc6612d2e06d1fd",
+    "data_plan_sha256": "0322e098f95583c515ac6b76d70c275602ac965ecb905b48d247c3288760acea",
+    "C1_sha256": "3d99b1e2006c3abcf8339218bc6233930f7f004e4e82850749b363a2e3a9462b",
+    "cpu_sha256": "caba8e3558aa3e5af5f410e6262601c9409863626b817965f511f3dc5b18fdf4",
+    "entry_review_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  },
+  "gpu_uuid": "GPU-000000000000000000000000000000000000",
+  "gpu_cap": 30,
+  "cpu_cap": 90,
+  "control_token_sha256": "cef8904ce68cfe3d51ee5c32717573b356c59314ed9f1994c513b8cd9b809a31"
+}
