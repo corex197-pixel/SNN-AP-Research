@@ -1,0 +1,8 @@
+{
+  "backend": "fake_screen",
+  "synthetic": true,
+  "records": [],
+  "result": {
+    "status": "SYNTHETIC_ONLY"
+  }
+}

@@ -109,3 +109,8 @@ ROUND-052：EXP-035 已科学结项（限定单种子探索），三个假设判
 ## ROUND-053
 
 ROUND-053 EXP-036 阶段 A PARTIAL：C1 真实 CPU 检查点 18754372 参数、C2 活动/切片合成测试通过；screen_entry.py 为拒绝运行占位。生产受限 worker、准入、独立审核锁、筛选与预算监督仍未集成；见 EXP-036/REPORT.md。
+
+
+## ROUND-054
+
+ROUND-054 新入口和 CPU 测试见 EXP-036-INTEGRATION-001/REPORT.md 与 ENTRY_REVIEW_REQUIREMENTS.md。两阶段 GPU 对象及筛选均 PENDING；C1 原始文件不变、C2 真实候选尚不存在，H-036 UNTESTED。

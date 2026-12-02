@@ -277,3 +277,8 @@ EXP-035 评价 COMPLETED；理论研究员已独立审核、负责人认可其�
 ## ROUND-053
 
 DEC-053 阶段 A PARTIAL：真实 C1 CPU 构建与结构检查通过，C2 活动公式及合成构建通过；EXP-036 受控生产入口和实际对象准入尚未集成，不能执行 GPU 筛选。Q-018/H-036 UNTESTED；H-033 CONTRADICTED，H-034 SUPPORTED，H-035 方向性 SUPPORTED（均原限定范围）；PD-TKD STOPPED，v0.3.3。
+
+
+## ROUND-054
+
+ROUND-054 EXP-036 两阶段生产入口与 CPU 合成回归已实现（v4 15/15），等待理论研究员独立源码审核；真实 C2、对象 GPU 准入与性能筛选尚未执行，阶段 B 须分别授权。H-036 UNTESTED，原 H-033/034/035 判定不变，v0.3.3，PD-TKD STOPPED。

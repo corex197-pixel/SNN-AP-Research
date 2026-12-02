@@ -1,0 +1,161 @@
+{
+  "mode": "SYNTHETIC_CPU_ENTRY",
+  "tests": [
+    {
+      "name": "missing_human",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "reason": "human authorization missing",
+        "real_loader_calls": 0,
+        "real_gpu_calls": 0
+      }
+    },
+    {
+      "name": "remote_identity",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "reason": "local commit mismatch",
+        "real_loader_calls": 0,
+        "real_gpu_calls": 0
+      }
+    },
+    {
+      "name": "fixed_tamper",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "reason": "fixed file mismatch experiments/EXP-036/config.json",
+        "real_loader_calls": 0,
+        "real_gpu_calls": 0
+      }
+    },
+    {
+      "name": "object_missing",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "reason": "missing object evidence or independent review",
+        "real_loader_calls": 0,
+        "real_gpu_calls": 0
+      }
+    },
+    {
+      "name": "synthetic_refused",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "synthetic_and_failed_rejected": true,
+        "real_loader_calls": 0,
+        "real_gpu_calls": 0
+      }
+    },
+    {
+      "name": "screen_missing_review",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "reason": "missing object evidence or independent review",
+        "real_loader_calls": 0,
+        "real_gpu_calls": 0
+      }
+    },
+    {
+      "name": "direct_worker",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "real_loader_calls": 0,
+        "real_gpu_calls": 0,
+        "exit_code": 1
+      }
+    },
+    {
+      "name": "budget_conflict",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "reason": "cumulative budget conflict",
+        "real_loader_calls": 0,
+        "real_gpu_calls": 0
+      }
+    },
+    {
+      "name": "output_protection",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "real_loader_calls": 0,
+        "real_gpu_calls": 0
+      }
+    },
+    {
+      "name": "positive_objects",
+      "passed": true,
+      "actual": {
+        "workers": 4,
+        "denied_each": 8,
+        "synthetic_only": true,
+        "candidate_lock_exists": false,
+        "output": "/home/hym/keyan1/experiments/EXP-036/runs/EXP-036-OBJECTS-990"
+      }
+    },
+    {
+      "name": "positive_screen",
+      "passed": true,
+      "actual": {
+        "workers": 4,
+        "denied_each": 8,
+        "synthetic_only": true,
+        "candidate_lock_exists": false,
+        "output": "/home/hym/keyan1/experiments/EXP-036/runs/EXP-036-SCREEN-990"
+      }
+    },
+    {
+      "name": "screen_gate_integers",
+      "passed": true,
+      "actual": {
+        "minus20_pass_minus21_fail": true,
+        "no_admission_rejected": true,
+        "synthetic_only": true
+      }
+    },
+    {
+      "name": "isolation",
+      "passed": true,
+      "actual": {
+        "both_actual_workers_passed": true
+      }
+    }
+  ],
+  "passed": [
+    "missing_human",
+    "remote_identity",
+    "fixed_tamper",
+    "object_missing",
+    "synthetic_refused",
+    "screen_missing_review",
+    "direct_worker",
+    "budget_conflict",
+    "output_protection",
+    "positive_objects",
+    "positive_screen",
+    "screen_gate_integers",
+    "isolation"
+  ],
+  "identities": {
+    "source_sha256": "49c1b1fc0cfcd900daddb21942f219a931634bbfbf3b80357a89739a996d51ae",
+    "contract_sha256": "1694f9ee22594feaf5fb6b5d41df313fb530cdee3d35ee8ddf915ffd6411a73d",
+    "config_sha256": "8f1d2d4c3326eec8fe22c0555e570d05026e0dee8f09de626bc6612d2e06d1fd",
+    "data_plan_sha256": "0322e098f95583c515ac6b76d70c275602ac965ecb905b48d247c3288760acea",
+    "C1_sha256": "3d99b1e2006c3abcf8339218bc6233930f7f004e4e82850749b363a2e3a9462b"
+  },
+  "gpu_calls": 0,
+  "real_model_forward": 0,
+  "real_images": 0,
+  "cpu_seconds_self": 5.17926,
+  "cpu_seconds_children": 13.467115,
+  "wall_seconds": 16.342011669185013,
+  "limitations": "supervisor human, remote, GPU, and workload boundaries are synthetic fixtures; actual worker and Landlock run on synthetic data; no real model/image forward"
+}

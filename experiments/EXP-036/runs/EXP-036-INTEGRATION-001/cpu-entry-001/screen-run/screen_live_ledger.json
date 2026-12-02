@@ -1,0 +1,10 @@
+{
+  "state": "FINISHED",
+  "stage": "screen",
+  "run_id": "EXP-036-SCREEN-990",
+  "exit_code": 0,
+  "timeout": null,
+  "gpu_wall_seconds": 4.250353682786226,
+  "measured_cpu_seconds": 6.377891,
+  "limitations": "CPU polling can miss short or reaped descendants"
+}

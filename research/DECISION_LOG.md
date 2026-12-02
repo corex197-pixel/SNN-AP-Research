@@ -212,3 +212,8 @@ DEC-052 — CONTINUE + REFINE：科研负责人认可 EXP-035 限定范围独立
 ## ROUND-053
 
 DEC-053 — IMPLEMENT + SCREEN（仅阶段 A）：负责人批准固定 B1、conv5 16/256 的有效 L1 与活动候选，CPU 600 秒、GPU 0。C1 与合成 C2 已进行 CPU 检查；生产入口尚未完成，阶段 A PARTIAL，阶段 B 未授权。
+
+
+## ROUND-054
+
+DEC-054 — REPAIR + INTEGRATE：负责人批准 900 秒 CPU、GPU 0；真实两阶段代码及 v4 CPU 15 项回归完成。真实 GPU 诊断、C2 和性能结果未执行，须独立审查及新授权。
