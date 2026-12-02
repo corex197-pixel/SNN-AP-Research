@@ -1,0 +1,22 @@
+{
+  "version": "ROUND060-1",
+  "status": "PROSPECTIVE_AFTER_OBJECTS_001_FAILURE_AND_DIAG_001",
+  "evidence_scope": "EXPLORATORY_REVISED_ADMISSION_NOT_RETROACTIVE_CONFIRMATION",
+  "old_contract_sha256": "1694f9ee22594feaf5fb6b5d41df313fb530cdee3d35ee8ddf915ffd6411a73d",
+  "old_run_status": "FAILED",
+  "C1_sha256": "3d99b1e2006c3abcf8339218bc6233930f7f004e4e82850749b363a2e3a9462b",
+  "C2_sha256": "102773611cc5608f3f80aaec8bc718d2e313191d5df9daf034126e2156c23ed1",
+  "C2_path": "experiments/EXP-036/runs/EXP-036-OBJECTS-001/C2.pth",
+  "B1_sha256": "21ad97345e5e738417dd4d0d43439e4cf437c8d171fc4a7acdeec5f827200c3c",
+  "groups": ["C1", "C2"],
+  "D_cal": {"samples":512,"batch_sizes":[64,64,64,64,64,64,64,64],"ids_sha256":"a20db5f227cb08ce106b055c48b6508e94fde95ed5b238c40ab7fe600fec2c28"},
+  "required_checks": ["data_isolation_4_workers","fixed_identities_history_protection","physical_slices_buffers_effective_weights_masks_and_indices","structure_neuron_configuration_and_references","same_shape_conv5_fc1_independent_reference_exact_batch_01","upstream_same_batch_exact_batch_01","same_model_logits_and_spikes_repeatability_reset","fp32_finite_binary_state_and_zero_manual_updates","cross_structure_512_disclosure","sop_reference_C1_C2_64_20"],
+  "same_shape_reference": {"operator":"independent functional convolution from parent effective weight slices using candidate actual input and matching operator settings","comparison":"torch.equal exact","batch_index":1,"on_failure":"BLOCK_AND_PRESERVE"},
+  "cross_structure": {"old_logits_normalized_tolerance":0.00001,"old_spike_mismatch_required":0,"old_standard_role":"DISCLOSURE_ONLY_NOT_RETROACTIVE_PASS","report":"time_and_mean_logits_errors_spike_counts_elements_ratios_class_changes_and_original_gate_per_batch_with_sample_weighted_summary","no_new_tolerance":true},
+  "sop_reference":{"samples":84,"batches":[64,20],"atol":0.01,"rtol":0.000001,"aggregation":"sample_weighted"},
+  "runtime":{"fp32":true,"amp":false,"cudnn_tf32":false,"matmul_tf32":false,"cudnn_benchmark":false,"eval":true,"reset":true},
+  "screen_protocol_unchanged":{"groups":["B0","B1","B2","C1","C2"],"samples":4096,"parameter_count":18754372,"sop_reduction_at_least":0.01,"minimum_correct_delta":-20,"tie_break":"accuracy_then_sop_then_C1"},
+  "independent_review_before_real_objects_and_screen":true,
+  "no_rebuild_or_recount":true,
+  "screen_authorized":false
+}
