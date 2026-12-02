@@ -1,0 +1,12 @@
+{
+  "status": "PASSED",
+  "raw_evidence_files_verified": 17,
+  "source_files_verified": 113,
+  "reviewed_commit": "116f7fca702fcf714c9a1bb78dce2f2c8eba10ce",
+  "cpu_seconds_self": 0.005440000000000004,
+  "wall_seconds": 0.005434107035398483,
+  "limitations": "process-only CPU; shell, imports and Git operations not fully metered",
+  "new_gpu_seconds": 0,
+  "validation_data_read": false,
+  "model_forward": false
+}

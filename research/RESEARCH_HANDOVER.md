@@ -89,3 +89,8 @@ ROUND-048：源码独立审核已获负责人认可并归档于 EXP-035-INTEGRAT
 ## ROUND-049
 
 ROUND-049 真实终点记录和只读审核见 EXP-035-INTEGRATION-007/ENDPOINT_ARCHIVE_REPORT.md；10 项通过但候选锁不是正式评价授权，endpoint_review.json 尚不存在。无 GPU 重跑或正式验证。
+
+
+## ROUND-050
+
+ROUND-050：endpoint_review.json 记录负责人认可的独立审核；原候选锁保持不变。已批准负责人亲自启动一次固定七组评价，未执行；入口、授权范围及固定配置见 ROUND-050-TASK.md。

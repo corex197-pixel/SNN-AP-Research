@@ -192,3 +192,8 @@ DEC-048 — CONTINUE + EXECUTE ENDPOINT：负责人认可限定范围独立源�
 ## ROUND-049
 
 DEC-049 — ARCHIVE + PREPARE FINAL EVALUATION：负责人批准真实终点只读归档及 CPU 300 秒；10 项实际证据与锁、资源账本已核验，等待理论研究员独立审核及正式评价新授权。
+
+
+## ROUND-050
+
+DEC-050 — CONTINUE + EXECUTE FINAL EVALUATION：负责人认可真实终点证据独立审核并批准一次固定七组评价，由负责人交互启动；单 RTX4090，GPU 1800 秒，CPU 5400 秒及共享和磁盘条件。本次仅进行身份核验及审核归档。
