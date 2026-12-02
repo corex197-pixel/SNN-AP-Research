@@ -249,3 +249,7 @@ DEC-060 续执行：原预算累计、原合同不变；部分 CPU 适配未达�
 ## ROUND-061
 
 DEC-061 REPAIR + STAGEWISE INTEGRATION：仅实现对象专用入口并完成限定范围CPU验收；筛选入口不在本轮，需后续独立决策。
+
+## ROUND-062
+
+DEC-062 REVIEW + RESUME OBJECT ADMISSION：接受附条件独立审核，补充直接身份拒绝复核通过，负责人交互启动一次对象准入；无筛选授权。

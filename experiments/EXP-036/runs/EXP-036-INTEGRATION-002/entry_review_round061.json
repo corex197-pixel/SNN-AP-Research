@@ -1,0 +1,12 @@
+{
+  "status": "INDEPENDENT_REVIEW_PASSED",
+  "contract_sha256": "412b2399e3dd748e4e4f90ccdbf04b61fdd2dc74faf4e8be061968520eb5603b",
+  "source_sha256": "ac1f20962951d242d27414a2ad46c7ac606eca6de8321d068cddf6c93dda8848",
+  "cpu_sha256": "f55ecf3536af22465f4cd8b791a004ced660551491726847f043c34c0b6cc7fd",
+  "reviewed_commit": "d056c0a8f7de5a943d589bc0ec23132e8988992e",
+  "supplemental_identity_test_sha256": "4404f1b22d1f973af258347fd33bc34b2d62870653d86baa20118b0b2dd1d892",
+  "reviewer_statement": "理论研究员声明已实际审查固定提交 d056c0a8f7de5a943d589bc0ec23132e8988992e 的 ROUND-061 报告、实际对象监督器、继承监督器、受限 worker、对象工作负载、数值核心、模型加载器、合成夹具、原始 CPU 测试及固定合同，限定范围接受对象专用入口已接通、固定历史 C2 路径及十类对象记录和监督器预锁语义核验已实现、合成监督与受限 worker 已测试；候选锁仅待审核，不授权筛选，screen 继续关闭，原合同及科学门槛不变。理论研究员指出原 v11 contract_source_tampering 两项均因 prior output or budget exists 提前拒绝，不能证明实际哈希拒绝分支。其真实独立审核结论明确以补充复核通过及固定身份一致为条件：实际 identities 函数以内存哈希替身分别触发 contract identity mismatch 和 source mismatch experiments/ROUND-060/core.py，均未经过输出目录或账本前置检查；ROUND-062 补充证据记录两项通过，全部186项源码及固定身份核验一致。该结论不证明真实 CUDA 数值正确、真实性能、实际预算充分或最终对象通过；实际 GPU 对象及筛选均未运行。科研负责人已明确认可该附条件审查结论及限制。",
+  "review_date_utc": "2026-12-02",
+  "recorded_utc": "2026-12-02T14:49:45.642834+00:00",
+  "scope": "EXP-036 object-only entry fixed source and CPU engineering evidence; actual GPU object not evaluated"
+}

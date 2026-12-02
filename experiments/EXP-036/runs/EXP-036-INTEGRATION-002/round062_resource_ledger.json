@@ -1,0 +1,11 @@
+{
+  "round": "ROUND-062",
+  "new_cpu_budget_seconds": 60,
+  "measured_targeted_identity_process_cpu_seconds": 2.224359,
+  "prior_ROUND060_measured_cpu_subtotal_seconds": 123.757585,
+  "prior_ROUND061_measured_cpu_subtotal_seconds": 270.398696,
+  "limitations": "only targeted identity audit process measured; imports, shell, Git, hash checks outside audit and short or reaped subprocesses may be unmeasured; precise total unknown",
+  "gpu_calls": 0,
+  "real_model_forward": 0,
+  "real_images_read": false
+}
