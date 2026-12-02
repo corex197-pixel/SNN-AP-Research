@@ -1,0 +1,9 @@
+{
+  "backend": "backend",
+  "synthetic": true,
+  "records": [],
+  "result": {
+    "status": "SYNTHETIC_ONLY",
+    "real_model_calls": 0
+  }
+}

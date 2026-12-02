@@ -1,0 +1,32 @@
+{
+  "round": "ROUND-063",
+  "cpu_budget_seconds": 300,
+  "object_audit_cpu_seconds": 0.8990410000000001,
+  "tests": [
+    {
+      "file": "cpu_entry_tests.json",
+      "passed": 12,
+      "total": 12,
+      "measured_cpu_seconds": 24.113243
+    },
+    {
+      "file": "cpu_entry_tests_v2.json",
+      "passed": 16,
+      "total": 16,
+      "measured_cpu_seconds": 27.511758999999998
+    },
+    {
+      "file": "cpu_entry_tests_v3.json",
+      "passed": 17,
+      "total": 17,
+      "measured_cpu_seconds": 28.146150999999996
+    }
+  ],
+  "measured_cpu_subtotal_seconds": 80.670194,
+  "limitations": "audit/test process and waited children only; imports, standalone screen fixture, Git, hashing, shell and short/reaped descendants may be unmeasured; exact total not established",
+  "actual_objects_002_gpu_wall_seconds": 31.40006376709789,
+  "actual_objects_002_cpu_seconds_measured": 45.560456,
+  "new_gpu_calls": 0,
+  "real_model_forward": 0,
+  "dataset_images_or_labels_read": false
+}

@@ -1,0 +1,172 @@
+{
+  "mode": "SYNTHETIC_CPU_SCREEN_ENTRY",
+  "source_sha256": "7409abe6431644b86bf974cd1b41a24c7634181970ab1f57e3c5d9483dd07896",
+  "tests": [
+    {
+      "name": "identities",
+      "passed": true,
+      "actual": {
+        "object_and_screen_sources_separate": true,
+        "object_lock_sha256": "4f13fc2b041072c6b83ee50e91b52f513a77a2b4275091105e29da54290e90a5"
+      }
+    },
+    {
+      "name": "missing_object_review",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "reason": "independent object review missing"
+      }
+    },
+    {
+      "name": "actual_object_evidence",
+      "passed": true,
+      "actual": {
+        "actual_object_evidence_verified": true,
+        "review_is_temporary_synthetic": true,
+        "candidate_lock_unchanged": true,
+        "paths": 55
+      }
+    },
+    {
+      "name": "tamper_rejection",
+      "passed": true,
+      "actual": {
+        "all_rejected": true,
+        "reasons": {
+          "lock": "actual object lock missing or changed",
+          "object_record": "object raw evidence mismatch C1-batch-00.json",
+          "resource_ledger": "supervision binding mismatch",
+          "screen_source": "screen source mismatch experiments/ROUND-063/worker.py"
+        }
+      }
+    },
+    {
+      "name": "old_lock_rejection",
+      "passed": true,
+      "actual": {
+        "wrong_lock_rejected": true,
+        "reason": "actual object lock missing or changed"
+      }
+    },
+    {
+      "name": "direct_worker",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "exit_code": 1
+      }
+    },
+    {
+      "name": "screen_group_loop",
+      "passed": true,
+      "actual": {
+        "actual_screen_group_loop": {
+          "positive": {
+            "completed_groups": [
+              "B0",
+              "B1",
+              "B2",
+              "C1",
+              "C2"
+            ],
+            "gates_created": true,
+            "synthetic_only": true
+          },
+          "failure": {
+            "completed_groups": [
+              "B0",
+              "B1",
+              "B2",
+              "C1"
+            ],
+            "gates_created": false,
+            "synthetic_only": true
+          },
+          "labels": {
+            "completed_groups": [
+              "B0",
+              "B1",
+              "B2"
+            ],
+            "gates_created": false,
+            "synthetic_only": true
+          },
+          "order": {
+            "completed_groups": [
+              "B0",
+              "B1",
+              "B2"
+            ],
+            "gates_created": false,
+            "synthetic_only": true
+          }
+        },
+        "synthetic_only": true
+      }
+    },
+    {
+      "name": "missing_human",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "reason": "human authorization missing"
+      }
+    },
+    {
+      "name": "budget_conflict",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "reason": "cumulative budget conflict"
+      }
+    },
+    {
+      "name": "synthetic_supervisor_worker",
+      "passed": true,
+      "actual": {
+        "actual_supervisor_and_confined_worker": true,
+        "four_workers": 4,
+        "synthetic_only": true,
+        "no_scientific_gate_generated": true
+      }
+    },
+    {
+      "name": "failure_preservation",
+      "passed": true,
+      "actual": {
+        "no_gates": true,
+        "budget": {
+          "exit_code": 7,
+          "timeout": null,
+          "gpu_wall_seconds": 0.2937736981548369,
+          "measured_cpu_seconds": 1.0338970000000005,
+          "limitations": "CPU polling can miss short or reaped descendants"
+        }
+      }
+    },
+    {
+      "name": "timeout_preservation",
+      "passed": true,
+      "actual": {
+        "no_gates": true,
+        "budget": {
+          "exit_code": -15,
+          "timeout": "gpu_wall",
+          "gpu_wall_seconds": 1.1951728388667107,
+          "measured_cpu_seconds": 1.1896669999999987,
+          "limitations": "CPU polling can miss short or reaped descendants"
+        }
+      }
+    }
+  ],
+  "passed": 12,
+  "all_passed": true,
+  "gpu_calls": 0,
+  "real_model_forward": 0,
+  "real_images_read": false,
+  "cpu_seconds_self": 14.954231,
+  "cpu_seconds_waited_children": 9.159012,
+  "wall_seconds": 24.07737941481173,
+  "limitations": "object review synthetic and temporary for validator only; screen human, remote, GPU and model evaluation are substitutes; actual object files, actual supervisor, Landlock and group loop verified separately; no real screening"
+}
