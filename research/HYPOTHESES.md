@@ -92,3 +92,8 @@ H-030、H-031、H-032 均为 CURRENT_EVIDENCE_AGAINST；在 AGENTS.md 枚举下�
 ## ROUND-035 预注册
 
 Q-017：固定结构压缩预算下的 UniSparse、有效 L1 与轻量 CE 恢复性能及成本。H-033 UNTESTED：B2 对 B0 压缩≥45%、准确率下降≤0.2 pp。H-034 UNTESTED：B2 对 B3 准确率下降≤0.3 pp、训练时间下降≥30%，且 B2 SOP≤B1 的 101%。H-035 UNTESTED：同参数 A2/B2 方向性探索 B2−A2 accuracy 及 1−SOP_B2/SOP_A2，不设额外数值收益门槛；低准确率时报告折中。单种子探索筛选，不是统计非劣效性。
+
+
+## ROUND-052
+
+H-033 CONTRADICTED：仅限 EXP-035 固定模型、单训练种子及原联合数值预测；参数子条件通过，准确率子条件未通过。H-034 SUPPORTED：仅限同一固定单种子及原三个数值条件，不宣称统计非劣效或普遍优势。H-035 SUPPORTED：仅限原方向性探索的点估计与理论 SOP 观察；准确率区间含零，不宣称显著或超加性协同。此前 UNTESTED 记录作为历史保留。

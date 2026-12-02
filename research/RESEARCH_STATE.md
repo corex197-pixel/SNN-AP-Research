@@ -267,3 +267,8 @@ EXP-035-ENDPOINT-001 真实终点 10 项对象记录通过且归档审计完成�
 ## ROUND-051
 
 EXP-035-EVAL-001 七组固定开发验证评价真实完成，31,500 条记录和九项配对 Bootstrap 已 CPU 复核，最终科学审核 PENDING。H-033 参数条件通过但准确率条件未通过；H-034 三项数值条件通过；H-035 方向性结果正面。B2 为当前重点组合强基线；H-033/H-034/H-035 仍 UNTESTED，v0.3.3，PD-TKD STOPPED。
+
+
+## ROUND-052
+
+EXP-035 评价 COMPLETED；理论研究员已独立审核、负责人认可其单种子限定证据。H-033 CONTRADICTED、H-034 SUPPORTED、H-035 SUPPORTED（方向性，均限定当前协议）。保留 UniSparse B0 原对照与 B2 组合强基线；DEC-052 转向成熟技术组合与适配，未新增实验或假设。PD-TKD STOPPED，v0.3.3。

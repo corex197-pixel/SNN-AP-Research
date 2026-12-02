@@ -202,3 +202,8 @@ DEC-050 — CONTINUE + EXECUTE FINAL EVALUATION：负责人认可真实终点证
 ## ROUND-051
 
 DEC-051 — ARCHIVE + CONTINUE STRONG BASELINE：负责人批准 CPU 归档与统计复核，保留 B2 并披露 H-033 准确率条件未通过、H-034 数值条件通过以及 H-035 方向性结果；不改变原门槛，最终科学结论待独立审核。
+
+
+## ROUND-052
+
+DEC-052 — CONTINUE + REFINE：科研负责人认可 EXP-035 限定范围独立科学审核及 H-033 CONTRADICTED、H-034 SUPPORTED、H-035 方向性 SUPPORTED；保留 B0/B2，探索成熟结构剪枝与恢复组合。不能仅凭组合声明原创；本轮只有静态审查。

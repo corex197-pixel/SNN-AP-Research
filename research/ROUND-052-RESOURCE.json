@@ -1,0 +1,11 @@
+{
+  "round": "ROUND-052",
+  "cpu_budget_seconds": 300,
+  "document_generation_process_cpu_seconds": 0.0019719999999999946,
+  "document_generation_wall_seconds": 0.001979593187570572,
+  "limitations": "other shell reads, external literature service, Python imports and Git unmetered; exact cumulative CPU and remaining budget unknown",
+  "new_gpu_seconds": 0,
+  "real_model_forward": 0,
+  "model_construction": 0,
+  "image_reads": 0
+}
