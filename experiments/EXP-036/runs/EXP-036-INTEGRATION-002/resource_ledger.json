@@ -1,0 +1,12 @@
+{
+  "round": "ROUND-060",
+  "cpu_budget_seconds": 300,
+  "measured_cpu_audit_seconds": 4.3887920000000005,
+  "measured_extra_audit_seconds": 2.0996780000000004,
+  "measured_component_test_seconds": 0.005805999999999867,
+  "measured_subtotal_seconds": 6.494276000000001,
+  "limitations": "process scopes exclude imports, shell, Git, hashing outside audit, short/reaped descendants; exact total unknown",
+  "gpu_seconds": 0,
+  "real_model_forward": 0,
+  "dataset_images_or_labels_read": false
+}

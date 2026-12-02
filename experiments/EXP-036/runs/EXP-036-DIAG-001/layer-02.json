@@ -1,0 +1,14 @@
+{
+  "status": "FINITE",
+  "shape": [
+    4,
+    64,
+    256,
+    16,
+    16
+  ],
+  "max_abs": 0.0,
+  "normalized": 0.0,
+  "nonzero_count": 0,
+  "module": "conv5_input"
+}

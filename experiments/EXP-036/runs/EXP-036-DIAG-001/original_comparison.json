@@ -1,0 +1,23 @@
+{
+  "time": {
+    "status": "FINITE",
+    "shape": [
+      4,
+      64,
+      10
+    ],
+    "max_abs": 0.55828857421875,
+    "normalized": 0.02691407044144449,
+    "nonzero_count": 10
+  },
+  "mean": {
+    "status": "FINITE",
+    "shape": [
+      64,
+      10
+    ],
+    "max_abs": 0.1395721435546875,
+    "normalized": 0.006966459774920973,
+    "nonzero_count": 10
+  }
+}

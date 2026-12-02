@@ -1,0 +1,14 @@
+{
+  "status": "FINITE",
+  "shape": [
+    4,
+    64,
+    240,
+    16,
+    16
+  ],
+  "max_abs": 6.031990051269531e-05,
+  "normalized": 4.419039527871913e-06,
+  "nonzero_count": 14653995,
+  "module": "bn5_output"
+}

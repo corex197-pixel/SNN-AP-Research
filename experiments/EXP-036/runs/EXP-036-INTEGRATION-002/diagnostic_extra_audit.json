@@ -1,0 +1,173 @@
+{
+  "mismatches": {
+    "activation5_output": {
+      "mismatch_count": 3,
+      "sample_ids": [
+        92,
+        72,
+        88
+      ],
+      "times": [
+        1,
+        3,
+        3
+      ]
+    },
+    "activation_fc1_output": {
+      "mismatch_count": 4,
+      "sample_ids": [
+        88,
+        88,
+        88,
+        88
+      ],
+      "times": [
+        3,
+        3,
+        3,
+        3
+      ]
+    }
+  },
+  "environment": {
+    "python": "3.11.9",
+    "torch": "2.4.1+cu118",
+    "torch_cuda": "11.8",
+    "cudnn_version": 90100,
+    "spikingjelly_version": "0.0.0.0.14",
+    "autocast": false,
+    "cudnn_tf32": false,
+    "matmul_tf32": false,
+    "cudnn_benchmark": false,
+    "models": {
+      "B1": {
+        "parameter_dtypes": [
+          "torch.float32"
+        ],
+        "neuron_backends": {
+          "static_conv.activation": {
+            "backend": "cupy",
+            "tau": 2.0,
+            "decay_input": true,
+            "v_threshold": 1.0,
+            "v_reset": 0.0
+          },
+          "conv1.activation": {
+            "backend": "cupy",
+            "tau": 2.0,
+            "decay_input": true,
+            "v_threshold": 1.0,
+            "v_reset": 0.0
+          },
+          "activation2": {
+            "backend": "cupy",
+            "tau": 2.0,
+            "decay_input": true,
+            "v_threshold": 1.0,
+            "v_reset": 0.0
+          },
+          "conv3.activation": {
+            "backend": "cupy",
+            "tau": 2.0,
+            "decay_input": true,
+            "v_threshold": 1.0,
+            "v_reset": 0.0
+          },
+          "conv4.activation": {
+            "backend": "cupy",
+            "tau": 2.0,
+            "decay_input": true,
+            "v_threshold": 1.0,
+            "v_reset": 0.0
+          },
+          "activation5": {
+            "backend": "cupy",
+            "tau": 2.0,
+            "decay_input": true,
+            "v_threshold": 1.0,
+            "v_reset": 0.0
+          },
+          "activation_fc1": {
+            "backend": "cupy",
+            "tau": 2.0,
+            "decay_input": true,
+            "v_threshold": 1.0,
+            "v_reset": 0.0
+          }
+        }
+      },
+      "C1": {
+        "parameter_dtypes": [
+          "torch.float32"
+        ],
+        "neuron_backends": {
+          "static_conv.activation": {
+            "backend": "cupy",
+            "tau": 2.0,
+            "decay_input": true,
+            "v_threshold": 1.0,
+            "v_reset": 0.0
+          },
+          "conv1.activation": {
+            "backend": "cupy",
+            "tau": 2.0,
+            "decay_input": true,
+            "v_threshold": 1.0,
+            "v_reset": 0.0
+          },
+          "activation2": {
+            "backend": "cupy",
+            "tau": 2.0,
+            "decay_input": true,
+            "v_threshold": 1.0,
+            "v_reset": 0.0
+          },
+          "conv3.activation": {
+            "backend": "cupy",
+            "tau": 2.0,
+            "decay_input": true,
+            "v_threshold": 1.0,
+            "v_reset": 0.0
+          },
+          "conv4.activation": {
+            "backend": "cupy",
+            "tau": 2.0,
+            "decay_input": true,
+            "v_threshold": 1.0,
+            "v_reset": 0.0
+          },
+          "activation5": {
+            "backend": "cupy",
+            "tau": 2.0,
+            "decay_input": true,
+            "v_threshold": 1.0,
+            "v_reset": 0.0
+          },
+          "activation_fc1": {
+            "backend": "cupy",
+            "tau": 2.0,
+            "decay_input": true,
+            "v_threshold": 1.0,
+            "v_reset": 0.0
+          }
+        }
+      }
+    }
+  },
+  "runtime": {
+    "autocast": false,
+    "cudnn_tf32": false,
+    "matmul_tf32": false,
+    "cudnn_benchmark": false,
+    "manual_sparse_update_attempts": 0,
+    "manual_sparse_updates_forbidden": true,
+    "synthetic": false
+  },
+  "isolation_denials_main": 8,
+  "isolation_workers": 4,
+  "worker_completed": true,
+  "supervisor_ledger_consistent": true,
+  "post_forward_state_protection": "completed path checked by program; no independent pre/post weight hashes saved",
+  "cpu_seconds": 2.0996780000000004,
+  "limitations": "saved spike arrays and logs only; full convolution tensors absent"
+}

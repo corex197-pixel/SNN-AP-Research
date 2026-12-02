@@ -237,3 +237,7 @@ DEC-058 ARCHIVE + TARGETED DIAGNOSE：保存对象失败、C2 活动和静态身
 ## ROUND-059
 
 DEC-059 IMPLEMENT + LIMITED DIAGNOSE：接受限定范围独立审核及已披露局限，仅授权负责人交互启动固定原失败批次诊断一次；不授权筛选。
+
+## ROUND-060
+
+DEC-060 REFINE + RESUME OBJECT ADMISSION：保留原失败，固定事后前瞻性修订合同；当前仅部分工程，未达到对象准入启动条件。

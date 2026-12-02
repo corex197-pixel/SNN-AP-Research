@@ -1,0 +1,16 @@
+{
+  "scope": "EXP-036 failed batch diagnosis",
+  "authorization": "interactive exact challenge",
+  "review_commit": "5a05216e09fb33630250f2ee5682ef57069c8603",
+  "identities": {
+    "contract_sha256": "6370301d1b0dc67690351db6973197a9cf422b1d96a64a7977e81ddc59cc19dc",
+    "source_sha256": "2ec1ea7d1264aecf4373c19f50889cc8e3b4f1fbec87844a286e039dccbc1b8b",
+    "cpu_sha256": "0d29140c348d5fd8e1a69ff8c2f9c1dd5bf4a785dadb7596638c33a377df19a1",
+    "prior_ledger_sha256": "a2c68e45c9ba6cfaa1c75bd1a947461101f8e3aa6a33afc079ca7db3ea0a4279",
+    "audit_sha256": "59dbaa887a00e935cfe3a27e0b022e616415410189917766047989dda1d81aba"
+  },
+  "gpu_uuid": "GPU-e682cddd-e16f-7159-1b78-45e674c55ea6",
+  "gpu_cap": 60,
+  "cpu_cap": 300,
+  "control_token_sha256": "1341a1e4e92466fee95230796b2f4765ca0b4cba753ef0404609a86bc0ba2430"
+}

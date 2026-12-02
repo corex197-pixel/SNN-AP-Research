@@ -1,0 +1,52 @@
+{
+  "status": "FINITE",
+  "shape": [
+    4,
+    64,
+    240,
+    16,
+    16
+  ],
+  "max_abs": 1.0,
+  "normalized": 1.0,
+  "nonzero_count": 3,
+  "module": "activation5_output",
+  "spike_mismatch_coordinates": [
+    {
+      "coordinate": [
+        1,
+        20,
+        197,
+        12,
+        9
+      ],
+      "sample_id": 92,
+      "time": 1,
+      "original_channel_id": 209
+    },
+    {
+      "coordinate": [
+        3,
+        0,
+        39,
+        5,
+        9
+      ],
+      "sample_id": 72,
+      "time": 3,
+      "original_channel_id": 43
+    },
+    {
+      "coordinate": [
+        3,
+        16,
+        215,
+        12,
+        0
+      ],
+      "sample_id": 88,
+      "time": 3,
+      "original_channel_id": 231
+    }
+  ]
+}

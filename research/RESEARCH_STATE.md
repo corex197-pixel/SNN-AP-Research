@@ -302,3 +302,7 @@ ROUND-058：EXP-036-OBJECTS-001 FAILED，C1 原第二批门控等价失败；C2 
 ## ROUND-059
 
 ROUND-059：专项诊断入口限定范围独立审核经负责人认可并归档，批准负责人亲自启动一次固定批次诊断，实际诊断 PENDING；原对象 FAILED、筛选 BLOCKED，H-036 UNTESTED，PD-TKD STOPPED、v0.3.3。
+
+## ROUND-060
+
+ROUND-060：EXP-036-DIAG-001 COMPLETED，已离线复核，数值微扰经LIF阈值传播获得较强支持，根因 NOT_ESTABLISHED。新前瞻性合同已固定，工程仅部分完成，真实对象和筛选 BLOCKED；原对象 FAILED，H-036 UNTESTED，PD-TKD STOPPED，v0.3.3。

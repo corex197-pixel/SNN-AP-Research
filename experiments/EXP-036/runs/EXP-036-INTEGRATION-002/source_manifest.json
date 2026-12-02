@@ -1,0 +1,25 @@
+{
+  "status": "PARTIAL_FAIL_CLOSED",
+  "sources": [
+    {
+      "path": "experiments/ROUND-060/audit.py",
+      "sha256": "5372f22bcdf8e02cef570d01707fcd920e46baa538f4759d605894a45f94fd28"
+    },
+    {
+      "path": "experiments/ROUND-060/diagnostic_extra_audit.py",
+      "sha256": "4e0347ba8a84d2227da6f9e9efd137ad0502a56bf64a7c40f2df043c7d73c9e3"
+    },
+    {
+      "path": "experiments/ROUND-060/core.py",
+      "sha256": "0d3da56b805355ff6e915e5f0f94647197ca7fe537d557c75adc9a94ba1dcf78"
+    },
+    {
+      "path": "experiments/ROUND-060/object_workload.py",
+      "sha256": "8b83295df1582863e5a37cec632a8a19214cc4a95590665cf5271cb231eb12a6"
+    },
+    {
+      "path": "experiments/ROUND-060/cpu_tests.py",
+      "sha256": "d1190e7279799cc9c1fd8e94f0538abc073c15837ec6988c0bbe57558c5b2c38"
+    }
+  ]
+}

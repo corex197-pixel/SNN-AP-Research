@@ -1,0 +1,60 @@
+{
+  "status": "FINITE",
+  "shape": [
+    4,
+    64,
+    1024,
+    1,
+    1
+  ],
+  "max_abs": 1.0,
+  "normalized": 1.0,
+  "nonzero_count": 4,
+  "module": "activation_fc1_output",
+  "spike_mismatch_coordinates": [
+    {
+      "coordinate": [
+        3,
+        16,
+        86,
+        0,
+        0
+      ],
+      "sample_id": 88,
+      "time": 3
+    },
+    {
+      "coordinate": [
+        3,
+        16,
+        351,
+        0,
+        0
+      ],
+      "sample_id": 88,
+      "time": 3
+    },
+    {
+      "coordinate": [
+        3,
+        16,
+        354,
+        0,
+        0
+      ],
+      "sample_id": 88,
+      "time": 3
+    },
+    {
+      "coordinate": [
+        3,
+        16,
+        880,
+        0,
+        0
+      ],
+      "sample_id": 88,
+      "time": 3
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "exit_code": 0,
+  "timeout": null,
+  "gpu_wall_seconds": 23.27062601223588,
+  "measured_cpu_seconds": 30.971445999999997,
+  "prior_ledger_sha256": "a2c68e45c9ba6cfaa1c75bd1a947461101f8e3aa6a33afc079ca7db3ea0a4279",
+  "limitations": "polling may miss short or reaped descendants; preflight setup excluded"
+}

@@ -1,0 +1,230 @@
+{
+  "instrumentation_output_exact": true,
+  "layers": [
+    {
+      "status": "FINITE",
+      "shape": [
+        4,
+        64,
+        256,
+        16,
+        16
+      ],
+      "max_abs": 0.0,
+      "normalized": 0.0,
+      "nonzero_count": 0,
+      "module": "conv4_output"
+    },
+    {
+      "status": "FINITE",
+      "shape": [
+        4,
+        64,
+        256,
+        16,
+        16
+      ],
+      "max_abs": 0.0,
+      "normalized": 0.0,
+      "nonzero_count": 0,
+      "module": "conv5_input"
+    },
+    {
+      "status": "FINITE",
+      "shape": [
+        4,
+        64,
+        240,
+        16,
+        16
+      ],
+      "max_abs": 1.722574234008789e-05,
+      "normalized": 5.166354838121477e-06,
+      "nonzero_count": 14948832,
+      "module": "conv5_output"
+    },
+    {
+      "status": "FINITE",
+      "shape": [
+        4,
+        64,
+        240,
+        16,
+        16
+      ],
+      "max_abs": 6.031990051269531e-05,
+      "normalized": 4.419039527871913e-06,
+      "nonzero_count": 14653995,
+      "module": "bn5_output"
+    },
+    {
+      "status": "FINITE",
+      "shape": [
+        4,
+        64,
+        240,
+        16,
+        16
+      ],
+      "max_abs": 6.031990051269531e-05,
+      "normalized": 4.419039527871913e-06,
+      "nonzero_count": 14653995,
+      "module": "activation5_input"
+    },
+    {
+      "status": "FINITE",
+      "shape": [
+        4,
+        64,
+        240,
+        16,
+        16
+      ],
+      "max_abs": 1.0,
+      "normalized": 1.0,
+      "nonzero_count": 3,
+      "module": "activation5_output",
+      "spike_mismatch_coordinates": [
+        {
+          "coordinate": [
+            1,
+            20,
+            197,
+            12,
+            9
+          ],
+          "sample_id": 92,
+          "time": 1,
+          "original_channel_id": 209
+        },
+        {
+          "coordinate": [
+            3,
+            0,
+            39,
+            5,
+            9
+          ],
+          "sample_id": 72,
+          "time": 3,
+          "original_channel_id": 43
+        },
+        {
+          "coordinate": [
+            3,
+            16,
+            215,
+            12,
+            0
+          ],
+          "sample_id": 88,
+          "time": 3,
+          "original_channel_id": 231
+        }
+      ]
+    },
+    {
+      "status": "FINITE",
+      "shape": [
+        4,
+        64,
+        240,
+        8,
+        8
+      ],
+      "max_abs": 1.0,
+      "normalized": 1.0,
+      "nonzero_count": 1,
+      "module": "maxpool5_output"
+    },
+    {
+      "status": "FINITE",
+      "shape": [
+        4,
+        64,
+        1024,
+        1,
+        1
+      ],
+      "max_abs": 0.09810256958007812,
+      "normalized": 0.005335241962880267,
+      "nonzero_count": 926,
+      "module": "fc1_output"
+    },
+    {
+      "status": "FINITE",
+      "shape": [
+        4,
+        64,
+        1024,
+        1,
+        1
+      ],
+      "max_abs": 0.09810256958007812,
+      "normalized": 0.005335241962880267,
+      "nonzero_count": 926,
+      "module": "activation_fc1_input"
+    },
+    {
+      "status": "FINITE",
+      "shape": [
+        4,
+        64,
+        1024,
+        1,
+        1
+      ],
+      "max_abs": 1.0,
+      "normalized": 1.0,
+      "nonzero_count": 4,
+      "module": "activation_fc1_output",
+      "spike_mismatch_coordinates": [
+        {
+          "coordinate": [
+            3,
+            16,
+            86,
+            0,
+            0
+          ],
+          "sample_id": 88,
+          "time": 3
+        },
+        {
+          "coordinate": [
+            3,
+            16,
+            351,
+            0,
+            0
+          ],
+          "sample_id": 88,
+          "time": 3
+        },
+        {
+          "coordinate": [
+            3,
+            16,
+            354,
+            0,
+            0
+          ],
+          "sample_id": 88,
+          "time": 3
+        },
+        {
+          "coordinate": [
+            3,
+            16,
+            880,
+            0,
+            0
+          ],
+          "sample_id": 88,
+          "time": 3
+        }
+      ]
+    }
+  ],
+  "first_difference": "conv5_output"
+}

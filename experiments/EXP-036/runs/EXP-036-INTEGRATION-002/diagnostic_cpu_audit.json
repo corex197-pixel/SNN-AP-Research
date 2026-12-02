@@ -1,0 +1,348 @@
+{
+  "mode": "CPU_SAVED_ARTIFACTS_ONLY",
+  "files": {
+    "experiments/EXP-036/runs/EXP-036-DIAG-001/layer-07.json": {
+      "sha256": "317616a23f1e4fd889c91e90f5bbbbc65b9c48dffd5ff7834e14f1df6914d635",
+      "size": 172
+    },
+    "experiments/EXP-036/runs/EXP-036-DIAG-001/layer-05.json": {
+      "sha256": "7cd272d4773667b7b478a65ffef293f4885e658dac8c2a909738e6ca379703a0",
+      "size": 219
+    },
+    "experiments/EXP-036/runs/EXP-036-DIAG-001/layer_summary.json": {
+      "sha256": "f4babd89da34b52e2f8d8ec318ddc594c0ea7a22507e9fd49f1bf5b01ad9cc12",
+      "size": 4091
+    },
+    "experiments/EXP-036/runs/EXP-036-DIAG-001/input_identity.json": {
+      "sha256": "8f83fc11cb7971e5fe883e89bc2f6e3d7cf920667b0efd671c87aed75a2d74e4",
+      "size": 1138
+    },
+    "experiments/EXP-036/runs/EXP-036-DIAG-001/layer-09.json": {
+      "sha256": "ea7cc4ca35d1486bd465464248a80177e567fcb75d473adb5f2fb301d914e652",
+      "size": 213
+    },
+    "experiments/EXP-036/runs/EXP-036-DIAG-001/status.json": {
+      "sha256": "2644dbb670f0bfb129fae7ed41698abf07ad48a41310cf341968791e5dce2d79",
+      "size": 113
+    },
+    "experiments/EXP-036/runs/EXP-036-DIAG-001/original_logits.npz": {
+      "sha256": "813b0033bd87ca2c693aac583270d37f0a5cd22342503f7ab41109e844a6aecf",
+      "size": 19290
+    },
+    "experiments/EXP-036/runs/EXP-036-DIAG-001/runtime_settings.json": {
+      "sha256": "735949aa22c63f477273767b6370e40b25c506bd346dfd4ef7dceed55c9b76e3",
+      "size": 201
+    },
+    "experiments/EXP-036/runs/EXP-036-DIAG-001/authorization.json": {
+      "sha256": "ed9744e7ee6dee9d0fbb78708def120d3c490eec7bc8a2746ffa5dd5b1eeabc7",
+      "size": 818
+    },
+    "experiments/EXP-036/runs/EXP-036-DIAG-001/environment.json": {
+      "sha256": "909237e0b24514da1192ffcb23a3ade0f29b38134e1b5ed6a878a21b073a1083",
+      "size": 2963
+    },
+    "experiments/EXP-036/runs/EXP-036-DIAG-001/layer-08.json": {
+      "sha256": "80154dcd1806a3247633233190e581917e73b7dfabd5fde8168fe9e93a7b475f",
+      "size": 203
+    },
+    "experiments/EXP-036/runs/EXP-036-DIAG-001/diagnostic.log": {
+      "sha256": "5e1641e4b455c25a6a5e54bb5876fc70e3053f626bb104be6871c10dc4db8877",
+      "size": 281
+    },
+    "experiments/EXP-036/runs/EXP-036-DIAG-001/original_comparison.json": {
+      "sha256": "ae750220a83bc34e6905c0504079f5f7c23028ba33259b5c0964355163612b87",
+      "size": 371
+    },
+    "experiments/EXP-036/runs/EXP-036-DIAG-001/reference_inputs_and_spikes.npz": {
+      "sha256": "38363b0895d31b4852d3d84a967caf8ba8d3127bfa44fd1a46d185b1e9421cbb",
+      "size": 120293023
+    },
+    "experiments/EXP-036/runs/EXP-036-DIAG-001/layer-03.json": {
+      "sha256": "d4568d7c8ea0cecc284c5afab1548c3389e82786633403bf81fda920f9ad8280",
+      "size": 214
+    },
+    "experiments/EXP-036/runs/EXP-036-DIAG-001/layer-06.json": {
+      "sha256": "0be6567051746ee9eb7de445315e53c599ce1eb01618d820e5219879fe63112e",
+      "size": 736
+    },
+    "experiments/EXP-036/runs/EXP-036-DIAG-001/layer-10.json": {
+      "sha256": "6571bc770d6b90ae280600d9c2b1c0c4d42cb6c6cf9059742905ac0f9679902a",
+      "size": 776
+    },
+    "experiments/EXP-036/runs/EXP-036-DIAG-001/lif_reference.json": {
+      "sha256": "23ee2d0c61fea20585f8562204bba0fb96b720d339d31e533da069194fdee94d",
+      "size": 4231
+    },
+    "experiments/EXP-036/runs/EXP-036-DIAG-001/layer-02.json": {
+      "sha256": "1ee9d507841cd6761a1c4bbeb2384aa3fea8644f393f5577b0c92d58ba4b0c82",
+      "size": 170
+    },
+    "experiments/EXP-036/runs/EXP-036-DIAG-001/worker_isolation.json": {
+      "sha256": "896ac412ce495fa2f2c50ef0fe1895d3a24ea740e4eb06e61aebf7467c9a0bb2",
+      "size": 8944
+    },
+    "experiments/EXP-036/runs/EXP-036-DIAG-001/layer-04.json": {
+      "sha256": "8c70f71a71a934a3b2a8a39f17569d78435567bbf504e4ce80317f04cc08f6b5",
+      "size": 212
+    },
+    "experiments/EXP-036/runs/EXP-036-DIAG-001/worker_result.json": {
+      "sha256": "3fd68dfe585072624f851466379379c8c7a7aa442eb58881211ba7eeb87d4c59",
+      "size": 6387
+    },
+    "experiments/EXP-036/runs/EXP-036-DIAG-001/layer-01.json": {
+      "sha256": "2961d91effb492ebce89e44f2dae664fb74745dd3c4d152107caf995fb85572f",
+      "size": 171
+    },
+    "experiments/EXP-036/runs/EXP-036-DIAG-001/budget_finished.json": {
+      "sha256": "09f0683da390be5b8c9ac8fb484ba545378bee5e9a88cf10b39af66196ab1c43",
+      "size": 310
+    },
+    "experiments/EXP-036/runs/EXP-036-DIAG-001/check-01.json": {
+      "sha256": "ff95ef5b182b0dd1ff35bad0fee3abc2f0478eceb37a4dc55bbe7ad287ca2df4",
+      "size": 5507
+    },
+    "experiments/EXP-036/runs/EXP-036-DIAG-PREP-001/diagnostic_live_ledger.json": {
+      "sha256": "0fb98f9ecbfe224385145d95153b17e605731bb9b98247b5f32491ebc69d7557",
+      "size": 365
+    }
+  },
+  "arrays": {
+    "original_logits.npz": {
+      "B1": {
+        "shape": [
+          4,
+          64,
+          10
+        ],
+        "dtype": "float32"
+      },
+      "C1": {
+        "shape": [
+          4,
+          64,
+          10
+        ],
+        "dtype": "float32"
+      }
+    },
+    "reference_inputs_and_spikes.npz": {
+      "B1_activation5_input": {
+        "shape": [
+          4,
+          64,
+          240,
+          16,
+          16
+        ],
+        "dtype": "float32"
+      },
+      "C1_activation5_input": {
+        "shape": [
+          4,
+          64,
+          240,
+          16,
+          16
+        ],
+        "dtype": "float32"
+      },
+      "B1_activation5_output": {
+        "shape": [
+          4,
+          64,
+          240,
+          16,
+          16
+        ],
+        "dtype": "float32"
+      },
+      "C1_activation5_output": {
+        "shape": [
+          4,
+          64,
+          240,
+          16,
+          16
+        ],
+        "dtype": "float32"
+      },
+      "B1_activation_fc1_input": {
+        "shape": [
+          4,
+          64,
+          1024,
+          1,
+          1
+        ],
+        "dtype": "float32"
+      },
+      "C1_activation_fc1_input": {
+        "shape": [
+          4,
+          64,
+          1024,
+          1,
+          1
+        ],
+        "dtype": "float32"
+      },
+      "B1_activation_fc1_output": {
+        "shape": [
+          4,
+          64,
+          1024,
+          1,
+          1
+        ],
+        "dtype": "float32"
+      },
+      "C1_activation_fc1_output": {
+        "shape": [
+          4,
+          64,
+          1024,
+          1,
+          1
+        ],
+        "dtype": "float32"
+      }
+    }
+  },
+  "time_error": {
+    "max_abs": 0.55828857421875,
+    "normalized": 0.02691407044144449,
+    "nonzero_count": 10
+  },
+  "mean_error": {
+    "max_abs": 0.1395721435546875,
+    "normalized": 0.006966459774920973,
+    "nonzero_count": 10
+  },
+  "logit_difference_sample_times": [
+    {
+      "time": 3,
+      "sample_id": 88
+    }
+  ],
+  "layer_records_identical": true,
+  "lif_recalculations": [
+    {
+      "group": "B1",
+      "sample_id": 92,
+      "time": 1,
+      "channel": 209,
+      "reference_h": [
+        0.6573003530502319,
+        1.0000026226043701,
+        1.055771827697754,
+        0.5864043235778809
+      ],
+      "actual_spikes": [
+        0.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "reference_matches_actual": true
+    },
+    {
+      "group": "B1",
+      "sample_id": 72,
+      "time": 3,
+      "channel": 43,
+      "reference_h": [
+        0.8543539643287659,
+        -0.4435395896434784,
+        0.28583675622940063,
+        1.0
+      ],
+      "actual_spikes": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "reference_matches_actual": true
+    },
+    {
+      "group": "B1",
+      "sample_id": 88,
+      "time": 3,
+      "channel": 231,
+      "reference_h": [
+        0.0029824269004166126,
+        0.1421290785074234,
+        0.47389963269233704,
+        0.9999972581863403
+      ],
+      "actual_spikes": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reference_matches_actual": true
+    },
+    {
+      "group": "C1",
+      "sample_id": 92,
+      "time": 1,
+      "channel": 209,
+      "reference_h": [
+        0.6573003530502319,
+        0.9999993443489075,
+        1.555772066116333,
+        0.5864020586013794
+      ],
+      "actual_spikes": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "reference_matches_actual": true
+    },
+    {
+      "group": "C1",
+      "sample_id": 72,
+      "time": 3,
+      "channel": 43,
+      "reference_h": [
+        0.854354202747345,
+        -0.44354209303855896,
+        0.28583604097366333,
+        0.9999994039535522
+      ],
+      "actual_spikes": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reference_matches_actual": true
+    },
+    {
+      "group": "C1",
+      "sample_id": 88,
+      "time": 3,
+      "channel": 231,
+      "reference_h": [
+        0.002982040634378791,
+        0.14213010668754578,
+        0.4739012122154236,
+        1.000000238418579
+      ],
+      "actual_spikes": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "reference_matches_actual": true
+    }
+  ],
+  "input_ids_match_failed_batch": true,
+  "cpu_seconds": 4.3887920000000005,
+  "wall_seconds": 4.389082228764892,
+  "limitations": "CPU read of saved logits and selected LIF inputs; full convolution tensors were not saved; offline reference membrane is not actual CUDA membrane; CPU does not include imports"
+}

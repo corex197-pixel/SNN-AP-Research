@@ -1,0 +1,43 @@
+{
+  "mode": "SYNTHETIC_CPU_COMPONENT_ONLY",
+  "tests": [
+    {
+      "name": "independent_synthetic_convolution",
+      "passed": true,
+      "actual": {
+        "strict_exact": true,
+        "synthetic_only": true
+      }
+    },
+    {
+      "name": "cross_structure_disclosure",
+      "passed": true,
+      "actual": {
+        "difference_disclosed": true,
+        "original_failed_preserved": true
+      }
+    },
+    {
+      "name": "old_or_incomplete_lock_rejected",
+      "passed": true,
+      "actual": {
+        "missing_and_old_rejected": true
+      }
+    },
+    {
+      "name": "fixed_contract",
+      "passed": true,
+      "actual": {
+        "contract_identity": "412b2399e3dd748e4e4f90ccdbf04b61fdd2dc74faf4e8be061968520eb5603b"
+      }
+    }
+  ],
+  "passed": 4,
+  "all_passed": true,
+  "cpu_seconds": 0.005805999999999867,
+  "wall_seconds": 0.06250577606260777,
+  "gpu_calls": 0,
+  "real_model_forward": 0,
+  "real_images_read": false,
+  "limitations": "component tests only; no actual supervisor, worker, Landlock, object workload, model or screening entry executed"
+}

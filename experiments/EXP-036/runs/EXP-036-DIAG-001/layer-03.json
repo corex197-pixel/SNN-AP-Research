@@ -1,0 +1,14 @@
+{
+  "status": "FINITE",
+  "shape": [
+    4,
+    64,
+    240,
+    16,
+    16
+  ],
+  "max_abs": 1.722574234008789e-05,
+  "normalized": 5.166354838121477e-06,
+  "nonzero_count": 14948832,
+  "module": "conv5_output"
+}

@@ -1,0 +1,125 @@
+{
+  "python": "3.11.9",
+  "torch": "2.4.1+cu118",
+  "torch_cuda": "11.8",
+  "cudnn_version": 90100,
+  "spikingjelly_version": "0.0.0.0.14",
+  "autocast": false,
+  "cudnn_tf32": false,
+  "matmul_tf32": false,
+  "cudnn_benchmark": false,
+  "models": {
+    "B1": {
+      "parameter_dtypes": [
+        "torch.float32"
+      ],
+      "neuron_backends": {
+        "static_conv.activation": {
+          "backend": "cupy",
+          "tau": 2.0,
+          "decay_input": true,
+          "v_threshold": 1.0,
+          "v_reset": 0.0
+        },
+        "conv1.activation": {
+          "backend": "cupy",
+          "tau": 2.0,
+          "decay_input": true,
+          "v_threshold": 1.0,
+          "v_reset": 0.0
+        },
+        "activation2": {
+          "backend": "cupy",
+          "tau": 2.0,
+          "decay_input": true,
+          "v_threshold": 1.0,
+          "v_reset": 0.0
+        },
+        "conv3.activation": {
+          "backend": "cupy",
+          "tau": 2.0,
+          "decay_input": true,
+          "v_threshold": 1.0,
+          "v_reset": 0.0
+        },
+        "conv4.activation": {
+          "backend": "cupy",
+          "tau": 2.0,
+          "decay_input": true,
+          "v_threshold": 1.0,
+          "v_reset": 0.0
+        },
+        "activation5": {
+          "backend": "cupy",
+          "tau": 2.0,
+          "decay_input": true,
+          "v_threshold": 1.0,
+          "v_reset": 0.0
+        },
+        "activation_fc1": {
+          "backend": "cupy",
+          "tau": 2.0,
+          "decay_input": true,
+          "v_threshold": 1.0,
+          "v_reset": 0.0
+        }
+      }
+    },
+    "C1": {
+      "parameter_dtypes": [
+        "torch.float32"
+      ],
+      "neuron_backends": {
+        "static_conv.activation": {
+          "backend": "cupy",
+          "tau": 2.0,
+          "decay_input": true,
+          "v_threshold": 1.0,
+          "v_reset": 0.0
+        },
+        "conv1.activation": {
+          "backend": "cupy",
+          "tau": 2.0,
+          "decay_input": true,
+          "v_threshold": 1.0,
+          "v_reset": 0.0
+        },
+        "activation2": {
+          "backend": "cupy",
+          "tau": 2.0,
+          "decay_input": true,
+          "v_threshold": 1.0,
+          "v_reset": 0.0
+        },
+        "conv3.activation": {
+          "backend": "cupy",
+          "tau": 2.0,
+          "decay_input": true,
+          "v_threshold": 1.0,
+          "v_reset": 0.0
+        },
+        "conv4.activation": {
+          "backend": "cupy",
+          "tau": 2.0,
+          "decay_input": true,
+          "v_threshold": 1.0,
+          "v_reset": 0.0
+        },
+        "activation5": {
+          "backend": "cupy",
+          "tau": 2.0,
+          "decay_input": true,
+          "v_threshold": 1.0,
+          "v_reset": 0.0
+        },
+        "activation_fc1": {
+          "backend": "cupy",
+          "tau": 2.0,
+          "decay_input": true,
+          "v_threshold": 1.0,
+          "v_reset": 0.0
+        }
+      }
+    }
+  }
+}

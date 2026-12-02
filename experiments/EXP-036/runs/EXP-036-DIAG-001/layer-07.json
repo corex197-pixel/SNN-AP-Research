@@ -1,0 +1,14 @@
+{
+  "status": "FINITE",
+  "shape": [
+    4,
+    64,
+    240,
+    8,
+    8
+  ],
+  "max_abs": 1.0,
+  "normalized": 1.0,
+  "nonzero_count": 1,
+  "module": "maxpool5_output"
+}

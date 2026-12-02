@@ -134,3 +134,7 @@ ROUND-058：原失败第二批 activation5 不一致3、activation_fc1不一致4
 ## ROUND-059
 
 ROUND-059：独立审核 SHA256 3d483ac63c2f24250ad58267116b157aa50ab3f9b318a2ad262a5d3fa4655dd8；原失败保留，固定批次诊断尚未运行。CPU 测试未覆盖完整监督及 Landlock；提前返回状态检查、未复现分支 activation_fc1 和 hook 一致性有限制。
+
+## ROUND-060
+
+ROUND-060：诊断真实完成、根因 NOT_ESTABLISHED；新合同 412b2399e3dd748e4e4f90ccdbf04b61fdd2dc74faf4e8be061968520eb5603b、组件源码 4a007b0f8ca484d3e57646ede2deb7e3cfb5c40c349dab14c0c28ffe574cfc13、CPU组件证据 eb2acb07723d8ae749b548068c6c5786cfffa62370c94a2421edc8fd0a3c5513；生产对象/筛选入口未集成、不可启动，见 INTEGRATION-002/REPORT.md。
