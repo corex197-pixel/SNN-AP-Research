@@ -294,3 +294,7 @@ ROUND-056 修复 worker 变量覆盖，v7 合成 CPU 21/21；真实 GPU 对象�
 ## ROUND-057
 
 ROUND-057：负责人认可 EXP-036 固定版本入口独立审核，批准本人交互启动一次 180 秒 GPU / 540 秒 CPU 对象准入；真实对象及筛选尚未执行。H-036 UNTESTED，PD-TKD STOPPED，理论 v0.3.3。
+
+## ROUND-058
+
+ROUND-058：EXP-036-OBJECTS-001 FAILED，C1 原第二批门控等价失败；C2 512 样本活动及 CPU 静态切片复核通过但对象准入未完成。专项诊断准备受合成测试范围限制，等待独立审核和新 GPU 授权；筛选 BLOCKED，H-036 UNTESTED，PD-TKD STOPPED，v0.3.3。

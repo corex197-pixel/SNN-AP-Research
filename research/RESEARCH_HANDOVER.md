@@ -126,3 +126,7 @@ ROUND-056：源码清单 e35b5412e71841d3867d44c6f5ab51b09035a9fc477a0560640c7ad
 ## ROUND-057
 
 ROUND-057：入口独立审核已获负责人认可并归档，entry_review.json SHA256 4b8fac4bf263db94be9f41c15f892c449e8b88aa41e53629fb8308dac25fba18；OBJECTS-001 尚未执行，授权仅限负责人交互启动一次 GPU 180 秒 / CPU 540 秒。筛选未授权，H-036 UNTESTED。
+
+## ROUND-058
+
+ROUND-058：原失败第二批 activation5 不一致3、activation_fc1不一致4；C2 102773611cc5608f3f80aaec8bc718d2e313191d5df9daf034126e2156c23ed1 静态切片通过但未准入。专项合同 6370301d1b0dc67690351db6973197a9cf422b1d96a64a7977e81ddc59cc19dc，源码清单 2ec1ea7d1264aecf4373c19f50889cc8e3b4f1fbec87844a286e039dccbc1b8b，CPU 证据 0d29140c348d5fd8e1a69ff8c2f9c1dd5bf4a785dadb7596638c33a377df19a1；GPU 诊断未执行，入口端到端未验证。

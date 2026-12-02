@@ -1,0 +1,29 @@
+{
+  "scope": "ROUND-058 fixed failed batch diagnostic and inherited production manifest",
+  "sources": [
+    {
+      "path": "experiments/ROUND-058/audit.py",
+      "sha256": "6ff12ed0718a7bf4d5d0751e1dec340326d937361cc9336db12e37779f140f3b"
+    },
+    {
+      "path": "experiments/ROUND-058/diagnostic.py",
+      "sha256": "50b8e45e088820b414ec3f08c5a44b02b2bba05094dd099615c038e2596f1eaa"
+    },
+    {
+      "path": "experiments/ROUND-058/worker.py",
+      "sha256": "ba56515862dee5f4090390bcb4911ae5b76c11d67c1b6c7af31d7329674a80b8"
+    },
+    {
+      "path": "experiments/ROUND-058/supervisor.py",
+      "sha256": "8d36bba4c97143a5ce9a97b2cee9ac4538cce24bea1321c580fb56f40f2b2783"
+    },
+    {
+      "path": "experiments/ROUND-058/cpu_tests.py",
+      "sha256": "b81a5bd15783930b7f8c19be0dec1f7c573e0ec52ac3a433fb6272ec5a8c6afb"
+    },
+    {
+      "path": "experiments/EXP-036/runs/EXP-036-INTEGRATION-001/source_manifest_v7.json",
+      "sha256": "e35b5412e71841d3867d44c6f5ab51b09035a9fc477a0560640c7ad654fa40e1"
+    }
+  ]
+}

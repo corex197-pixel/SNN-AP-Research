@@ -1,0 +1,43 @@
+{
+  "mode": "SYNTHETIC_CPU_ONLY",
+  "checks": [
+    {
+      "name": "reference_lif",
+      "passed": true,
+      "actual": {
+        "expected_reference_sequence": true,
+        "synthetic": true
+      }
+    },
+    {
+      "name": "finite_and_shape",
+      "passed": true,
+      "actual": {
+        "finite_nonfinite_shape": true
+      }
+    },
+    {
+      "name": "direct_worker_denied",
+      "passed": true,
+      "actual": {
+        "direct_worker_rejected": true,
+        "exit_code": 1
+      }
+    },
+    {
+      "name": "fixed_failed_batch",
+      "passed": true,
+      "actual": {
+        "failed_sample_identity": true,
+        "threshold_unchanged": true
+      }
+    }
+  ],
+  "all_passed": true,
+  "real_model_forward": 0,
+  "real_image_reads": 0,
+  "gpu_calls": 0,
+  "cpu_seconds_self": 0.0034090000000001064,
+  "wall_seconds": 0.08316848799586296,
+  "limitations": "does not execute real production worker, Landlock chain, supervisor remote authorization, GPU workload or model forwards; child process CPU excluded"
+}

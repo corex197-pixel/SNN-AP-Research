@@ -1,0 +1,5 @@
+{
+  "status": "FAILED",
+  "error": "ValueError('object mismatch C1 batch 1')",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/hym/keyan1/experiments/ROUND-054/worker.py\", line 78, in <module>\n    try:run(sys.argv[1],sys.argv[2],stage,backend)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/hym/keyan1/experiments/ROUND-054/worker.py\", line 65, in run\n    try:result=backend(dataset,plan,out,refs,lambda:None,emit) if stage=='objects' else backend(dataset,plan,out,refs,lambda:None)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/hym/keyan1/experiments/ROUND-054/object_workload.py\", line 85, in run\n    if not finite or not binary or norm>1e-5 or mean_norm>1e-5 or mm5 or mm1 or not repeat:raise ValueError('object mismatch '+g+' batch '+str(j))\n                                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: object mismatch C1 batch 1\n"
+}

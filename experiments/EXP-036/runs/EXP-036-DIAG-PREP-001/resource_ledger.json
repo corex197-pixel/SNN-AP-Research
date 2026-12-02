@@ -1,0 +1,16 @@
+{
+  "round": "ROUND-058",
+  "cpu_budget_seconds": 300,
+  "measured_audit_cpu_seconds": 2.2795970000000003,
+  "cpu_tests_process_self_seconds": [
+    0.0034090000000001064,
+    0.0030530000000000834
+  ],
+  "limitations": "audit includes CPU static load and hashing after imports; tests exclude child CPU; shell, Git, imports, reproduction, other hashing and short/reaped descendants are not fully measured; exact total and remaining budget unknown",
+  "historical_failed_gpu_wall_seconds": 17.819749746005982,
+  "historical_failed_measured_cpu_seconds": 44.922397,
+  "earlier_gpu_rejection_cpu": "UNMEASURED_NOT_ZERO",
+  "round058_gpu_seconds": 0,
+  "real_model_forward": 0,
+  "real_images_read": false
+}

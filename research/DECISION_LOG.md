@@ -229,3 +229,7 @@ DEC-056 REPAIR — MINIMAL BUGFIX：将固定模型身份与训练 ID 分开，�
 ## ROUND-057
 
 DEC-057 IMPLEMENT + GPU OBJECT PREFLIGHT：接受有限范围入口独立审核；负责人单独交互启动固定对象准入；筛选未授权。
+
+## ROUND-058
+
+DEC-058 ARCHIVE + TARGETED DIAGNOSE：保存对象失败、C2 活动和静态身份；固定原失败批次专项诊断，不放宽合同，不自动筛选。
