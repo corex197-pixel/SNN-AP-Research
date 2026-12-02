@@ -1,0 +1,8 @@
+{
+  "name": "physical_slices_buffers_effective_weights_masks_and_indices",
+  "status": "PASSED",
+  "actual": {
+    "fixture": "SYNTHETIC_ONLY",
+    "real_model_calls": 0
+  }
+}

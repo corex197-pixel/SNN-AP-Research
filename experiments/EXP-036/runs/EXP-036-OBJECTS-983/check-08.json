@@ -1,0 +1,8 @@
+{
+  "name": "fp32_finite_binary_state_and_zero_manual_updates",
+  "status": "PASSED",
+  "actual": {
+    "fixture": "SYNTHETIC_ONLY",
+    "real_model_calls": 0
+  }
+}

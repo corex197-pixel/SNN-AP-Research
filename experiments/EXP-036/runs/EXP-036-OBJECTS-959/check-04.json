@@ -1,0 +1,8 @@
+{
+  "name": "structure_neuron_configuration_and_references",
+  "status": "PASSED",
+  "actual": {
+    "fixture": "SYNTHETIC_ONLY",
+    "real_model_calls": 0
+  }
+}

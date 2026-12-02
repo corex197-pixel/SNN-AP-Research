@@ -45,5 +45,17 @@ def verify_control(out,stage):
  except (KeyError,ValueError,OSError) as e:raise PermissionError('supervisor control channel required') from e
  return True
 if __name__=='__main__':
- # Fail closed until the revised supervisor and both object/screen admission validators are integrated.
- raise SystemExit('ROUND060_INCOMPLETE: supervisor and evidence integration required')
+ if len(sys.argv)!=4 or sys.argv[3]!='objects':raise SystemExit('object-only worker; screen refused')
+ out,rid,stage=sys.argv[1:]
+ try:
+  verify_control(out,stage);protected_c2_files()
+  # Copy only immutable metadata, never a model checkpoint or the historical ledger.
+  for name in ('C2_activity.json','candidate_models.json'):
+   dest=Path(out)/name
+   with (C2DIR/name).open('rb') as src,dest.open('xb') as target:target.write(src.read())
+  run_confined(out,rid,stage,workload.run)
+ except BaseException as e:
+  import traceback
+  path=Path(out)/'failure.json'
+  if not path.exists():production.write(path,{'status':'FAILED','error':repr(e),'traceback':traceback.format_exc()})
+  raise

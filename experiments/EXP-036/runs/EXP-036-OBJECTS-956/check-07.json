@@ -1,0 +1,8 @@
+{
+  "name": "same_model_logits_and_spikes_repeatability_reset",
+  "status": "PASSED",
+  "actual": {
+    "fixture": "SYNTHETIC_ONLY",
+    "real_model_calls": 0
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "round": "ROUND-061",
+  "new_cpu_budget_seconds": 300,
+  "previous_round060_measured_cpu_subtotal_seconds": 123.757585,
+  "round061_test_process_measured_cpu_subtotal_seconds": 270.398696,
+  "test_runs": [
+    {
+      "file": "cpu_entry_round061.json",
+      "passed": 10,
+      "total": 11,
+      "measured_cpu_seconds": 20.925566
+    },
+    {
+      "file": "cpu_entry_round061_v2.json",
+      "passed": 11,
+      "total": 11,
+      "measured_cpu_seconds": 20.62274
+    },
+    {
+      "file": "cpu_entry_round061_v3.json",
+      "passed": 12,
+      "total": 12,
+      "measured_cpu_seconds": 24.74327
+    },
+    {
+      "file": "cpu_entry_round061_v4.json",
+      "passed": 13,
+      "total": 13,
+      "measured_cpu_seconds": 25.405138
+    },
+    {
+      "file": "cpu_entry_round061_v5.json",
+      "passed": 16,
+      "total": 16,
+      "measured_cpu_seconds": 25.129234
+    },
+    {
+      "file": "cpu_entry_round061_v6.json",
+      "passed": 16,
+      "total": 16,
+      "measured_cpu_seconds": 26.101656
+    },
+    {
+      "file": "cpu_entry_round061_v7.json",
+      "passed": 16,
+      "total": 16,
+      "measured_cpu_seconds": 25.459326
+    },
+    {
+      "file": "cpu_entry_round061_v8.json",
+      "passed": 16,
+      "total": 16,
+      "measured_cpu_seconds": 25.433743999999997
+    },
+    {
+      "file": "cpu_entry_round061_v9.json",
+      "passed": 17,
+      "total": 17,
+      "measured_cpu_seconds": 25.498818999999997
+    },
+    {
+      "file": "cpu_entry_round061_v10.json",
+      "passed": 16,
+      "total": 17,
+      "measured_cpu_seconds": 25.453357999999998
+    },
+    {
+      "file": "cpu_entry_round061_v11.json",
+      "passed": 17,
+      "total": 17,
+      "measured_cpu_seconds": 25.625845
+    }
+  ],
+  "limitations": "self and waited children as recorded; imports before measurement, standalone object fixture attempts, shell, Git, hashing, short/reaped descendants may be excluded; exact total and remaining budget cannot be established",
+  "gpu_calls": 0,
+  "real_model_forward": 0,
+  "real_dataset_images_or_labels_read": false
+}

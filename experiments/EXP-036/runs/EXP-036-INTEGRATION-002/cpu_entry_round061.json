@@ -1,0 +1,106 @@
+{
+  "mode": "SYNTHETIC_CPU_OBJECT_SUPERVISOR",
+  "source_sha256": "f4d9a2cb6dd1f78f12172a9425a6a2578cb82c8ba06501f9cb14bd4d18b94b59",
+  "tests": [
+    {
+      "name": "fixed_identity",
+      "passed": true,
+      "actual": {
+        "fixed_identity_verified": true,
+        "source_sha256": "f4d9a2cb6dd1f78f12172a9425a6a2578cb82c8ba06501f9cb14bd4d18b94b59"
+      }
+    },
+    {
+      "name": "missing_independent_review",
+      "passed": true,
+      "actual": {
+        "missing_review_rejected": true
+      }
+    },
+    {
+      "name": "human_authorization_missing",
+      "passed": true,
+      "actual": {
+        "reason": "human authorization missing"
+      }
+    },
+    {
+      "name": "fixed_model_tampering",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "reason": "candidate identity mismatch"
+      }
+    },
+    {
+      "name": "budget_conflict",
+      "passed": true,
+      "actual": {
+        "reason": "cumulative budget conflict"
+      }
+    },
+    {
+      "name": "direct_worker_refused",
+      "passed": true,
+      "actual": {
+        "direct_worker_rejected": true
+      }
+    },
+    {
+      "name": "screen_refused",
+      "passed": true,
+      "actual": {
+        "screen_rejected": true
+      }
+    },
+    {
+      "name": "synthetic_positive_supervisor",
+      "passed": false,
+      "error": "RuntimeError('stage failed; no automatic retry')"
+    },
+    {
+      "name": "abnormal_exit",
+      "passed": true,
+      "actual": {
+        "no_lock": true,
+        "budget": {
+          "exit_code": 7,
+          "timeout": null,
+          "gpu_wall_seconds": 0.30534381000325084,
+          "measured_cpu_seconds": 1.0297780000000012,
+          "limitations": "CPU polling can miss short or reaped descendants"
+        }
+      }
+    },
+    {
+      "name": "timeout",
+      "passed": true,
+      "actual": {
+        "no_lock": true,
+        "budget": {
+          "exit_code": -15,
+          "timeout": "gpu_wall",
+          "gpu_wall_seconds": 1.1880572740919888,
+          "measured_cpu_seconds": 1.158157999999999,
+          "limitations": "CPU polling can miss short or reaped descendants"
+        }
+      }
+    },
+    {
+      "name": "synthetic_lock_refused",
+      "passed": true,
+      "actual": {
+        "synthetic_rejected": true
+      }
+    }
+  ],
+  "all_passed": false,
+  "passed": 10,
+  "gpu_calls": 0,
+  "real_model_forward": 0,
+  "real_images_read": false,
+  "cpu_seconds_self": 7.683421000000001,
+  "cpu_seconds_waited_children": 13.242144999999999,
+  "wall_seconds": 20.714807747863233,
+  "limitations": "human/remote/GPU and object math are substitutes; actual supervisor and Landlock synthetic worker executed; no real candidate lock or GPU numerical checks; cpu may miss uncounted short descendants"
+}

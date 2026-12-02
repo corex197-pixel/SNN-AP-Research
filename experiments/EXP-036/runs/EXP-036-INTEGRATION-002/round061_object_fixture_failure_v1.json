@@ -1,0 +1,8 @@
+{
+  "mode": "SYNTHETIC_CPU_OBJECT_WORKLOAD",
+  "exit_code": 1,
+  "error": "ValueError: invalid sample ID set",
+  "cause": "synthetic dataset provided only D_cal plus D_screen rather than required 45000 unique training IDs",
+  "real_model_forward": 0,
+  "gpu_calls": 0
+}

@@ -1,0 +1,125 @@
+{
+  "mode": "SYNTHETIC_CPU_OBJECT_SUPERVISOR",
+  "source_sha256": "50e2394b55ff2317c812cd5d89fa40bf62bfdf468e0465ed6bd2959725bfb255",
+  "tests": [
+    {
+      "name": "actual_object_synthetic",
+      "passed": true,
+      "actual": {
+        "synthetic_model_only": true,
+        "actual_object_workload_called": true,
+        "object_checks_emitted": 9,
+        "full_512_each": true,
+        "no_gpu": true,
+        "no_real_model_forward": true
+      }
+    },
+    {
+      "name": "fixed_identity",
+      "passed": true,
+      "actual": {
+        "fixed_identity_verified": true,
+        "source_sha256": "50e2394b55ff2317c812cd5d89fa40bf62bfdf468e0465ed6bd2959725bfb255"
+      }
+    },
+    {
+      "name": "missing_independent_review",
+      "passed": true,
+      "actual": {
+        "missing_review_rejected": true
+      }
+    },
+    {
+      "name": "human_authorization_missing",
+      "passed": true,
+      "actual": {
+        "reason": "human authorization missing"
+      }
+    },
+    {
+      "name": "fixed_model_tampering",
+      "passed": true,
+      "actual": {
+        "rejected": true,
+        "reason": "candidate identity mismatch"
+      }
+    },
+    {
+      "name": "budget_conflict",
+      "passed": true,
+      "actual": {
+        "reason": "cumulative budget conflict"
+      }
+    },
+    {
+      "name": "direct_worker_refused",
+      "passed": true,
+      "actual": {
+        "direct_worker_rejected": true
+      }
+    },
+    {
+      "name": "screen_refused",
+      "passed": true,
+      "actual": {
+        "screen_rejected": true
+      }
+    },
+    {
+      "name": "synthetic_positive_supervisor",
+      "passed": true,
+      "actual": {
+        "actual_supervisor": true,
+        "confined_worker": true,
+        "four_workers": 4,
+        "checks": 10,
+        "synthetic_only": true,
+        "real_lock_created": false
+      }
+    },
+    {
+      "name": "abnormal_exit",
+      "passed": true,
+      "actual": {
+        "no_lock": true,
+        "budget": {
+          "exit_code": 7,
+          "timeout": null,
+          "gpu_wall_seconds": 0.3005415890365839,
+          "measured_cpu_seconds": 1.0142619999999996,
+          "limitations": "CPU polling can miss short or reaped descendants"
+        }
+      }
+    },
+    {
+      "name": "timeout",
+      "passed": true,
+      "actual": {
+        "no_lock": true,
+        "budget": {
+          "exit_code": -15,
+          "timeout": "gpu_wall",
+          "gpu_wall_seconds": 1.2126773451454937,
+          "measured_cpu_seconds": 1.1777090000000001,
+          "limitations": "CPU polling can miss short or reaped descendants"
+        }
+      }
+    },
+    {
+      "name": "synthetic_lock_refused",
+      "passed": true,
+      "actual": {
+        "synthetic_rejected": true
+      }
+    }
+  ],
+  "all_passed": true,
+  "passed": 12,
+  "gpu_calls": 0,
+  "real_model_forward": 0,
+  "real_images_read": false,
+  "cpu_seconds_self": 7.662757,
+  "cpu_seconds_waited_children": 17.080513,
+  "wall_seconds": 24.90135486703366,
+  "limitations": "human/remote/GPU and object math are substitutes; actual supervisor and Landlock synthetic worker executed; no real candidate lock or GPU numerical checks; cpu may miss uncounted short descendants"
+}

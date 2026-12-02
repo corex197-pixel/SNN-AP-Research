@@ -1,0 +1,3 @@
+# ROUND-061 — DEC-061 REPAIR + STAGEWISE INTEGRATION
+
+用户仅批准对象专用生产链及合成 CPU 验收，独立 CPU 预算300秒；禁止GPU、真实模型计算及真实图像标签访问。对象入口 CPU_OBJECT_ENTRY_READY_PENDING_REVIEW，真实对象未运行，screen仍BLOCKED；详细测试及局限见 experiments/EXP-036/runs/EXP-036-INTEGRATION-002/ROUND-061-REPORT.md。

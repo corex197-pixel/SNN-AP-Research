@@ -1,0 +1,8 @@
+{
+  "name": "fixed_identities_history_protection",
+  "status": "PASSED",
+  "actual": {
+    "fixture": "SYNTHETIC_ONLY",
+    "real_model_calls": 0
+  }
+}

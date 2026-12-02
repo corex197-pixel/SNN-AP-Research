@@ -1,0 +1,8 @@
+{
+  "name": "upstream_same_batch_exact_batch_01",
+  "status": "PASSED",
+  "actual": {
+    "fixture": "SYNTHETIC_ONLY",
+    "real_model_calls": 0
+  }
+}

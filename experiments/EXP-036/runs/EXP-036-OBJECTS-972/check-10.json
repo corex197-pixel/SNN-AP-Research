@@ -1,0 +1,8 @@
+{
+  "name": "sop_reference_C1_C2_64_20",
+  "status": "PASSED",
+  "actual": {
+    "fixture": "SYNTHETIC_ONLY",
+    "real_model_calls": 0
+  }
+}

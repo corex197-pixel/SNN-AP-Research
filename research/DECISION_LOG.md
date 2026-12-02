@@ -245,3 +245,7 @@ DEC-060 REFINE + RESUME OBJECT ADMISSION：保留原失败，固定事后前瞻�
 ## ROUND-060 续执行
 
 DEC-060 续执行：原预算累计、原合同不变；部分 CPU 适配未达到 CPU_OBJECT_ENTRY_READY_PENDING_REVIEW。
+
+## ROUND-061
+
+DEC-061 REPAIR + STAGEWISE INTEGRATION：仅实现对象专用入口并完成限定范围CPU验收；筛选入口不在本轮，需后续独立决策。
