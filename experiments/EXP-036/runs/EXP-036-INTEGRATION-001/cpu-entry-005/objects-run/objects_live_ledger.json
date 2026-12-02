@@ -1,0 +1,10 @@
+{
+  "state": "FINISHED",
+  "stage": "objects",
+  "run_id": "EXP-036-OBJECTS-995",
+  "exit_code": 0,
+  "timeout": null,
+  "gpu_wall_seconds": 4.218630655203015,
+  "measured_cpu_seconds": 6.337287000000001,
+  "limitations": "CPU polling can miss short or reaped descendants"
+}

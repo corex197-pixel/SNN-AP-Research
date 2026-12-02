@@ -217,3 +217,7 @@ DEC-053 — IMPLEMENT + SCREEN（仅阶段 A）：负责人批准固定 B1、con
 ## ROUND-054
 
 DEC-054 — REPAIR + INTEGRATE：负责人批准 900 秒 CPU、GPU 0；真实两阶段代码及 v4 CPU 15 项回归完成。真实 GPU 诊断、C2 和性能结果未执行，须独立审查及新授权。
+
+## ROUND-055
+
+DEC-055 REPAIR — TARGETED PATCH：限定 CPU 修复导入冲突、模型清单身份及 SOP 后状态保护；保留 ROUND-054 证据，未执行真实 GPU。

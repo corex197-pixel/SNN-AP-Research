@@ -72,7 +72,7 @@ def run(dataset,ids,out,objects,guard):
   if paired is None:paired=order
   if order!=paired:raise ValueError('sample pairing differs')
   if sha(paths[g])!=file_before[g]:raise ValueError('model file changed '+g)
-  v.update(group=g,identity=ident,persistent_state_unchanged=True,wall_seconds=time.monotonic()-start,peak_allocated_bytes=torch.cuda.max_memory_allocated(),peak_reserved_bytes=torch.cuda.max_memory_reserved());d=out/('group-'+g);d.mkdir(exist_ok=False)
+  v.update(group=g,identity=ident,parameter_dtypes=sorted({str(x.dtype) for x in m.parameters()}),neuron_backends={n:str(getattr(x.activation,'backend','UNKNOWN')) for n,x in m.named_modules() if isinstance(x,SparseNeuron)},persistent_state_unchanged=True,wall_seconds=time.monotonic()-start,peak_allocated_bytes=torch.cuda.max_memory_allocated(),peak_reserved_bytes=torch.cuda.max_memory_reserved());d=out/('group-'+g);d.mkdir(exist_ok=False)
   with (d/'per_sample.csv').open('x',newline='') as f:
    w=csv.DictWriter(f,fieldnames=['sample_id','label','prediction','correct','ce'],lineterminator='\n');w.writeheader();w.writerows(rows);f.flush();os.fsync(f.fileno())
   save(d/'metrics.json',v);save(d/'COMPLETE.json',{'group':g,'samples':len(rows),'status':'GROUP_COMPLETED'});summaries[g]=v;del m;torch.cuda.empty_cache()

@@ -1,0 +1,13 @@
+{
+  "kind": "CPU_REAL_PRODUCTION_IMPORT_REPRODUCTION",
+  "order": [
+    "ROUND-054/screen_workload",
+    "ROUND-040/diagnostic.EvalTrain"
+  ],
+  "resolved_metrics": "/home/hym/keyan1/experiments/ROUND-054/metrics.py",
+  "exit_code": 1,
+  "actual_error": "ImportError: cannot import name 'compare' from 'metrics' (/home/hym/keyan1/experiments/ROUND-054/metrics.py)",
+  "gpu_calls": 0,
+  "real_images": 0,
+  "real_model_forward": 0
+}

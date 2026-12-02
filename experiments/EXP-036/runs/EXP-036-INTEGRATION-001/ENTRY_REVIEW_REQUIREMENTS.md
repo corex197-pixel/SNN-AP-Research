@@ -1,6 +1,6 @@
 # EXP-036 真实阶段执行与独立审核要求
 
-当前无独立审核文件，以下是未来审核字段要求，不能自行伪造通过记录。源入口审核文件路径 `experiments/EXP-036/runs/EXP-036-INTEGRATION-001/entry_review.json`，要求 `status=INDEPENDENT_REVIEW_PASSED`，`source_sha256=02635df3e029405655f974de567fa02566d99bed055bca645889b08dfbcf88a5`，`contract_sha256=1694f9ee22594feaf5fb6b5d41df313fb530cdee3d35ee8ddf915ffd6411a73d`，`cpu_sha256=b1091a64706b20ea4ac33b858788cd0991fb2d7f7684d1d261d5f18fc6ac5391`，非空 `reviewer_statement`、`review_date_utc`。理论研究员需审查真实源码、CPU 测试与覆盖边界。真实审查文件须纳入远程分支 HEAD；本轮提交不包含该文件。
+当前无独立审核文件，以下是未来审核字段要求，不能自行伪造通过记录。源入口审核文件路径 `experiments/EXP-036/runs/EXP-036-INTEGRATION-001/entry_review.json`，要求 `status=INDEPENDENT_REVIEW_PASSED`，`source_sha256=e58619dbda17f5ae85fdbdf68ba09f25034f3a65002cbc88cdfc7b14208191a4`，`contract_sha256=1694f9ee22594feaf5fb6b5d41df313fb530cdee3d35ee8ddf915ffd6411a73d`，`cpu_sha256=a8244c05b2e583e735bd2cfbcc07ea364fabc3960a0551b8a89ef8af6376ef7d`，非空 `reviewer_statement`、`review_date_utc`。理论研究员需审查真实源码、CPU 测试与覆盖边界。真实审查文件须纳入远程分支 HEAD；本轮提交不包含该文件。
 
 仅在新资源授权和真实审核文件远程同步后，由科研负责人在服务器交互终端启动对象阶段（数值参数必须使用实际批准的预算）：
 
@@ -19,3 +19,5 @@
 筛选挑战在上述顺序的 ENTRY_REVIEW_SHA256 之后追加 `<OBJECT_LOCK_SHA256> <OBJECT_REVIEW_SHA256> <C2_SHA256>`，再跟 GPU UUID 和预算。对象和筛选实际 GPU 墙钟加各自批准上限不得超原建议总计 300 秒，CPU 计量加各自批准上限不得超 900 秒；未使用预算不因重新连接重置。监督器同时要求 RTX4090、至少 16 GiB 空闲显存、利用率低于 20% 和 3 GiB 磁盘。
 
 建议审核时可考虑对象阶段 GPU 180 秒/CPU 540 秒、筛选阶段 GPU 120 秒/CPU 360 秒作为两阶段合计 300/900 的分配示例；尚无真实 GPU 基准，尤其 84 样本逐层 SOP 独立整数参考和 512 样本重复前向的成本未知，不能保证足够，须新授权及资源审查；失败不自动扩大。预算例子不构成授权。CPU 计量可能漏短进程及已回收后代，需继续披露。
+
+ROUND-055：审核上述 v5 清单、20 项合成 CPU 证据及数据适配、B0/B1/B2 清单绑定和 SOP 后状态保护；前述 SHA 更新不构成独立审核通过。原合同及历史证据未改。

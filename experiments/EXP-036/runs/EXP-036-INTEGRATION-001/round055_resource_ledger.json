@@ -1,0 +1,10 @@
+{
+  "round": "ROUND-055",
+  "cpu_budget_seconds": 300,
+  "measured_test_cpu_seconds": 22.643717000000002,
+  "previous_round054_measured_test_cpu_seconds": 75.339485,
+  "limitations": "v5 test self and waited child CPU only; initial reproduction, imports, shell, Git, hashing and short or reaped descendants incompletely counted; exact cumulative CPU and remaining budget unknown",
+  "gpu_seconds": 0,
+  "real_model_forward": 0,
+  "real_images_read": false
+}
