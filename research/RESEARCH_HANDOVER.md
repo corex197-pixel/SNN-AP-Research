@@ -122,3 +122,7 @@ ROUND-055：v5 源码 e58619dbda17f5ae85fdbdf68ba09f25034f3a65002cbc88cdfc7b1420
 ## ROUND-056
 
 ROUND-056：源码清单 e35b5412e71841d3867d44c6f5ab51b09035a9fc477a0560640c7ad654fa40e1，CPU 证据 8838fce13f0ef98f71854c90c6065657d929dd5880f5e4972c95f84ec41b2eef；v7 合成 21/21。真实对象和筛选未运行，独立审核待完成。
+
+## ROUND-057
+
+ROUND-057：入口独立审核已获负责人认可并归档，entry_review.json SHA256 4b8fac4bf263db94be9f41c15f892c449e8b88aa41e53629fb8308dac25fba18；OBJECTS-001 尚未执行，授权仅限负责人交互启动一次 GPU 180 秒 / CPU 540 秒。筛选未授权，H-036 UNTESTED。

@@ -1,0 +1,11 @@
+{
+  "status": "INDEPENDENT_REVIEW_PASSED",
+  "source_sha256": "e35b5412e71841d3867d44c6f5ab51b09035a9fc477a0560640c7ad654fa40e1",
+  "contract_sha256": "1694f9ee22594feaf5fb6b5d41df313fb530cdee3d35ee8ddf915ffd6411a73d",
+  "cpu_sha256": "8838fce13f0ef98f71854c90c6065657d929dd5880f5e4972c95f84ec41b2eef",
+  "reviewed_commit": "25dc40574447c1573995a2cdca98d33d78e09c65",
+  "review_date_utc": "2026-12-02",
+  "reviewer_statement": "理论研究员声明已访问 GitHub，审查 ROUND-056 固定提交的生产 worker、supervisor、修复差异、v7 CPU 测试实现及原始证据、对象合同和源码清单变化。确认合成列表复现变量覆盖 TypeError，worker 分离 fixed_models 与 train_ids，身份检查收到字典；production_data_control_flow 经实际 worker.run 的真实数据分支控制流、ID 校验、确定性适配及模型身份检查，到达合成工作负载边界，并拒绝错误 ID、类型和清单；v7 合成 CPU 21/21；v5 至 v7 清单仅 worker、supervisor 和两份新增测试文件发生身份变化；对象合同与 C1 固定身份不变；有限差异审查未发现继续阻塞对象阶段的明确工程缺陷。该审核仅涵盖固定版本生产源码和 CPU 工程准备，不表示真实 GPU 对象检查通过或 C2 有效，不授权性能筛选或训练。理论研究员未在服务器直接运行代码、重做 CPU 测试、直接读取大型权重或逐项重新计算全部 151 项源码哈希；服务器原始身份及运行证据由已有记录和真实启动入口核验。科研负责人在 ROUND-057 明确认可上述范围。",
+  "recorded_utc": "2026-12-02T11:37:56.685450+00:00",
+  "scope": "EXP-036 fixed-version production source and CPU engineering preparation; GPU object checks pending"
+}
