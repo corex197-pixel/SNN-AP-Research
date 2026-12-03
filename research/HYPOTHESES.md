@@ -102,3 +102,7 @@ H-033 CONTRADICTED：仅限 EXP-035 固定模型、单训练种子及原联合�
 ## ROUND-053
 
 Q-018 / H-036：固定 B1、conv5 16/256 真实结构删除的探索性筛选；至少一候选同时满足 18754372 参数、相对 B1 SOP 降低至少 1%、准确率下降不超过 0.5 pp 及准入通过。H-036 UNTESTED；该条件不推断独立测试、恢复训练或跨种子稳定性。
+
+## ROUND-065
+
+ROUND-065 / DEC-065 CONTINUE + SCREEN CLOSURE：EXP-036-SCREEN-001 COMPLETED；真实5组4096训练来源样本结果及身份离线复核通过，C1/C2原数值门槛PASS，按既定顺序首选C2。H-036 UNTESTED；理论研究员拟在完整原始证据独立复核后作限定范围判定。C3仅为从固定C2开始的局部CE恢复静态提案，尚未获工程或训练授权。OBJECTS-001 FAILED、OBJECTS-002 COMPLETED，root cause NOT_ESTABLISHED；PD-TKD STOPPED，v0.3.3。

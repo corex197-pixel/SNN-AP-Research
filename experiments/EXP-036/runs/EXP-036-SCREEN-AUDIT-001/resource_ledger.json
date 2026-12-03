@@ -1,0 +1,14 @@
+{
+  "round": "ROUND-065",
+  "cpu_budget_seconds": 120,
+  "measured_audit_self_seconds": 1.260907,
+  "measured_comparison_self_seconds": 0.0007080000000000055,
+  "measured_subtotal_seconds": 1.261615,
+  "limitations": "Only Python audit and comparison self-process CPU measured; imports before timer, file access from other commands, Git, shell and short subprocesses not fully counted; exact CPU total unavailable. Past resource records retained.",
+  "new_gpu_calls": 0,
+  "real_model_forward": 0,
+  "real_training_epochs": 0,
+  "raw_dataset_images_or_labels_read": false,
+  "previous_screen_gpu_wall_seconds": 56.906509491149336,
+  "previous_screen_measured_cpu_seconds": 81.68598
+}

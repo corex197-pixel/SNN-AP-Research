@@ -1,0 +1,55 @@
+{
+  "accuracy": 0.9951171875,
+  "CE": 0.03801359183536986,
+  "SOP_sample_weighted": 78593559.40673828,
+  "SOP_author": 78593559.40673828,
+  "samples": 4096,
+  "correct_count": 4076,
+  "FR_global": 0.049658251230476055,
+  "layer_FR": {
+    "static_conv.activation": 0.06012550997547805,
+    "conv1.activation": 0.053687065141275525,
+    "activation2": 0.024785838089883327,
+    "conv3.activation": 0.06920792534947395,
+    "conv4.activation": 0.06181784439831972,
+    "activation5": 0.057123723439872265,
+    "activation_fc1": 0.19881808757781982
+  },
+  "layer_sops": {
+    "conv1.conv": 18236522.0625,
+    "conv2": 15679522.546875,
+    "conv3.conv": 6255307.9609375,
+    "conv4.conv": 16904362.6875,
+    "conv5": 13792121.546875,
+    "fc1": 7644366.671875,
+    "fc2": 81355.93017578125
+  },
+  "parameter_count": 19839844,
+  "effective_nonzero": 16062942,
+  "weight_total": 19835648,
+  "effective_nonzero_scope": "SparseConv2d masks only",
+  "group": "B1",
+  "identity": {
+    "group": "B1",
+    "path": "/home/hym/keyan1/experiments/EXP-026/models/50-R1.pth",
+    "sha256": "21ad97345e5e738417dd4d0d43439e4cf437c8d171fc4a7acdeec5f827200c3c",
+    "parameters": 19839844,
+    "epoch": null
+  },
+  "parameter_dtypes": [
+    "torch.float32"
+  ],
+  "neuron_backends": {
+    "static_conv.activation": "cupy",
+    "conv1.activation": "cupy",
+    "activation2": "cupy",
+    "conv3.activation": "cupy",
+    "conv4.activation": "cupy",
+    "activation5": "cupy",
+    "activation_fc1": "cupy"
+  },
+  "persistent_state_unchanged": true,
+  "wall_seconds": 8.9801679039374,
+  "peak_allocated_bytes": 5453624320,
+  "peak_reserved_bytes": 6138363904
+}

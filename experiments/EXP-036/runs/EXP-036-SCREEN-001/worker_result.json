@@ -1,0 +1,16 @@
+{
+  "backend": "run",
+  "synthetic": false,
+  "records": [],
+  "result": {
+    "status": "SCREEN_COMPLETED",
+    "groups": [
+      "B0",
+      "B1",
+      "B2",
+      "C1",
+      "C2"
+    ],
+    "no_validation": true
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "experiments/EXP-036/runs/EXP-036-SCREEN-001/authorization.json": {
+    "sha256": "819be5cffe1389afa86026e1e2ecdbe1729a699d677366e078c41410f9e94e1b",
+    "bytes": 2158
+  },
+  "experiments/EXP-036/runs/EXP-036-SCREEN-001/budget_finished.json": {
+    "sha256": "f66cbcf6d70adfe3678d0735182fefa922d078e7308821213d410fb7213c4835",
+    "bytes": 186
+  },
+  "experiments/EXP-036/runs/EXP-036-SCREEN-001/group-B0/COMPLETE.json": {
+    "sha256": "b4cedaa66b9e36413021118316ad3ce9acc1aa9ec8291c4cd97f5ceb39716380",
+    "bytes": 69
+  },
+  "experiments/EXP-036/runs/EXP-036-SCREEN-001/group-B0/metrics.json": {
+    "sha256": "66d9b7442fdcc706dcc7d336b02a8cce903656bd4cde6d93caf36f1b2910a97b",
+    "bytes": 1668
+  },
+  "experiments/EXP-036/runs/EXP-036-SCREEN-001/group-B0/per_sample.csv": {
+    "sha256": "9ea904c2edeab809d78e278f2de6c36d997ca969453646f1d1cb9200efb08a82",
+    "bytes": 127633
+  },
+  "experiments/EXP-036/runs/EXP-036-SCREEN-001/group-B1/COMPLETE.json": {
+    "sha256": "1ce31b1ce48964ddc3104d62d3d96fc8d5b7f1b4003bb9da8b71656fc2de9d98",
+    "bytes": 69
+  },
+  "experiments/EXP-036/runs/EXP-036-SCREEN-001/group-B1/metrics.json": {
+    "sha256": "b094ae0647995ad3687f4c4b21086a2f4a74eabd59747ac3286452901a128be4",
+    "bytes": 1635
+  },
+  "experiments/EXP-036/runs/EXP-036-SCREEN-001/group-B1/per_sample.csv": {
+    "sha256": "f824c4f271b52bdb6fb793513d618f99d980189c3023b3adf127a42d455808d5",
+    "bytes": 132224
+  },
+  "experiments/EXP-036/runs/EXP-036-SCREEN-001/group-B2/COMPLETE.json": {
+    "sha256": "0138b127464d14dfb02a1ef2b192fb5218528ef75dfae64f1e5935c5a76d639c",
+    "bytes": 69
+  },
+  "experiments/EXP-036/runs/EXP-036-SCREEN-001/group-B2/metrics.json": {
+    "sha256": "274598de4043b47ca33260b078d4e203e6ab96f119c7d41fb2c5b895da57ad83",
+    "bytes": 1637
+  },
+  "experiments/EXP-036/runs/EXP-036-SCREEN-001/group-B2/per_sample.csv": {
+    "sha256": "c00310fc2c33098eb81e2bf4e99aa96501b1add9507443faa8ca062ccd922277",
+    "bytes": 132424
+  },
+  "experiments/EXP-036/runs/EXP-036-SCREEN-001/group-C1/COMPLETE.json": {
+    "sha256": "0c99f0b80969114e7b764519a3293644a026de221e45a6d6f27e3b19c9cbeaf6",
+    "bytes": 69
+  },
+  "experiments/EXP-036/runs/EXP-036-SCREEN-001/group-C1/metrics.json": {
+    "sha256": "46b0e03c473b1908c83f0cd5b1a38017b23ac3fb45476e4c928529e2f0de5dfd",
+    "bytes": 1500
+  },
+  "experiments/EXP-036/runs/EXP-036-SCREEN-001/group-C1/per_sample.csv": {
+    "sha256": "e043e76549413f4f6c87ef747899a63b22cba0444550ea5962f51abfdf44b31e",
+    "bytes": 132104
+  },
+  "experiments/EXP-036/runs/EXP-036-SCREEN-001/group-C2/COMPLETE.json": {
+    "sha256": "ae430b9a1db00c2de36658f681e777bbd5352a439d8b16132ac53eca86fb7422",
+    "bytes": 69
+  },
+  "experiments/EXP-036/runs/EXP-036-SCREEN-001/group-C2/metrics.json": {
+    "sha256": "096d71f41bb5b43616f757da417837c7754b95cc7b95314f50b2edaa6d48e4f7",
+    "bytes": 1496
+  },
+  "experiments/EXP-036/runs/EXP-036-SCREEN-001/group-C2/per_sample.csv": {
+    "sha256": "7a8a3dd66f605b2dab214e083f61e9c6540f241ff4ef487c743a9e4b3f7f9b5f",
+    "bytes": 132097
+  },
+  "experiments/EXP-036/runs/EXP-036-SCREEN-001/runtime_settings.json": {
+    "sha256": "735949aa22c63f477273767b6370e40b25c506bd346dfd4ef7dceed55c9b76e3",
+    "bytes": 201
+  },
+  "experiments/EXP-036/runs/EXP-036-SCREEN-001/screen.log": {
+    "sha256": "5e1641e4b455c25a6a5e54bb5876fc70e3053f626bb104be6871c10dc4db8877",
+    "bytes": 281
+  },
+  "experiments/EXP-036/runs/EXP-036-SCREEN-001/screen_comparisons.json": {
+    "sha256": "21ce7a0f9b36015734dfcc637bd7eb8066677791ec8818f3152be65cc4dd46b0",
+    "bytes": 965
+  },
+  "experiments/EXP-036/runs/EXP-036-SCREEN-001/screen_gates.json": {
+    "sha256": "9b98a95c1914c14d82a8fd128d257b95a7b3a7c01928ef27b02851c1d14df4e9",
+    "bytes": 693
+  },
+  "experiments/EXP-036/runs/EXP-036-SCREEN-001/screen_summary.json": {
+    "sha256": "2c4eb4d1fd7811b4cd9eface269da164e6dfa83988b2d53a131fd8e6edc9cd2e",
+    "bytes": 8510
+  },
+  "experiments/EXP-036/runs/EXP-036-SCREEN-001/worker_isolation.json": {
+    "sha256": "dd72f7788e4f5df4ac6827c6d0f814a566d3fd357f35ec59a9f2690dec1eb2c9",
+    "bytes": 9512
+  },
+  "experiments/EXP-036/runs/EXP-036-SCREEN-001/worker_result.json": {
+    "sha256": "e1c4ac9d2dcd49e0ebfa789fdb1c2bf0fad2445c1800c4f64ff1ff6ddfca37b3",
+    "bytes": 222
+  },
+  "experiments/EXP-036/runs/EXP-036-SCREEN-PREP-001/screen_live_ledger.json": {
+    "sha256": "a45088c1f3175e90dd55e35af51512dbf606b6497243c904d6d7668ee8770d51",
+    "bytes": 264
+  }
+}
