@@ -1,0 +1,12 @@
+{
+  "round": "ROUND-064",
+  "cpu_budget_seconds": 60,
+  "measured_preliminary_identity_self_seconds": 0.959455853,
+  "measured_real_verify_self_seconds": 1.1662,
+  "measured_subtotal_seconds": 2.125655853,
+  "limitations": "Only two read-only Python self-process measurements. Imports before measurement, Git, remote path verification, shell and short-lived subprocesses are not fully counted; exact total and remaining budget are unknown. ROUND-063 measured subtotal 80.670194 s retained separately.",
+  "gpu_calls": 0,
+  "real_model_forward": 0,
+  "real_dataset_images_or_labels_read": false,
+  "training_epochs": 0
+}

@@ -1,0 +1,11 @@
+{
+  "status": "INDEPENDENT_REVIEW_PASSED",
+  "lock_sha256": "4f13fc2b041072c6b83ee50e91b52f513a77a2b4275091105e29da54290e90a5",
+  "contract_sha256": "412b2399e3dd748e4e4f90ccdbf04b61fdd2dc74faf4e8be061968520eb5603b",
+  "object_source_sha256": "ac1f20962951d242d27414a2ad46c7ac606eca6de8321d068cddf6c93dda8848",
+  "evidence_scope": "REVISED_OBJECT_PROTOCOL",
+  "reviewed_commit": "487b20192e23dc0d0a1b353bf230cc60386e8cc8",
+  "reviewer_statement": "依据科研负责人于 ROUND-064 提供并认可的理论研究员独立审查声明：理论研究员审阅 GitHub 上真实对象锁、检查记录、授权、资源、隔离、模型清单及历史失败资料，核验十类检查并独立复算批次差异和 SOP，复核列明的11份文件 SHA256。限定适用于 REVISED_OBJECT_PROTOCOL，不证明跨结构完全数值等价、分类性能或 H-036，OBJECTS-001 原失败不变。完整逐样本 logits 和高维张量未保存；理论研究员未直接读取服务器大型权重，亦未逐一重算其他全部原始文件哈希；Landlock 限于已声明读取及目录访问，不宣称完整写隔离。",
+  "review_date_utc": "2026-12-03",
+  "date_note": "审核声明于本日接收并归档；该声明未给出独立审核的精确时间。"
+}

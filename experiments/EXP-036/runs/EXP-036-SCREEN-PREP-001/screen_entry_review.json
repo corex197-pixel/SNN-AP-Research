@@ -1,0 +1,12 @@
+{
+  "status": "INDEPENDENT_REVIEW_PASSED",
+  "contract_sha256": "412b2399e3dd748e4e4f90ccdbf04b61fdd2dc74faf4e8be061968520eb5603b",
+  "source_sha256": "7a83be1f9d1e629024cc28648bc92d8eb95e333fcdc4b12c045ed0635e36c56e",
+  "cpu_sha256": "12fe3ddc74d4452e3b2f72ee72c0cd9bf0ff6e83d4d853009c81fbef4eb129b7",
+  "object_lock_sha256": "4f13fc2b041072c6b83ee50e91b52f513a77a2b4275091105e29da54290e90a5",
+  "object_review_sha256": "7c31c2c17977075461c3dabdd75e030a87141f2944cd0fc0368499170c41ee95",
+  "reviewed_commit": "487b20192e23dc0d0a1b353bf230cc60386e8cc8",
+  "reviewer_statement": "依据科研负责人于 ROUND-064 提供并认可的理论研究员独立审查声明：理论研究员审查固定提交中筛选监督器、受限 worker、筛选工作负载、原科研门槛及 CPU v3 证据，接受五组入口、对象与源码绑定、两项审核、远程身份、资源监督及样本配对的限定范围集成结论；D_screen 为 4096 个唯一训练来源 ID，与 D_cal 无交集。17/17 测试使用合成数据和计算替身，不证明真实 CUDA 性能或预算充分性，真实筛选尚未执行；结论不适用于其他源码版本或候选。",
+  "review_date_utc": "2026-12-03",
+  "date_note": "审核声明于本日接收并归档；该声明未给出独立审核的精确时间。"
+}

@@ -322,3 +322,7 @@ ROUND-062：对象入口附条件独立审核获得负责人认可，实际合�
 ## ROUND-063
 
 ROUND-063：OBJECTS-002 COMPLETED、修订合同十项运行检查通过，独立对象审核PENDING；五组筛选入口限定CPU准备完成，真实screen BLOCKED待两项审核与新授权。原OBJECTS-001 FAILED，H-036 UNTESTED，PD-TKD STOPPED，v0.3.3。
+
+## ROUND-064
+
+ROUND-064 / DEC-064 REVIEW + CONTINUE SCREEN：负责人认可理论研究员就固定提交 487b20192e23dc0d0a1b353bf230cc60386e8cc8 的两项限定范围独立审核；OBJECTS-002 完成且对象证据为 REVISED_OBJECT_PROTOCOL，OBJECTS-001 仍 FAILED，root cause NOT_ESTABLISHED。两份独立审核已归档并由真实 Real.verify 通过；固定五组 screen-001 为 PENDING，需负责人交互启动，获批准单卡 GPU 120 秒 / CPU 360 秒；本轮无 GPU、模型前向或真实图像标签读取。H-036 UNTESTED，v0.3.3，PD-TKD STOPPED。
